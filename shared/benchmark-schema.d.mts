@@ -1,0 +1,12 @@
+import type { BenchmarkFeed, BenchmarkMetric, BenchmarkModel } from '../src/types/benchmark';
+import type { CategoryId } from '../src/types/release';
+export const BENCHMARK_SOURCE: string;
+export const BENCHMARK_ENDPOINT: string;
+export const CODING_AGENT_SOURCE: string;
+export function creatorCompany(name: string): Exclude<CategoryId, 'all'> | null;
+export function isScore(value: unknown): value is number;
+export function validateBenchmarks(feed: unknown): BenchmarkFeed;
+export function validateCodingAgents(feed: unknown): BenchmarkFeed;
+export function matchesBenchmarkSearch(model: BenchmarkModel, query: string): boolean;
+export function rankBenchmarks(models: BenchmarkModel[], metric: BenchmarkMetric, company?: CategoryId, query?: string): BenchmarkModel[];
+export function benchmarkScale(models: BenchmarkModel[], metric: BenchmarkMetric): { min: number; max: number };

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "source": "artificial-analysis",
+  "sourceUrl": "https://artificialanalysis.ai/agents/coding-agents",
+  "metric": "coding-agent",
+  "collectionMethod": "manual",
+  "indexVersion": null,
+  "updatedAt": null,
+  "models": []
+}

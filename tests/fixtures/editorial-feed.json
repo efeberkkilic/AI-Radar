@@ -1,0 +1,558 @@
+{
+  "verifiedAt": "2026-10-18",
+  "items": [
+    {
+      "id": "gemini-4-argon-app",
+      "company": "gemini",
+      "product": "Gemini",
+      "kind": "model",
+      "date": "2026-10-13",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
+      "title": {
+        "en": "Gemini 4 Argon arrives in the Gemini app",
+        "tr": "Gemini 4 Argon, Gemini uygulamasına geldi"
+      },
+      "summary": {
+        "en": "Google brought Argon to its app with stronger reasoning and coding, alongside a chat-to-tasks toggle.",
+        "tr": "Argon, daha güçlü akıl yürütme ve kodlama yetenekleriyle uygulamaya geldi; sohbetten görevlere geçiş de eklendi."
+      },
+      "impact": {
+        "en": "You can hand off tasks and continue coding through the Antigravity interface in the macOS app.",
+        "tr": "Görevleri Gemini'ye devredebilir, macOS uygulamasındaki Antigravity arayüzünden kodlama yapabilirsiniz."
+      },
+      "availability": {
+        "en": "Google AI Pro and Ultra subscribers; rollout announced October 13.",
+        "tr": "Google AI Pro ve Ultra aboneleri; dağıtım duyurusu 13 Ekim."
+      },
+      "highlights": {
+        "tr": [
+          "Geliştirilmiş akıl yürütme ve kodlama.",
+          "Sohbetten görevlere geçiş ve macOS'ta Antigravity arayüzü."
+        ],
+        "en": [
+          "Improved reasoning and coding.",
+          "Chat-to-tasks switching and Antigravity in the macOS app."
+        ]
+      },
+      "releaseTiming": {
+        "tr": "13 Ekim 2026’da dağıtım duyuruldu. Hesabına ulaşma zamanı plana ve dağıtım sürecine göre değişebilir.",
+        "en": "Rollout announced October 13, 2026. Access may vary by plan and rollout stage."
+      }
+    },
+    {
+      "id": "chatgpt-intelligent-ui",
+      "company": "openai",
+      "product": "ChatGPT",
+      "kind": "feature",
+      "date": "2026-10-07",
+      "url": "https://openai.com/index/gpt-6-for-everyone/",
+      "title": {
+        "en": "ChatGPT adds interactive answers with Intelligent UI",
+        "tr": "ChatGPT, Intelligent UI ile etkileşimli yanıtlar sunuyor"
+      },
+      "summary": {
+        "en": "GPT-6 in ChatGPT can answer with interactive interfaces and create small tools inside a conversation.",
+        "tr": "ChatGPT'deki GPT-6, etkileşimli arayüzlerle yanıt verebiliyor ve sohbet içinde küçük araçlar oluşturabiliyor."
+      },
+      "impact": {
+        "en": "You can explore an answer visually or ask for an interactive tool without leaving the chat.",
+        "tr": "Yanıtları görsel olarak inceleyebilir veya sohbetten çıkmadan etkileşimli bir araç isteyebilirsiniz."
+      },
+      "availability": {
+        "en": "Paid plans from October 7; Free and Go rollout from October 8. Enterprise access depends on admin settings.",
+        "tr": "Ücretli planlarda 7 Ekim; Free ve Go için 8 Ekim'den itibaren dağıtım. Enterprise erişimi yönetici ayarlarına bağlı."
+      },
+      "highlights": {
+        "tr": [
+          "Sohbet içinde etkileşimli yanıtlar.",
+          "İsteğe göre küçük araçlar ve görsel arayüzler oluşturma."
+        ],
+        "en": [
+          "Interactive answers inside chat.",
+          "On-demand small tools and visual interfaces."
+        ]
+      },
+      "releaseTiming": {
+        "tr": "Ücretli planlarda 7 Ekim 2026; Free ve Go için 8 Ekim 2026’dan itibaren kademeli dağıtım.",
+        "en": "Paid plans from October 7, 2026; staged rollout to Free and Go from October 8, 2026."
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "company": "anthropic",
+      "product": "Claude",
+      "kind": "model",
+      "date": "2026-09-28",
+      "url": "https://www.anthropic.com/claude-sonnet-5-5",
+      "title": {
+        "en": "Claude Sonnet 5.5 focuses on faster everyday work",
+        "tr": "Claude Sonnet 5.5, günlük işlerde hızlanmaya odaklanıyor"
+      },
+      "summary": {
+        "en": "Anthropic introduced a Sonnet update for everyday tasks, design, and document creation.",
+        "tr": "Anthropic; günlük işler, tasarım ve belge hazırlama için yeni Sonnet modelini tanıttı."
+      },
+      "impact": {
+        "en": "Anthropic reports faster output and lower cost per task than Sonnet 5.",
+        "tr": "Anthropic, Sonnet 5'e kıyasla daha hızlı çıktı ve görev başına daha düşük maliyet bildiriyor."
+      },
+      "availability": {
+        "en": "Claude apps, Claude Code, and Claude Platform; check the announcement for access details.",
+        "tr": "Claude uygulamaları, Claude Code ve Claude Platform; erişim ayrıntıları resmî duyuruda."
+      },
+      "highlights": {
+        "tr": [
+          "Günlük işler, tasarım ve belge hazırlama yetenekleri.",
+          "Anthropic’e göre Sonnet 5’ten daha hızlı çıktı ve görev başına daha düşük maliyet."
+        ],
+        "en": [
+          "Everyday work, design, and document creation.",
+          "Anthropic reports faster output and lower cost per task than Sonnet 5."
+        ]
+      },
+      "releaseTiming": {
+        "tr": "28 Eylül 2026’da duyuruldu. Güncel dağıtım takvimi için resmî duyuruyu inceleyin.",
+        "en": "Announced September 28, 2026. Check the official announcement for the current rollout schedule."
+      }
+    },
+    {
+      "id": "grok-4-7",
+      "company": "grok",
+      "product": "Grok",
+      "kind": "model",
+      "date": "2026-09-21",
+      "url": "https://x.ai/news/grok-4-7",
+      "title": {
+        "en": "Grok 4.7 strengthens coding and knowledge work",
+        "tr": "Grok 4.7, kodlama ve bilgi işlerini güçlendiriyor"
+      },
+      "summary": {
+        "en": "The new model is designed for longer tasks, better self-checking, and handling longer context.",
+        "tr": "Yeni model; uzun görevler, kendi çalışmasını kontrol etme ve uzun bağlamla çalışma için geliştirildi."
+      },
+      "impact": {
+        "en": "It can stay with difficult tasks longer and verify its work more carefully, according to the announcement.",
+        "tr": "Duyuruya göre zor görevlerde daha uzun süre çalışabiliyor ve sonuçlarını daha dikkatli doğrulayabiliyor."
+      },
+      "availability": {
+        "en": "See the official announcement for current access and plan details.",
+        "tr": "Güncel erişim ve plan ayrıntıları için resmî duyuruyu inceleyin."
+      },
+      "highlights": {
+        "tr": [
+          "Uzun görevler ve daha uzun bağlamla çalışma.",
+          "Sonuçları daha dikkatli kontrol etme."
+        ],
+        "en": [
+          "Longer tasks and longer-context work.",
+          "More careful verification of its own results."
+        ]
+      },
+      "releaseTiming": {
+        "tr": "21 Eylül 2026’da duyuruldu. Kesin erişim takvimi için resmî duyuruyu inceleyin.",
+        "en": "Announced September 21, 2026. Check the official announcement for access timing."
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "company": "deepseek",
+      "product": "DeepSeek",
+      "kind": "model",
+      "date": "2026-09-10",
+      "url": "https://api-docs.deepseek.com/updates/#date-2026-09-10",
+      "title": {
+        "en": "DeepSeek V4.1 Flash adds native multimodal support",
+        "tr": "DeepSeek V4.1 Flash, yerleşik çok modlu destek getiriyor"
+      },
+      "summary": {
+        "en": "V4.1 Flash arrived on the DeepSeek API with native multimodal support and reduced API prices.",
+        "tr": "V4.1 Flash, yerleşik çok modlu destek ve düşürülen API fiyatlarıyla DeepSeek API'ye geldi."
+      },
+      "impact": {
+        "en": "Applications can process visual input with the new model; existing V4 Flash API names temporarily route to it.",
+        "tr": "Uygulamalar yeni modelle görsel girdileri işleyebilir; eski V4 Flash API adları geçici olarak bu modele yönlendiriliyor."
+      },
+      "availability": {
+        "en": "DeepSeek API as deepseek-flash; this entry describes API access.",
+        "tr": "DeepSeek API'de deepseek-flash adıyla; bu duyuru API erişimini kapsıyor."
+      },
+      "highlights": {
+        "tr": [
+          "Yerleşik çok modlu destek ve görsel girdi işleme.",
+          "Düşürülen API fiyatları."
+        ],
+        "en": [
+          "Native multimodal support and visual input processing.",
+          "Reduced API prices."
+        ]
+      },
+      "releaseTiming": {
+        "tr": "10 Eylül 2026 tarihli duyuruya göre DeepSeek API’de kullanıma sunuldu.",
+        "en": "Available on the DeepSeek API according to the September 10, 2026 announcement."
+      }
+    },
+    {
+      "id": "grok-build-everyone",
+      "company": "grok",
+      "product": "Grok",
+      "kind": "feature",
+      "date": "2026-08-19",
+      "url": "https://x.ai/news/grok-build-for-everyone",
+      "title": {
+        "en": "Grok Build opens to every plan on web and mobile",
+        "tr": "Grok Build, web ve mobilde tüm planlara açıldı"
+      },
+      "summary": {
+        "en": "Grok can build working apps, games, websites, and dashboards from a description, with publishing and sharing.",
+        "tr": "Grok; tarifinizden çalışan uygulamalar, oyunlar, siteler ve panolar oluşturabiliyor; yayımlama ve paylaşma sunuyor."
+      },
+      "impact": {
+        "en": "You can create and share a small app directly in chat, including on iOS and Android.",
+        "tr": "iOS ve Android dahil, sohbet içinde küçük bir uygulama oluşturup paylaşabilirsiniz."
+      },
+      "availability": {
+        "en": "All plans on web, iOS, and Android, as announced August 19.",
+        "tr": "19 Ağustos duyurusuna göre web, iOS ve Android'de tüm planlar."
+      },
+      "highlights": {
+        "tr": [
+          "Tariften uygulama, oyun, site ve pano oluşturma.",
+          "Oluşturulan uygulamaları yayımlama ve paylaşma."
+        ],
+        "en": [
+          "Build apps, games, websites, and dashboards from a description.",
+          "Publish and share generated apps."
+        ]
+      },
+      "releaseTiming": {
+        "tr": "19 Ağustos 2026’da web, iOS ve Android’de tüm planlara açıldı.",
+        "en": "Opened to all plans on web, iOS, and Android on August 19, 2026."
+      }
+    },
+    {
+      "id": "deepseek-thinking-controls",
+      "company": "deepseek",
+      "product": "DeepSeek",
+      "kind": "improvement",
+      "date": "2026-08-13",
+      "url": "https://api-docs.deepseek.com/updates/#date-2026-08-13",
+      "title": {
+        "en": "DeepSeek adds more control over thinking effort",
+        "tr": "DeepSeek, düşünme düzeyi üzerinde daha fazla kontrol sunuyor"
+      },
+      "summary": {
+        "en": "V4 Pro and V4 Flash added low, high, and max thinking-effort settings.",
+        "tr": "V4 Pro ve V4 Flash için low, high ve max düşünme düzeyleri eklendi."
+      },
+      "impact": {
+        "en": "You can choose lighter reasoning for simple tasks and deeper reasoning for complex work.",
+        "tr": "Basit görevlerde daha hafif, karmaşık işlerde daha derin akıl yürütme seçebilirsiniz."
+      },
+      "availability": {
+        "en": "DeepSeek API thinking-mode settings; configuration details are linked in the changelog.",
+        "tr": "DeepSeek API düşünme modu ayarları; yapılandırma ayrıntıları değişiklik günlüğünde."
+      },
+      "highlights": {
+        "tr": [
+          "Low, high ve max düşünme düzeyleri.",
+          "Görevin karmaşıklığına göre akıl yürütme düzeyi seçimi."
+        ],
+        "en": [
+          "Low, high, and max thinking-effort levels.",
+          "Choose reasoning effort to suit task complexity."
+        ]
+      },
+      "releaseTiming": {
+        "tr": "13 Ağustos 2026 tarihli API güncellemesinde duyuruldu.",
+        "en": "Announced in the August 13, 2026 API update."
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "company": "kimi",
+      "product": "Kimi",
+      "kind": "model",
+      "date": "2026-07-16",
+      "url": "https://www.kimi.com/en/blog/kimi-k3",
+      "title": {
+        "en": "Kimi K3 combines vision with a million-token context",
+        "tr": "Kimi K3, görsel yetenekleri bir milyon token bağlamla birleştiriyor"
+      },
+      "summary": {
+        "en": "Moonshot introduced K3 for coding, knowledge work, and reasoning, with native vision and long context.",
+        "tr": "Moonshot; kodlama, bilgi işleri ve akıl yürütme için görsel yeteneklere ve uzun bağlama sahip K3'ü tanıttı."
+      },
+      "impact": {
+        "en": "You can work with larger inputs and use visual material in coding and research tasks.",
+        "tr": "Daha büyük girdilerle çalışabilir, kodlama ve araştırma görevlerinde görsel materyal kullanabilirsiniz."
+      },
+      "availability": {
+        "en": "Kimi.com, Kimi Work, Kimi Code, and Kimi API at launch.",
+        "tr": "Çıkış duyurusunda Kimi.com, Kimi Work, Kimi Code ve Kimi API."
+      },
+      "highlights": {
+        "tr": [
+          "Yerleşik görsel yetenekler.",
+          "Bir milyon token bağlam penceresi."
+        ],
+        "en": [
+          "Native vision capabilities.",
+          "A one-million-token context window."
+        ]
+      },
+      "releaseTiming": {
+        "tr": "16 Temmuz 2026’daki çıkış duyurusunda Kimi.com, Work, Code ve API’de erişim sunuldu.",
+        "en": "Available on Kimi.com, Work, Code, and the API at the July 16, 2026 launch."
+      }
+    },
+    {
+      "id": "meta-muse-spark-1-1",
+      "company": "meta",
+      "product": "Meta AI",
+      "kind": "model",
+      "date": "2026-07-09",
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+      "title": {
+        "en": "Muse Spark 1.1 arrives in Meta AI Thinking mode",
+        "tr": "Muse Spark 1.1, Meta AI düşünme moduna geldi"
+      },
+      "summary": {
+        "en": "Meta introduced a multimodal reasoning update with gains in coding, tool use, and visual understanding.",
+        "tr": "Meta; kodlama, araç kullanımı ve görsel anlamada gelişmeler sunan çok modlu akıl yürütme güncellemesini tanıttı."
+      },
+      "impact": {
+        "en": "You can use the model in Meta AI's Thinking mode; developers also get a public API preview.",
+        "tr": "Modeli Meta AI'ın düşünme modunda kullanabilirsiniz; geliştiriciler için genel API önizlemesi de duyuruldu."
+      },
+      "availability": {
+        "en": "Meta AI app and meta.ai; Meta Model API announced as a public preview.",
+        "tr": "Meta AI uygulaması ve meta.ai; Meta Model API genel önizleme olarak duyuruldu."
+      },
+      "highlights": {
+        "tr": [
+          "Çok modlu akıl yürütme ve görsel anlama.",
+          "Kodlama ve araç kullanımı iyileştirmeleri."
+        ],
+        "en": [
+          "Multimodal reasoning and visual understanding.",
+          "Improvements to coding and tool use."
+        ]
+      },
+      "releaseTiming": {
+        "tr": "9 Temmuz 2026’da Meta AI düşünme modunda sunuldu; Meta Model API genel önizleme olarak duyuruldu.",
+        "en": "Available in Meta AI Thinking mode on July 9, 2026; Meta Model API announced as a public preview."
+      }
+    },
+    {
+      "id": "auto-qwen-bb573f28ba60c0a04133",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-10-29",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.26.4",
+      "title": {
+        "en": "Qwen Code v0.26.4 Released",
+        "tr": "Qwen Code v0.26.4 Yayınlandı"
+      },
+      "summary": {
+        "en": "Generated views now follow the host theme in v0.26.4.",
+        "tr": "v0.26.4 sürümünde oluşturulan görünümler artık ana tema ile uyumlu hale getirildi."
+      },
+      "highlights": {
+        "en": [
+          "Generated views follow the host theme."
+        ],
+        "tr": [
+          "Oluşturulan görünümler ana temayı takip eder."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
+        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:427971412",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "ai-edited",
+        "originalLanguage": "und",
+        "excerpt": "extractive",
+        "editing": {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "promptVersion": "bilingual-editor-v3",
+          "sourceHash": "fbdfb7379c6a669640939a9cafed2597dbcda93183037446e9a3d07adafbc047",
+          "original": {
+            "title": "Qwen Code: Release v0.26.4",
+            "summary": "feat(generated-ui): follow the host theme in generated views (#15798) by @qqqys",
+            "highlights": [
+              "feat(generated-ui): follow the host theme in generated views (#15798) by @qqqys"
+            ]
+          },
+          "evidence": {
+            "needsReview": false,
+            "en": {
+              "title": {
+                "text": "Qwen Code v0.26.4 Released",
+                "evidence": "Qwen Code: Release v0.26.4"
+              },
+              "summary": {
+                "text": "Generated views now follow the host theme in v0.26.4.",
+                "evidence": "feat(generated-ui): follow the host theme in generated views (#15798)"
+              },
+              "highlights": [
+                {
+                  "text": "Generated views follow the host theme.",
+                  "evidence": "feat(generated-ui): follow the host theme in generated views (#15798)"
+                }
+              ],
+              "releaseTiming": {
+                "text": "",
+                "evidence": ""
+              }
+            },
+            "tr": {
+              "title": {
+                "text": "Qwen Code v0.26.4 Yayınlandı",
+                "evidence": "Qwen Code: Release v0.26.4"
+              },
+              "summary": {
+                "text": "v0.26.4 sürümünde oluşturulan görünümler artık ana tema ile uyumlu hale getirildi.",
+                "evidence": "feat(generated-ui): follow the host theme in generated views (#15798)"
+              },
+              "highlights": [
+                {
+                  "text": "Oluşturulan görünümler ana temayı takip eder.",
+                  "evidence": "feat(generated-ui): follow the host theme in generated views (#15798)"
+                }
+              ],
+              "releaseTiming": {
+                "text": "",
+                "evidence": ""
+              }
+            }
+          },
+          "editedAt": "2026-10-31T09:21:22.430Z"
+        }
+      }
+    },
+    {
+      "id": "auto-mistral-bd9ae3603a70ddd972a2",
+      "company": "mistral",
+      "product": "Mistral",
+      "kind": "model",
+      "date": "2026-10-15",
+      "url": "https://mistral.ai/news/timestral",
+      "title": {
+        "en": "Introducing Timestral",
+        "tr": "Timestral Tanıtıldı"
+      },
+      "summary": {
+        "en": "Timestral provides state-of-the-art probabilistic forecasting in four sizes ranging from 5M to 209M parameters, offering CPU-efficient and zero-shot ready capabilities.",
+        "tr": "Timestral, 5M ile 209M parametre arasında değişen dört farklı boyutta, CPU verimli ve sıfır atışlı (zero-shot) kullanıma hazır en son teknoloji olasılıksal tahmin sunar."
+      },
+      "highlights": {
+        "en": [
+          "Features state-of-the-art probabilistic forecasting in four sizes from 5M to 209M parameters, with CPU-efficient and zero-shot readiness."
+        ],
+        "tr": [
+          "5M–209M parametre aralığında dört boyutta CPU verimli, sıfır atışlı kullanıma hazır gelişmiş olasılıksal tahmin sunar."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
+        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "mistral-news",
+        "sourceId": "https://mistral.ai/news/timestral/",
+        "sourceUrl": "https://mistral.ai/news/rss",
+        "translation": "ai-edited",
+        "originalLanguage": "und",
+        "excerpt": "extractive",
+        "editing": {
+          "provider": "gemini",
+          "model": "gemini-3.5-flash-lite",
+          "promptVersion": "bilingual-editor-v2",
+          "sourceHash": "681f12fc6eb310b70df6b8368fcb7f749fef88772fdeec0973865150c905befb",
+          "original": {
+            "title": "Introducing Timestral",
+            "summary": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready.",
+            "highlights": [
+              "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready."
+            ]
+          },
+          "evidence": {
+            "needsReview": false,
+            "en": {
+              "title": {
+                "text": "Introducing Timestral",
+                "evidence": "Introducing Timestral"
+              },
+              "summary": {
+                "text": "Timestral provides state-of-the-art probabilistic forecasting in four sizes ranging from 5M to 209M parameters, offering CPU-efficient and zero-shot ready capabilities.",
+                "evidence": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready."
+              },
+              "highlights": [
+                {
+                  "text": "Features state-of-the-art probabilistic forecasting in four sizes from 5M to 209M parameters, with CPU-efficient and zero-shot readiness.",
+                  "evidence": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready."
+                }
+              ],
+              "releaseTiming": {
+                "text": "",
+                "evidence": ""
+              }
+            },
+            "tr": {
+              "title": {
+                "text": "Timestral Tanıtıldı",
+                "evidence": "Introducing Timestral"
+              },
+              "summary": {
+                "text": "Timestral, 5M ile 209M parametre arasında değişen dört farklı boyutta, CPU verimli ve sıfır atışlı (zero-shot) kullanıma hazır en son teknoloji olasılıksal tahmin sunar.",
+                "evidence": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready."
+              },
+              "highlights": [
+                {
+                  "text": "5M–209M parametre aralığında dört boyutta CPU verimli, sıfır atışlı kullanıma hazır gelişmiş olasılıksal tahmin sunar.",
+                  "evidence": "State-of-the-art probabilistic forecasting in four sizes (5M–209M params), CPU-efficient, zero-shot ready."
+                }
+              ],
+              "releaseTiming": {
+                "text": "",
+                "evidence": ""
+              }
+            }
+          },
+          "editedAt": "2026-10-18T22:21:07.570Z"
+        }
+      }
+    }
+  ],
+  "updatedAt": "2026-10-31T09:21:22.430Z"
+}

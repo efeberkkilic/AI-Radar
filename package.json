@@ -1,0 +1,42 @@
+{
+  "name": "ai-radar",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "news:prune": "node scripts/news/collect.mjs --prune-only",
+    "benchmarks:collect": "node scripts/benchmarks/collect.mjs",
+    "news:collect": "node scripts/news/collect.mjs",
+    "news:watch": "node scripts/news/watch.mjs",
+    "news:edit": "node scripts/news/collect.mjs --edit-only",
+    "news:translate": "node scripts/news/collect.mjs --edit-only --drain",
+    "news:preview": "node scripts/news/collect.mjs --dry-run",
+    "test": "node --test tests/announcements.test.mjs tests/shader-background.test.mjs tests/radar.test.mjs tests/news-pipeline.test.mjs tests/news-editor.test.mjs tests/benchmarks.test.mjs tests/dev-refresh.test.mjs tests/news-refresh.test.mjs tests/news-retention.test.mjs",
+    "predev": "npm run news:prune",
+    "dev": "vite",
+    "prebuild": "npm run news:prune",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwind-merge": "^2.5.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "fast-xml-parser": "^5.11.2",
+    "linkedom": "^0.18.13",
+    "postcss": "^8.4.49",
+    "react-test-renderer": "^18.3.1",
+    "robots-parser": "^3.0.1",
+    "tailwindcss": "^3.4.16",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.1"
+  }
+}

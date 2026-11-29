@@ -1,0 +1,1788 @@
+{
+  "items": [
+    {
+      "id": "00258bc522424abc2712",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.1",
+      "publishedAt": "2026-11-13T04:15:28Z",
+      "description": "Release 0.171.0-alpha.1"
+    },
+    {
+      "id": "005cd4279805174be07e",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.0-alpha.4.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.1",
+      "publishedAt": "2026-11-09T23:45:38Z",
+      "description": "Release 0.167.0-alpha.4.1"
+    },
+    {
+      "id": "0441b92461048af84fbd",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.168.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.6",
+      "publishedAt": "2026-11-05T19:52:28Z",
+      "description": "Release 0.168.0-alpha.6"
+    },
+    {
+      "id": "05d9ab8518122649c140",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4",
+      "publishedAt": "2026-11-03T02:24:00Z",
+      "description": "Release 0.167.0-alpha.4"
+    },
+    {
+      "id": "0620ef42b84cb01a5981",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "CodeRabbit scales agentic software development and ships 20x more",
+      "url": "https://openai.com/index/coderabbit-codex-daybreak",
+      "publishedAt": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "description": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team."
+    },
+    {
+      "id": "07ee487cca68da5b793d",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.0-alpha.4.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.3",
+      "publishedAt": "2026-11-11T23:54:59Z",
+      "description": "Release 0.167.0-alpha.4.3"
+    },
+    {
+      "id": "083a47146ec4f57435ef",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.168.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.7",
+      "publishedAt": "2026-11-05T22:55:03Z",
+      "description": "Release 0.168.0-alpha.7"
+    },
+    {
+      "id": "098c94da63bc9b9765f5",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.4",
+      "publishedAt": "2026-11-13T18:52:02Z",
+      "description": "Release 0.171.0-alpha.4"
+    },
+    {
+      "id": "09e2bd594d25728bf480",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.0-alpha.3.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3.2",
+      "publishedAt": "2026-11-05T13:16:05Z",
+      "description": "Release 0.167.0-alpha.3.2"
+    },
+    {
+      "id": "0d43f0a64341ec8527ed",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Fair use benefits everyone",
+      "url": "https://openai.com/index/fair-use-benefits-everyone",
+      "publishedAt": "Fri, 30 Oct 2026 00:00:00 GMT",
+      "description": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation."
+    },
+    {
+      "id": "116f51a039753407c8d7",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Setting a new standard for responsible AI infrastructure",
+      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+      "publishedAt": "Thu, 05 Nov 2026 02:00:00 GMT",
+      "description": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development."
+    },
+    {
+      "id": "118709d308ec4e15b82a",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Australian universities are creating AI-native graduates",
+      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
+      "publishedAt": "Thu, 05 Nov 2026 17:00:00 GMT",
+      "description": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce."
+    },
+    {
+      "id": "170ca2ab3d8903fb103c",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.0-alpha.3.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3.1",
+      "publishedAt": "2026-11-04T19:05:21Z",
+      "description": "Release 0.167.0-alpha.3.1"
+    },
+    {
+      "id": "18d63bc83c7ff2586440",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Preparing our next security sprint to harden OpenAI",
+      "url": "https://openai.com/index/preparing-our-next-security-sprint-to-harden-openai",
+      "publishedAt": "Mon, 02 Nov 2026 18:00:00 GMT",
+      "description": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI."
+    },
+    {
+      "id": "1938c9c625dd8ff65e46",
+      "adapterId": "mistral-news",
+      "company": "mistral",
+      "reason": "needs-editorial-classification",
+      "title": "Le Chonk: Built for Coders, Trusted by Defenders.",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/",
+      "publishedAt": "Thu, 29 Oct 2026 12:00:07 GMT",
+      "description": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe."
+    },
+    {
+      "id": "19f0127c66c5f22cea52",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Rewarding defenders with bigger bug bounties",
+      "url": "https://openai.com/index/rewarding-defenders-with-bigger-bug-bounties",
+      "publishedAt": "Mon, 02 Nov 2026 18:00:00 GMT",
+      "description": "OpenAI is raising Security Bug Bounty rewards and introducing report quality, loyalty, and priority campaign bonuses for independent security researchers."
+    },
+    {
+      "id": "19fc767818346974b894",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Connect Google Wallet to Gemini for personal finance insights",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
+      "publishedAt": "Fri, 13 Nov 2026 17:00:00 +0000",
+      "description": "All Gemini app users in the U.S. can connect Google Wallet to get responses informed by their spending habits."
+    },
+    {
+      "id": "1c9ba7820ff7380221ae",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.2",
+      "publishedAt": "2026-11-01T19:00:13Z",
+      "description": "Release 0.167.0-alpha.2"
+    },
+    {
+      "id": "20382ca31a854cc273e5",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+      "url": "https://openai.com/index/control-room",
+      "publishedAt": "Mon, 09 Nov 2026 13:00:00 GMT",
+      "description": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
+    },
+    {
+      "id": "22f3e5e4fbc38ae1e6ef",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3",
+      "publishedAt": "2026-11-01T22:26:17Z",
+      "description": "Release 0.167.0-alpha.3"
+    },
+    {
+      "id": "22f97b8c21e1f2dbd3b8",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.168.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.1",
+      "publishedAt": "2026-11-04T02:54:53Z",
+      "description": "Release 0.168.0-alpha.1"
+    },
+    {
+      "id": "29d1ec04fc78072b8119",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.170.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4",
+      "publishedAt": "2026-11-12T22:59:08Z",
+      "description": "Release 0.170.0-alpha.4"
+    },
+    {
+      "id": "2ded5f9c64f3fe330a82",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Codex: libcap 2.75 source archive",
+      "url": "https://github.com/openai/codex/releases/tag/libcap-v2.75",
+      "publishedAt": "2026-11-03T23:04:31Z",
+      "description": "Mirror of the unmodified libcap 2.75 source archive used to build Bubblewrap for Codex's Linux musl packages.\nUpstream archive\nSHA-256 for libcap-2.75.tar.xz is de4e7e064c9ba451d5234dd46e897d7c71c96a9ebf9a0c445bc04f4742d83632."
+    },
+    {
+      "id": "2f4da112d52c2d7e1fd3",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "How to use Gemini to update your resume",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
+      "publishedAt": "Thu, 29 Oct 2026 11:33:00 +0000",
+      "description": "Turn raw notes into high-impact, ATS-friendly resume bullets using Gemini. Follow these four steps to polish your professional profile. Get the details."
+    },
+    {
+      "id": "2facf3bb3b030b299ce1",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Community safety report and new protections for teens",
+      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
+      "publishedAt": "Fri, 30 Oct 2026 09:00:00 GMT",
+      "description": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting."
+    },
+    {
+      "id": "301859cccbcec636eeb5",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Qodo builds context into AI code review with Codex",
+      "url": "https://openai.com/index/qodo-codex-plugin",
+      "publishedAt": "Mon, 02 Nov 2026 00:00:00 GMT",
+      "description": "Qodo brings company knowledge and coding standards into Codex, helping developers catch P0 issues across repositories before opening a pull request."
+    },
+    {
+      "id": "31621dbb561d316f371a",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "The King’s Trust and OpenAI launch £1m partnership",
+      "url": "https://openai.com/index/the-kings-trust-and-openai",
+      "publishedAt": "Mon, 16 Nov 2026 00:00:00 GMT",
+      "description": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work."
+    },
+    {
+      "id": "348a65260636febc365a",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Helping caregivers use AI in everyday life",
+      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+      "publishedAt": "Tue, 10 Nov 2026 12:00:00 GMT",
+      "description": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life."
+    },
+    {
+      "id": "35d25ba4e6ce79cd4ef4",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.170.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.3",
+      "publishedAt": "2026-11-12T19:32:20Z",
+      "description": "Release 0.170.0-alpha.3"
+    },
+    {
+      "id": "38e75848e223af20274d",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Holiday Extras is rethinking what it can build with Codex",
+      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+      "publishedAt": "Thu, 12 Nov 2026 09:30:00 GMT",
+      "description": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth."
+    },
+    {
+      "id": "3a5eb540dc897d8b36fb",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "A thousand fewer paths to root",
+      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+      "publishedAt": "Wed, 04 Nov 2026 08:00:00 GMT",
+      "description": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel."
+    },
+    {
+      "id": "3f63c7eb01e1eb11ec74",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "LifeVal",
+      "url": "https://openai.com/index/lifeval",
+      "publishedAt": "Mon, 02 Nov 2026 09:00:00 GMT",
+      "description": "Introducing LifeVal, a benchmark measuring how well AI helps people complete everyday tasks, from finding childcare to managing finances and government paperwork."
+    },
+    {
+      "id": "42fc5017e6fc828191cf",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Talk it through with Gemini, now on Apple CarPlay",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/",
+      "publishedAt": "Wed, 11 Nov 2026 17:00:00 +0000",
+      "description": "Gemini is now available on Apple CarPlay."
+    },
+    {
+      "id": "443c23ca32462d592682",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Kuken Industries searches 70 years of drawings in minutes",
+      "url": "https://openai.com/index/kuken",
+      "publishedAt": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "description": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
+    },
+    {
+      "id": "46ecfe4bad49982318bd",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Gemini CLI: Release v0.67.0-nightly.20261101.g6814e00d6",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0-nightly.20261101.g6814e00d6",
+      "publishedAt": "2026-11-01T01:14:56Z",
+      "description": ""
+    },
+    {
+      "id": "4a3aa5137215c05dbfc6",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Making it easier for websites to express AI training preferences",
+      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
+      "publishedAt": "Fri, 30 Oct 2026 09:30:00 GMT",
+      "description": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers."
+    },
+    {
+      "id": "536dcdb90baaa1e84ea0",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "publishedAt": "Thu, 05 Nov 2026 17:00:00 +0000",
+      "description": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing."
+    },
+    {
+      "id": "549da7c75988ae36539d",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Gemini CLI: Release v0.67.0-nightly.20261102.g6814e00d6",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0-nightly.20261102.g6814e00d6",
+      "publishedAt": "2026-11-02T01:22:38Z",
+      "description": ""
+    },
+    {
+      "id": "54b9b0a1ad55a760881a",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing the Multimodal Knowledge Agent benchmark",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/",
+      "publishedAt": "Tue, 10 Nov 2026 16:00:00 +0000",
+      "description": "We’re launching Multimodal Knowledge Agent, a new benchmark to evaluate how agents reason across visually-complex multimodal tasks."
+    },
+    {
+      "id": "55a9f4ed89478d53d347",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Franklin Templeton uses OpenAI to support investment research",
+      "url": "https://openai.com/index/franklin-templeton",
+      "publishedAt": "Thu, 05 Nov 2026 00:00:00 GMT",
+      "description": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks."
+    },
+    {
+      "id": "56ebcbecf81d7196887f",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Transform a quick drawing into a live app with Gemini.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/",
+      "publishedAt": "Thu, 05 Nov 2026 17:00:00 +0000",
+      "description": "Turn your sketches into functional apps using Gemini. Upload your drawings to the Canvas tool to generate and refine code instantly. Try it now."
+    },
+    {
+      "id": "586242fdc4c65663a9e1",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.169.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.7",
+      "publishedAt": "2026-11-09T21:55:10Z",
+      "description": "Release 0.169.0-alpha.7"
+    },
+    {
+      "id": "5896bd2db57dd6606079",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Closing the AI guidance gap in education",
+      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+      "publishedAt": "Tue, 10 Nov 2026 09:00:00 GMT",
+      "description": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning."
+    },
+    {
+      "id": "5bbdb3d9dc7d0cad3cb6",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.169.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.6",
+      "publishedAt": "2026-11-09T19:25:26Z",
+      "description": "Release 0.169.0-alpha.6"
+    },
+    {
+      "id": "605f79ca708170ecd9ad",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "ChatGPT Plus for veterans and servicemembers",
+      "url": "https://openai.com/index/chatgpt-plus-for-veterans",
+      "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "description": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers."
+    },
+    {
+      "id": "6203d167ad5d6f72f0b1",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "An updated Model Spec for more capable and beneficial AI",
+      "url": "https://openai.com/index/updated-model-spec",
+      "publishedAt": "Thu, 29 Oct 2026 17:00:00 GMT",
+      "description": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent."
+    },
+    {
+      "id": "620bd934524f67ca5e1d",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.170.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.1",
+      "publishedAt": "2026-11-11T20:06:13Z",
+      "description": "Release 0.170.0-alpha.1"
+    },
+    {
+      "id": "646ec731dd6f687230f5",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.169.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.11",
+      "publishedAt": "2026-11-11T10:11:06Z",
+      "description": "Release 0.169.0-alpha.11"
+    },
+    {
+      "id": "65b9d7db5a3a7d690187",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+      "url": "https://openai.com/index/partnering-with-hacktron",
+      "publishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
+      "description": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI."
+    },
+    {
+      "id": "6c2d303c329dbbadf9d8",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+      "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+      "publishedAt": "Tue, 03 Nov 2026 00:00:00 GMT",
+      "description": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning."
+    },
+    {
+      "id": "74505ef5307dd134b4bd",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.7",
+      "publishedAt": "2026-11-15T23:13:50Z",
+      "description": "Release 0.171.0-alpha.7"
+    },
+    {
+      "id": "79ae1b05fdcedb13135e",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
+      "publishedAt": "Tue, 10 Nov 2026 14:00:00 +0000",
+      "description": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership."
+    },
+    {
+      "id": "7a13add0fd776a808f86",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.5",
+      "publishedAt": "2026-11-04T18:09:02Z",
+      "description": "Release 0.167.0-alpha.5"
+    },
+    {
+      "id": "7a5acf4c05386a1133be",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing Businesses in ChatGPT",
+      "url": "https://openai.com/index/introducing-businesses-chatgpt",
+      "publishedAt": "Tue, 10 Nov 2026 10:00:00 GMT",
+      "description": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT."
+    },
+    {
+      "id": "7a926fac82165e8c06d6",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Advancing computer-use agents for healthcare teams",
+      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "publishedAt": "Mon, 16 Nov 2026 06:00:00 GMT",
+      "description": ""
+    },
+    {
+      "id": "7c334a3892c7f4f2fa6d",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Accelerating engineering for the physical world",
+      "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
+      "publishedAt": "Tue, 03 Nov 2026 12:00:00 GMT",
+      "description": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world."
+    },
+    {
+      "id": "7d0923cbdc43cea1dd03",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing ChatGPT Wallet",
+      "url": "https://openai.com/index/introducing-chatgpt-wallet",
+      "publishedAt": "Fri, 13 Nov 2026 15:00:00 GMT",
+      "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections."
+    },
+    {
+      "id": "7d70b9c07b15dad6bb96",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.2",
+      "publishedAt": "2026-11-13T07:59:06Z",
+      "description": "Release 0.171.0-alpha.2"
+    },
+    {
+      "id": "80fa14a0172ee998a887",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Broadening access to AI for scientists",
+      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+      "publishedAt": "Mon, 16 Nov 2026 17:00:00 GMT",
+      "description": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models."
+    },
+    {
+      "id": "84164790cf2f3fc7a6fa",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "ChatGPT Enterprise now available in AWS Marketplace",
+      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+      "publishedAt": "Mon, 09 Nov 2026 19:00:00 GMT",
+      "description": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships."
+    },
+    {
+      "id": "8b9248c35cdbf66bcb7d",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Gondola doubles revenue as its team builds more with Codex",
+      "url": "https://openai.com/business/customer-stories/gondola",
+      "publishedAt": "Thu, 12 Nov 2026 12:00:00 GMT",
+      "description": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work."
+    },
+    {
+      "id": "8dab2d46e1cf48510f53",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "At Holiday Extras, dots get to work before anyone asks",
+      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+      "publishedAt": "Mon, 16 Nov 2026 00:00:00 GMT",
+      "description": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work."
+    },
+    {
+      "id": "8db7413b116a929561f7",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+      "url": "https://openai.com/index/openai-to-acquire-pierre",
+      "publishedAt": "Wed, 04 Nov 2026 14:30:00 GMT",
+      "description": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code."
+    },
+    {
+      "id": "8e4ba996c71123dba1a1",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.169.0-alpha.11.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.11.1",
+      "publishedAt": "2026-11-11T22:22:11Z",
+      "description": "Release 0.169.0-alpha.11.1"
+    },
+    {
+      "id": "9259baea011d94a911bb",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.169.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.9",
+      "publishedAt": "2026-11-10T22:09:09Z",
+      "description": "Release 0.169.0-alpha.9"
+    },
+    {
+      "id": "933bb131786b902c15cc",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
+      "url": "https://openai.com/index/devrev-enterprise-self-service",
+      "publishedAt": "Wed, 04 Nov 2026 00:00:00 GMT",
+      "description": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service."
+    },
+    {
+      "id": "953272c82f8719c6c755",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.170.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.2",
+      "publishedAt": "2026-11-12T01:30:28Z",
+      "description": "Release 0.170.0-alpha.2"
+    },
+    {
+      "id": "96012199d09cebcb9cf8",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Supporting research on AI and children’s safety",
+      "url": "https://openai.com/index/children-first-declaration",
+      "publishedAt": "Thu, 12 Nov 2026 00:00:00 GMT",
+      "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
+    },
+    {
+      "id": "97d7b127f8b93bc77215",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+      "url": "https://openai.com/index/cogent-security",
+      "publishedAt": "Tue, 10 Nov 2026 00:00:00 GMT",
+      "description": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents."
+    },
+    {
+      "id": "9992c27338945139a84a",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.5",
+      "publishedAt": "2026-11-14T01:20:37Z",
+      "description": "Release 0.171.0-alpha.5"
+    },
+    {
+      "id": "99c3e96b851f062f209c",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Science at the Frontier: How scientists use ChatGPT",
+      "url": "https://openai.com/index/science-at-the-frontier",
+      "publishedAt": "Mon, 16 Nov 2026 12:00:00 GMT",
+      "description": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery."
+    },
+    {
+      "id": "9dbfcea8160b4e9ad0b7",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Our first phase of embedded assessments",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "description": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems."
+    },
+    {
+      "id": "9feceaa6ee12ed7f8798",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Gilbert + Tobin rethinks the business of law with AI",
+      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
+      "publishedAt": "Thu, 12 Nov 2026 00:00:00 GMT",
+      "description": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin."
+    },
+    {
+      "id": "a349123a5297638b853c",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Work at the Frontier: AI’s effect on freelance work",
+      "url": "https://openai.com/index/ai-effect-on-freelance-work",
+      "publishedAt": "Tue, 10 Nov 2026 07:00:00 GMT",
+      "description": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects."
+    },
+    {
+      "id": "a3db72b1d8bc16d692e9",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.8",
+      "publishedAt": "2026-11-16T16:25:46Z",
+      "description": "Release 0.171.0-alpha.8"
+    },
+    {
+      "id": "a4170c633835238a4c53",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Our new blog for science",
+      "url": "https://openai.com/index/our-new-blog-for-science",
+      "publishedAt": "Sun, 15 Nov 2026 22:00:00 GMT",
+      "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery."
+    },
+    {
+      "id": "a50f2b08db62519e5435",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How we detect frontier model misalignment",
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+      "publishedAt": "Thu, 29 Oct 2026 09:00:00 GMT",
+      "description": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate."
+    },
+    {
+      "id": "a92603a9e90269141de0",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.168.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.3",
+      "publishedAt": "2026-11-05T02:34:18Z",
+      "description": "Release 0.168.0-alpha.3"
+    },
+    {
+      "id": "abe01da851e32338edff",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
+      "publishedAt": "Thu, 12 Nov 2026 18:00:00 +0000",
+      "description": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses."
+    },
+    {
+      "id": "acb939d929f20ad9be52",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How Cisco defends at machine speed with OpenAI",
+      "url": "https://openai.com/index/cisco-cyber",
+      "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "description": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses."
+    },
+    {
+      "id": "ad041f8b9d44f970f537",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Codex: 0.167.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.2",
+      "publishedAt": "2026-11-11T22:44:46Z",
+      "description": "New Features\nCodex now sends tool updates incrementally by default on Google Cloud Vertex AI. To opt out, set incremental_tools_legacy_gcp = false under [features] in config.toml. (#60617, #60848)\nChangelog"
+    },
+    {
+      "id": "ad907b29b679906611b3",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Scaling Git at OpenAI",
+      "url": "https://openai.com/index/scaling-git-at-openai",
+      "publishedAt": "Mon, 02 Nov 2026 15:30:00 GMT",
+      "description": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible."
+    },
+    {
+      "id": "aed48f419b1ec12d9be3",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.1",
+      "publishedAt": "2026-11-10T21:32:01Z",
+      "description": "Changelog"
+    },
+    {
+      "id": "afd382f11053c4327890",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "OpenAI appoints Dan Driscoll as Senior Counselor for National Security Modernization",
+      "url": "https://openai.com/index/dan-driscoll-joins-openai",
+      "publishedAt": "Mon, 02 Nov 2026 00:00:00 GMT",
+      "description": "OpenAI appoints Dan Driscoll to advise on responsible AI for national security modernization, cyber resilience, and collaboration with U.S. allies."
+    },
+    {
+      "id": "b6205b04029c951e2526",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Get quick answers from Gemini on any website.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome/",
+      "publishedAt": "Thu, 12 Nov 2026 17:00:00 +0000",
+      "description": "Get quick answers with Gemini in Chrome. Summarize articles, compare products, and explain complex topics directly in your side panel. Try it now."
+    },
+    {
+      "id": "c47000bf2b1308e94ad3",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.9",
+      "publishedAt": "2026-11-16T19:13:19Z",
+      "description": "Release 0.171.0-alpha.9"
+    },
+    {
+      "id": "cb131db1311eb47d7bdf",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing the Grid Protectors Program",
+      "url": "https://openai.com/index/grid-protectors-program",
+      "publishedAt": "Mon, 02 Nov 2026 15:00:00 GMT",
+      "description": "OpenAI’s Grid Protectors Program will work with utilities to help future compute campuses support grid reliability and protect consumer electricity costs."
+    },
+    {
+      "id": "cb78ddfab6d070aa1e7f",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+      "url": "https://openai.com/index/lvmh-media-division-partnership",
+      "publishedAt": "Mon, 16 Nov 2026 09:00:00 GMT",
+      "description": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT."
+    },
+    {
+      "id": "d6aa35667380334a030c",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
+      "url": "https://openai.com/index/credit-saison",
+      "publishedAt": "Thu, 29 Oct 2026 00:00:00 GMT",
+      "description": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption."
+    },
+    {
+      "id": "d76053fda85aa2069c4c",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.169.0-alpha.10",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.10",
+      "publishedAt": "2026-11-11T03:33:09Z",
+      "description": "Release 0.169.0-alpha.10"
+    },
+    {
+      "id": "d8827cd5cd43610b6601",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.167.0-alpha.4.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.2",
+      "publishedAt": "2026-11-11T01:29:15Z",
+      "description": "Release 0.167.0-alpha.4.2"
+    },
+    {
+      "id": "d8da9604f1afbcf1c130",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.169.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.3",
+      "publishedAt": "2026-11-07T19:31:41Z",
+      "description": "Release 0.169.0-alpha.3"
+    },
+    {
+      "id": "df2dc18659bdff854479",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "A step toward defining the Standard Model on a lattice",
+      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+      "publishedAt": "Sun, 15 Nov 2026 22:00:01 GMT",
+      "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof."
+    },
+    {
+      "id": "e136f8be89fed2238911",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+      "url": "https://openai.com/index/strengthening-online-child-safety",
+      "publishedAt": "Mon, 16 Nov 2026 17:00:00 GMT",
+      "description": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse."
+    },
+    {
+      "id": "e24f94bd96715ccf76d2",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.6",
+      "publishedAt": "2026-11-15T18:58:35Z",
+      "description": "Release 0.171.0-alpha.6"
+    },
+    {
+      "id": "e463a40c875d5be85d32",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Merge builds product and business tools with OpenAI technology",
+      "url": "https://openai.com/index/merge-builds-with-openai",
+      "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "description": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates."
+    },
+    {
+      "id": "e89c71398726fc5cc027",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "The latest AI news we announced in October 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/",
+      "publishedAt": "Mon, 02 Nov 2026 17:45:00 +0000",
+      "description": "Here are Google’s latest AI updates from October 2026"
+    },
+    {
+      "id": "eadb7634030489ccd193",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.168.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.2",
+      "publishedAt": "2026-11-04T20:47:50Z",
+      "description": "Release 0.168.0-alpha.2"
+    },
+    {
+      "id": "ed439c957267a914a9cc",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.166.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.166.0-alpha.6",
+      "publishedAt": "2026-10-29T01:41:25Z",
+      "description": "Release 0.166.0-alpha.6"
+    },
+    {
+      "id": "edit-auto-gemini-b4e7eb6b90620c55fa13",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "editor-invalid-text",
+      "title": "Gemini CLI: Release v0.67.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0",
+      "publishedAt": "2026-11-04",
+      "description": "Changelog for v0.65.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29853",
+      "sourceHash": "fc692d37c16499174bc83f4f331cb5675ac133aa66e79e1c5a06d667abb593f4",
+      "promptVersion": "bilingual-editor-v3"
+    },
+    {
+      "id": "edit-auto-gemini-cc8cd06e78286ef5e05e",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "editor-needs-review",
+      "title": "Gemini CLI: Release v0.68.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.68.0",
+      "publishedAt": "2026-11-10",
+      "description": "Changelog for v0.67.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29990",
+      "sourceHash": "2804fa59d3ff50aabd519c29e7946ca81afb72244c28829c394d0254931853fd",
+      "promptVersion": "bilingual-editor-v3"
+    },
+    {
+      "id": "edit-auto-openai-d0fff48d13a4a7bb7b96",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "editor-needs-review",
+      "title": "Flipsnack grows product signups with conversion optimization",
+      "url": "https://openai.com/ads/customers/flipsnack",
+      "publishedAt": "2026-11-05",
+      "description": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
+      "sourceHash": "8f20f9aaa32bfe1f468f66d83735be01c5799f93a504e76b669bee2d38020485",
+      "promptVersion": "bilingual-editor-v3"
+    },
+    {
+      "id": "f0c8234642de72c5e506",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+      "url": "https://openai.com/business/customer-stories/shield",
+      "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
+    },
+    {
+      "id": "f0efe6b7d78035b04147",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How Ropes & Gray is developing AI for transactional diligence",
+      "url": "https://openai.com/index/ropes-gray-ai-diligence",
+      "publishedAt": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "description": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients."
+    },
+    {
+      "id": "f301e74e982fb8f0f9e5",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Heimstaden is changing residential real estate management with AI",
+      "url": "https://openai.com/index/heimstaden",
+      "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "description": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe."
+    },
+    {
+      "id": "f6c59fb763114e9d57eb",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.169.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.2",
+      "publishedAt": "2026-11-06T22:13:30Z",
+      "description": "Release 0.169.0-alpha.2"
+    },
+    {
+      "id": "fb1955d4c20cf5118dab",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
+      "url": "https://openai.com/index/jiostar-vijay-seshadri",
+      "publishedAt": "Wed, 11 Nov 2026 00:00:00 GMT",
+      "description": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production."
+    },
+    {
+      "id": "fca281ab64223e00f302",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Measuring how AI agents handle everyday wet-lab science",
+      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+      "publishedAt": "Fri, 06 Nov 2026 00:00:00 GMT",
+      "description": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
+    },
+    {
+      "id": "fe95a05d6ae41e61d1bf",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+      "publishedAt": "Wed, 04 Nov 2026 07:00:00 GMT",
+      "description": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work."
+    },
+    {
+      "id": "2c83e3afb3261cdcf45c",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.10",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.10",
+      "publishedAt": "2026-11-16T23:32:43Z",
+      "description": "Release 0.171.0-alpha.10"
+    },
+    {
+      "id": "ff8452e90c7737fa94ac",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "publishedAt": "Tue, 24 Nov 2026 13:00:00 GMT",
+      "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
+    },
+    {
+      "id": "0018d092a0743f491877",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Searching for distant planets with Astra",
+      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+      "publishedAt": "Tue, 24 Nov 2026 11:00:00 GMT",
+      "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
+    },
+    {
+      "id": "7bfd5075b52c1eb4e7b1",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
+      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
+    },
+    {
+      "id": "f33513e6da6545a23c47",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
+      "description": ""
+    },
+    {
+      "id": "0bd619466b1c82b1de8f",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
+      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
+    },
+    {
+      "id": "3bdd536c674f141dadda",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo",
+      "publishedAt": "Mon, 23 Nov 2026 21:20:00 GMT",
+      "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
+    },
+    {
+      "id": "c78dbdcdfdee124ecece",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Connected intelligence for in-house legal",
+      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel."
+    },
+    {
+      "id": "6a2294f56e879ec49d70",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "description": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
+    },
+    {
+      "id": "7818d22fcd3d5ae94b4e",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Perplexity and Intelligence",
+      "url": "https://openai.com/index/perplexity-and-intelligence",
+      "publishedAt": "Sun, 22 Nov 2026 00:00:00 GMT",
+      "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
+    },
+    {
+      "id": "9d5d4e497c91da7026fd",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Combatting adversarial distillation",
+      "url": "https://openai.com/index/combatting-adversarial-distillation",
+      "publishedAt": "Fri, 20 Nov 2026 10:00:00 GMT",
+      "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
+    },
+    {
+      "id": "690a5219a518a70c60ff",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Can AI help scientists identify promising drug candidates?",
+      "url": "https://openai.com/index/introducing-medchembench",
+      "publishedAt": "Fri, 20 Nov 2026 00:00:00 GMT",
+      "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
+    },
+    {
+      "id": "d28476bae5a2b14a6034",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
+      "publishedAt": "Thu, 19 Nov 2026 00:00:00 GMT",
+      "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
+    },
+    {
+      "id": "42a0a1d710907e69c4fd",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Deploying Daybreak Red",
+      "url": "https://openai.com/business/learn/deploying-daybreak-red",
+      "publishedAt": "Thu, 19 Nov 2026 00:00:00 GMT",
+      "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring."
+    },
+    {
+      "id": "6a0d74b32b21b1217788",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Explore the Codex Security Plugin",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "publishedAt": "Thu, 19 Nov 2026 00:00:00 GMT",
+      "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
+    },
+    {
+      "id": "a3fe41ed9873db5503e0",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Get started with Daybreak Blue",
+      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+      "publishedAt": "Thu, 19 Nov 2026 00:00:00 GMT",
+      "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started."
+    },
+    {
+      "id": "ee8c17bb1cef21353c03",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "The Silent Consensus",
+      "url": "https://openai.com/index/the-silent-consensus",
+      "publishedAt": "Wed, 18 Nov 2026 10:00:00 GMT",
+      "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions."
+    },
+    {
+      "id": "2199cd6e7aa72389ac37",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "description": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption."
+    },
+    {
+      "id": "39dc9dfaa21a62ac961a",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Inside the Codex sandbox",
+      "url": "https://openai.com/index/inside-the-codex-sandbox",
+      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "description": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows."
+    },
+    {
+      "id": "848d6f176729db2b30d5",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Managing frontier AI risk: From training to deployment",
+      "url": "https://openai.com/index/managing-frontier-ai-risk",
+      "publishedAt": "Wed, 18 Nov 2026 06:00:00 GMT",
+      "description": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
+    },
+    {
+      "id": "ec687f03efa9e734644c",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+      "publishedAt": "Wed, 18 Nov 2026 00:00:00 GMT",
+      "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
+    },
+    {
+      "id": "d3450f1ba3f6e43cf527",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing ChatGPT for Sales",
+      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+      "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "description": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward."
+    },
+    {
+      "id": "6df59e70f7d8a3ee4129",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing OpenAI for Chile",
+      "url": "https://openai.com/index/introducing-openai-for-chile",
+      "publishedAt": "Tue, 17 Nov 2026 00:00:00 GMT",
+      "description": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications."
+    },
+    {
+      "id": "86209f3bf2011f8aa064",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How Revolut raises ambition without lowering the bar",
+      "url": "https://openai.com/business/customer-stories/revolut",
+      "publishedAt": "Mon, 16 Nov 2026 09:30:00 GMT",
+      "description": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security."
+    },
+    {
+      "id": "05f342d7daf3f00fb356",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "ChatGPT Ads increases its market presence in 44 countries",
+      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+      "publishedAt": "Thu, 12 Nov 2026 00:00:00 GMT",
+      "description": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies"
+    },
+    {
+      "id": "a369c80f0c43058d4334",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How VistaPrint helps small businesses get the word out",
+      "url": "https://openai.com/ads/customers/vistaprint",
+      "publishedAt": "Mon, 09 Nov 2026 00:00:00 GMT",
+      "description": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out."
+    },
+    {
+      "id": "1c965433b422989d3a87",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9",
+      "publishedAt": "2026-11-27T16:56:00Z",
+      "description": "Release 0.174.0-alpha.9"
+    },
+    {
+      "id": "25857dba50478b8a7c61",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.8",
+      "publishedAt": "2026-11-26T21:56:07Z",
+      "description": "Release 0.174.0-alpha.8"
+    },
+    {
+      "id": "de7936446bbd93a9ec70",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.7",
+      "publishedAt": "2026-11-26T04:36:47Z",
+      "description": "Release 0.174.0-alpha.7"
+    },
+    {
+      "id": "166d0437ac8e798acc28",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.6",
+      "publishedAt": "2026-11-25T19:35:37Z",
+      "description": "Release 0.174.0-alpha.6"
+    },
+    {
+      "id": "ca94a2a3568a084edc24",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5",
+      "publishedAt": "2026-11-25T01:11:35Z",
+      "description": "Release 0.174.0-alpha.5"
+    },
+    {
+      "id": "a8d89666a3ce4dde4cd1",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.4",
+      "publishedAt": "2026-11-24T23:01:51Z",
+      "description": "Release 0.174.0-alpha.4"
+    },
+    {
+      "id": "898ee1a12867dfa24524",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.3",
+      "publishedAt": "2026-11-24T20:14:27Z",
+      "description": "Release 0.174.0-alpha.3"
+    },
+    {
+      "id": "91054eaf62ca162a7523",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.2",
+      "publishedAt": "2026-11-24T16:14:14Z",
+      "description": "Release 0.174.0-alpha.2"
+    },
+    {
+      "id": "9d59abc5e0c8ac16fac8",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.1",
+      "publishedAt": "2026-11-24T01:46:17Z",
+      "description": "Release 0.174.0-alpha.1"
+    },
+    {
+      "id": "3c085161ae18f73e6aff",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.173.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.5",
+      "publishedAt": "2026-11-24T06:44:18Z",
+      "description": "Release 0.173.0-alpha.5"
+    },
+    {
+      "id": "2da5d3779aaf852b14bf",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.172.0-alpha.2.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2.1",
+      "publishedAt": "2026-11-23T18:02:51Z",
+      "description": "Release 0.172.0-alpha.2.1"
+    },
+    {
+      "id": "339a05a43215d0f5e25f",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.13.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.2",
+      "publishedAt": "2026-11-23T19:38:30Z",
+      "description": "Release 0.171.0-alpha.13.2"
+    },
+    {
+      "id": "e5b451d59b9237029304",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.173.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.4",
+      "publishedAt": "2026-11-21T00:35:19Z",
+      "description": "Release 0.173.0-alpha.4"
+    },
+    {
+      "id": "0bff95b6f8b345212963",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.173.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.3",
+      "publishedAt": "2026-11-20T22:23:53Z",
+      "description": "Release 0.173.0-alpha.3"
+    },
+    {
+      "id": "2374080185b89cf4d5ae",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.173.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.2",
+      "publishedAt": "2026-11-20T20:44:46Z",
+      "description": "Release 0.173.0-alpha.2"
+    },
+    {
+      "id": "54247160dde2d955c7d4",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.173.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.1",
+      "publishedAt": "2026-11-20T02:50:37Z",
+      "description": "Release 0.173.0-alpha.1"
+    },
+    {
+      "id": "83a6e7cccc3ed107591a",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.172.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2",
+      "publishedAt": "2026-11-19T15:40:25Z",
+      "description": "Release 0.172.0-alpha.2"
+    },
+    {
+      "id": "8560b13ce313540d84d6",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.13.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.1",
+      "publishedAt": "2026-11-19T22:01:34Z",
+      "description": "Release 0.171.0-alpha.13.1"
+    },
+    {
+      "id": "156f7aa4bd0c808dbce8",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.172.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.1",
+      "publishedAt": "2026-11-18T17:54:54Z",
+      "description": "Release 0.172.0-alpha.1"
+    },
+    {
+      "id": "697a80fd1c8c6d91a11b",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.13",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13",
+      "publishedAt": "2026-11-18T05:47:55Z",
+      "description": "Release 0.171.0-alpha.13"
+    },
+    {
+      "id": "1571352f32285b66a650",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.170.0-alpha.4.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.2",
+      "publishedAt": "2026-11-18T01:52:33Z",
+      "description": "Release 0.170.0-alpha.4.2"
+    },
+    {
+      "id": "110476a93ac96d1316cb",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Codex: 0.169.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.1",
+      "publishedAt": "2026-11-17T22:21:10Z",
+      "description": "Chores\nNo verified release highlights available.\nChangelog"
+    },
+    {
+      "id": "1dff7ceadc97514c6175",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.12",
+      "publishedAt": "2026-11-17T14:26:49Z",
+      "description": "Release 0.171.0-alpha.12"
+    },
+    {
+      "id": "5971b440707eaceb3889",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.171.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.11",
+      "publishedAt": "2026-11-17T04:24:57Z",
+      "description": "Release 0.171.0-alpha.11"
+    },
+    {
+      "id": "51ab3fc4839edf7f1b50",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.170.0-alpha.4.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.1",
+      "publishedAt": "2026-11-17T02:19:17Z",
+      "description": "Release 0.170.0-alpha.4.1"
+    },
+    {
+      "id": "b21a233e42d7813dcfaf",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "publishedAt": "Tue, 24 Nov 2026 16:00:00 +0000",
+      "description": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
+    },
+    {
+      "id": "fa495d4515e5aadf20ec",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "See what 5 builders are making with Gemini 4 Neon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
+      "publishedAt": "Tue, 24 Nov 2026 16:00:00 +0000",
+      "description": "See five projects builders created with Gemini 4 Neon, from a glowing 3D Earth and Three.js butterflies to an interactive black hole."
+    },
+    {
+      "id": "42cf791378bafda538e1",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "See what 6 builders are making with Gemini 4 Hydrogen",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
+      "publishedAt": "Mon, 23 Nov 2026 18:00:00 +0000",
+      "description": "See six projects builders created with Gemini 4 Hydrogen, from rainy sci-fi skies and pixelated koi ponds to an interactive moth."
+    },
+    {
+      "id": "26dd41d43880ecea4bc8",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/",
+      "publishedAt": "Mon, 23 Nov 2026 18:00:00 +0000",
+      "description": "Boost productivity with Google Gemini Canvas. Build web apps, create custom study tools, and refine writing side-by-side. Try it in your next chat."
+    },
+    {
+      "id": "04558e8431cdad0e6585",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "publishedAt": "Mon, 23 Nov 2026 17:00:00 +0000",
+      "description": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
+    },
+    {
+      "id": "1486306b9237aadeb919",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Get your year-end tasks done with new Connected Apps.",
+      "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
+      "publishedAt": "Fri, 20 Nov 2026 18:00:00 +0000",
+      "description": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026."
+    },
+    {
+      "id": "59a019069af4469320ca",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "ICYMI: Transfer your history from other AI apps into Gemini.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/",
+      "publishedAt": "Thu, 19 Nov 2026 20:30:00 +0000",
+      "description": "Transfer your chat history into Gemini. Import your ZIP files and AI summaries to continue conversations seamlessly. Get the details."
+    },
+    {
+      "id": "42b19094711bc885d5c3",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Let Gemini tackle repetitive chores on your Mac",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+      "publishedAt": "Thu, 19 Nov 2026 17:00:00 +0000",
+      "description": "The Gemini app for Mac now has computer use to help you with repetitive tasks."
+    },
+    {
+      "id": "a00d7692bb39c68720dc",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "publishedAt": "Wed, 18 Nov 2026 21:00:00 +0000",
+      "description": "Today, we’re introducing Gemini 4 Neon"
+    },
+    {
+      "id": "35ab15a016b43470c254",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "See what 5 builders are making with Gemini 4 Carbon",
+      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders/",
+      "publishedAt": "Tue, 17 Nov 2026 21:00:00 +0000",
+      "description": "See what 5 builders are making with Gemini 4 Carbon."
+    },
+    {
+      "id": "b75ebb6a7b87e9345c42",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Put Gemini to work for you",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+      "publishedAt": "Tue, 17 Nov 2026 17:00:00 +0000",
+      "description": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf."
+    },
+    {
+      "id": "797261f301d11f995ca6",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Gemini CLI: Release v0.71.0-nightly.20261123.geecccfcd5",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5",
+      "publishedAt": "2026-11-23T01:21:53Z",
+      "description": ""
+    },
+    {
+      "id": "efbe8e4d3d973feea61e",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Gemini CLI: Release v0.71.0-nightly.20261122.geecccfcd5",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261122.geecccfcd5",
+      "publishedAt": "2026-11-22T01:20:22Z",
+      "description": ""
+    },
+    {
+      "id": "edit-auto-gemini-e08152c2df655ff90f5c",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "editor-changed-number",
+      "title": "Gemini CLI: Release v0.72.0-preview.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.0",
+      "publishedAt": "2026-11-24",
+      "description": "Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380",
+      "sourceHash": "a35ee8c1106249e1b2cc5c3228233fe2879825cead08b76310bc827b891da03d",
+      "promptVersion": "bilingual-editor-v3"
+    },
+    {
+      "id": "edit-auto-gemini-10a7d31af78b9d425973",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "editor-needs-review",
+      "title": "Gemini CLI: Release v0.70.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0",
+      "publishedAt": "2026-11-19",
+      "description": "Changelog for v0.69.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30222",
+      "sourceHash": "db5abd99c0cbc1c511252a79f61a29982cd41912f70dff1992659e7831f3e9a8",
+      "promptVersion": "bilingual-editor-v3"
+    },
+    {
+      "id": "edit-auto-gemini-47ce186a20ae941384ff",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "editor-needs-review",
+      "title": "Gemini CLI: Release v0.69.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0",
+      "publishedAt": "2026-11-19",
+      "description": "fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136",
+      "sourceHash": "457b4da15180bde02ffe3621885f6840b9752496031f3f0b72600076460d5b1e",
+      "promptVersion": "bilingual-editor-v3"
+    },
+    {
+      "id": "edit-auto-gemini-0cae92a0e2bd74da9f9f",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "editor-needs-review",
+      "title": "Gemini CLI: Release v0.71.0-preview.0",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-preview.0",
+      "publishedAt": "2026-11-19",
+      "description": "Changelog for v0.70.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30361",
+      "sourceHash": "b3d4c46fff35ca6be9662741cad1a109e0206d194a6a0ad51b907a639d58f8af",
+      "promptVersion": "bilingual-editor-v3"
+    }
+  ]
+}

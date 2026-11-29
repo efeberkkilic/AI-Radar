@@ -1,0 +1,685 @@
+{
+  "items": [
+    {
+      "reason": "release-metadata-not-news",
+      "item": {
+        "id": "auto-kimi-ec3c7ef65263978eab64",
+        "company": "kimi",
+        "product": "Kimi Code",
+        "kind": "feature",
+        "date": "2026-10-14",
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.2.0",
+        "title": {
+          "en": "Kimi Code: @moonshot-ai/kimi-code@2.2.0",
+          "tr": "Kimi Code: @moonshot-ai/kimi-code@2.2.0"
+        },
+        "summary": {
+          "en": "Minor Changes - #4159 0a3a2fb Thanks @RealKai42!",
+          "tr": "Minor Changes - #4159 0a3a2fb Thanks @RealKai42!"
+        },
+        "highlights": {
+          "en": [
+            "Minor Changes - #4159 0a3a2fb Thanks @RealKai42!"
+          ],
+          "tr": [
+            "Minor Changes - #4159 0a3a2fb Thanks @RealKai42!"
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The publication date is not a confirmed availability date. See the official source.",
+          "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "kimi-code",
+          "sourceId": "MoonshotAI/kimi-code:412880139",
+          "sourceUrl": "https://github.com/MoonshotAI/kimi-code/releases",
+          "translation": "source-original",
+          "originalLanguage": "und",
+          "excerpt": "extractive"
+        }
+      }
+    },
+    {
+      "reason": "release-metadata-not-news",
+      "item": {
+        "id": "auto-kimi-52165daa26ff3ca9909e",
+        "company": "kimi",
+        "product": "Kimi Code",
+        "kind": "improvement",
+        "date": "2026-09-23",
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.1.0",
+        "title": {
+          "en": "Kimi Code: @moonshot-ai/kimi-code@2.1.0",
+          "tr": "Kimi Code: @moonshot-ai/kimi-code@2.1.0"
+        },
+        "summary": {
+          "en": "Minor Changes - #3990 32000d0 Thanks @Grapedge!",
+          "tr": "Minor Changes - #3990 32000d0 Thanks @Grapedge!"
+        },
+        "highlights": {
+          "en": [
+            "Minor Changes - #3990 32000d0 Thanks @Grapedge!"
+          ],
+          "tr": [
+            "Minor Changes - #3990 32000d0 Thanks @Grapedge!"
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The publication date is not a confirmed availability date. See the official source.",
+          "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "kimi-code",
+          "sourceId": "MoonshotAI/kimi-code:394640787",
+          "sourceUrl": "https://github.com/MoonshotAI/kimi-code/releases",
+          "translation": "source-original",
+          "originalLanguage": "und",
+          "excerpt": "extractive"
+        }
+      }
+    },
+    {
+      "reason": "release-metadata-not-news",
+      "item": {
+        "id": "auto-kimi-43ef2bcd768c838856ef",
+        "company": "kimi",
+        "product": "Kimi Code",
+        "kind": "improvement",
+        "date": "2026-09-19",
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.0.2",
+        "title": {
+          "en": "Kimi Code: @moonshot-ai/kimi-code@2.0.2",
+          "tr": "Kimi Code: @moonshot-ai/kimi-code@2.0.2"
+        },
+        "summary": {
+          "en": "Patch Changes - #3922 9df7a9c Thanks @sailist!",
+          "tr": "Patch Changes - #3922 9df7a9c Thanks @sailist!"
+        },
+        "highlights": {
+          "en": [
+            "Patch Changes - #3922 9df7a9c Thanks @sailist!"
+          ],
+          "tr": [
+            "Patch Changes - #3922 9df7a9c Thanks @sailist!"
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The publication date is not a confirmed availability date. See the official source.",
+          "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "kimi-code",
+          "sourceId": "MoonshotAI/kimi-code:392058954",
+          "sourceUrl": "https://github.com/MoonshotAI/kimi-code/releases",
+          "translation": "source-original",
+          "originalLanguage": "und",
+          "excerpt": "extractive"
+        }
+      }
+    },
+    {
+      "reason": "release-metadata-not-news",
+      "item": {
+        "id": "auto-kimi-0cd2f078dcb670c7b3c7",
+        "company": "kimi",
+        "product": "Kimi Code",
+        "kind": "improvement",
+        "date": "2026-09-18",
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.0.1",
+        "title": {
+          "en": "Kimi Code: @moonshot-ai/kimi-code@2.0.1",
+          "tr": "Kimi Code: @moonshot-ai/kimi-code@2.0.1"
+        },
+        "summary": {
+          "en": "Patch Changes - #3878 f233f9d Thanks @7Sageer!",
+          "tr": "Patch Changes - #3878 f233f9d Thanks @7Sageer!"
+        },
+        "highlights": {
+          "en": [
+            "Patch Changes - #3878 f233f9d Thanks @7Sageer!"
+          ],
+          "tr": [
+            "Patch Changes - #3878 f233f9d Thanks @7Sageer!"
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The publication date is not a confirmed availability date. See the official source.",
+          "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "kimi-code",
+          "sourceId": "MoonshotAI/kimi-code:391486385",
+          "sourceUrl": "https://github.com/MoonshotAI/kimi-code/releases",
+          "translation": "source-original",
+          "originalLanguage": "und",
+          "excerpt": "extractive"
+        }
+      }
+    },
+    {
+      "reason": "release-metadata-not-news",
+      "item": {
+        "id": "auto-kimi-f0223854c2b203e6d594",
+        "company": "kimi",
+        "product": "Kimi Code",
+        "kind": "improvement",
+        "date": "2026-09-17",
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%402.0.0",
+        "title": {
+          "en": "Kimi Code: @moonshot-ai/kimi-code@2.0.0",
+          "tr": "Kimi Code: @moonshot-ai/kimi-code@2.0.0"
+        },
+        "summary": {
+          "en": "Major Changes - #3849 34ec5d2 Thanks @wbxl2000!",
+          "tr": "Major Changes - #3849 34ec5d2 Thanks @wbxl2000!"
+        },
+        "highlights": {
+          "en": [
+            "Major Changes - #3849 34ec5d2 Thanks @wbxl2000!"
+          ],
+          "tr": [
+            "Major Changes - #3849 34ec5d2 Thanks @wbxl2000!"
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The publication date is not a confirmed availability date. See the official source.",
+          "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "kimi-code",
+          "sourceId": "MoonshotAI/kimi-code:390453984",
+          "sourceUrl": "https://github.com/MoonshotAI/kimi-code/releases",
+          "translation": "source-original",
+          "originalLanguage": "und",
+          "excerpt": "extractive"
+        }
+      }
+    },
+    {
+      "reason": "release-metadata-not-news",
+      "item": {
+        "id": "auto-kimi-40462331d13a29dbe8fb",
+        "company": "kimi",
+        "product": "Kimi Code",
+        "kind": "improvement",
+        "date": "2026-09-15",
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%400.43.1",
+        "title": {
+          "en": "Kimi Code: @moonshot-ai/kimi-code@0.43.1",
+          "tr": "Kimi Code: @moonshot-ai/kimi-code@0.43.1"
+        },
+        "summary": {
+          "en": "Patch Changes - #3780 486dcd2 Thanks @Grapedge!",
+          "tr": "Patch Changes - #3780 486dcd2 Thanks @Grapedge!"
+        },
+        "highlights": {
+          "en": [
+            "Patch Changes - #3780 486dcd2 Thanks @Grapedge!"
+          ],
+          "tr": [
+            "Patch Changes - #3780 486dcd2 Thanks @Grapedge!"
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The publication date is not a confirmed availability date. See the official source.",
+          "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "kimi-code",
+          "sourceId": "MoonshotAI/kimi-code:388922421",
+          "sourceUrl": "https://github.com/MoonshotAI/kimi-code/releases",
+          "translation": "source-original",
+          "originalLanguage": "und",
+          "excerpt": "extractive"
+        }
+      }
+    },
+    {
+      "reason": "release-metadata-not-news",
+      "item": {
+        "id": "auto-kimi-dcd5b1727e05136b5374",
+        "company": "kimi",
+        "product": "Kimi Code",
+        "kind": "feature",
+        "date": "2026-09-14",
+        "url": "https://github.com/MoonshotAI/kimi-code/releases/tag/%40moonshot-ai/kimi-code%400.43.0",
+        "title": {
+          "en": "Kimi Code: @moonshot-ai/kimi-code@0.43.0",
+          "tr": "Kimi Code: @moonshot-ai/kimi-code@0.43.0"
+        },
+        "summary": {
+          "en": "Minor Changes - #3749 6126472 Thanks @liruifengv!",
+          "tr": "Minor Changes - #3749 6126472 Thanks @liruifengv!"
+        },
+        "highlights": {
+          "en": [
+            "Minor Changes - #3749 6126472 Thanks @liruifengv!"
+          ],
+          "tr": [
+            "Minor Changes - #3749 6126472 Thanks @liruifengv!"
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The publication date is not a confirmed availability date. See the official source.",
+          "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "kimi-code",
+          "sourceId": "MoonshotAI/kimi-code:388363540",
+          "sourceUrl": "https://github.com/MoonshotAI/kimi-code/releases",
+          "translation": "source-original",
+          "originalLanguage": "und",
+          "excerpt": "extractive"
+        }
+      }
+    },
+    {
+      "reason": "sdk-version-bump-or-duplicate-desktop-release",
+      "item": {
+        "id": "auto-qwen-3d77487b38f525ccb87b",
+        "company": "qwen",
+        "product": "Qwen Code",
+        "kind": "api_update",
+        "date": "2026-10-15",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.20",
+        "title": {
+          "en": "Qwen Code: SDK TypeScript Release v0.1.20",
+          "tr": "Qwen Code: SDK TypeScript Sürümü v0.1.20"
+        },
+        "summary": {
+          "en": "This SDK release bundles CLI version 0.25.2.",
+          "tr": "Bu SDK sürümü, CLI sürümü 0.25.2'yi içerir."
+        },
+        "highlights": {
+          "en": [
+            "This SDK release bundles CLI version 0.25.2."
+          ],
+          "tr": [
+            "Bu SDK sürümü, CLI sürümü 0.25.2'yi içerir."
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The source text does not specify a confirmed availability date. See the official announcement.",
+          "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "qwen-code",
+          "sourceId": "QwenLM/qwen-code:414023479",
+          "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+          "translation": "ai-edited",
+          "originalLanguage": "und",
+          "excerpt": "extractive",
+          "editing": {
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "promptVersion": "bilingual-editor-v2",
+            "sourceHash": "f73ceca322f7e21568879f9d472d724ae8c4b7d805c07ce62f63ad14c6cdd475",
+            "original": {
+              "title": "Qwen Code: SDK TypeScript Release v0.1.20",
+              "summary": "This SDK release bundles CLI version: 0.25.2",
+              "highlights": [
+                "This SDK release bundles CLI version: 0.25.2"
+              ]
+            },
+            "evidence": {
+              "needsReview": false,
+              "en": {
+                "title": {
+                  "text": "Qwen Code: SDK TypeScript Release v0.1.20",
+                  "evidence": "Qwen Code: SDK TypeScript Release v0.1.20"
+                },
+                "summary": {
+                  "text": "This SDK release bundles CLI version 0.25.2.",
+                  "evidence": "This SDK release bundles CLI version: 0.25.2"
+                },
+                "highlights": [
+                  {
+                    "text": "This SDK release bundles CLI version 0.25.2.",
+                    "evidence": "This SDK release bundles CLI version: 0.25.2"
+                  }
+                ],
+                "releaseTiming": {
+                  "text": "",
+                  "evidence": ""
+                }
+              },
+              "tr": {
+                "title": {
+                  "text": "Qwen Code: SDK TypeScript Sürümü v0.1.20",
+                  "evidence": "Qwen Code: SDK TypeScript Release v0.1.20"
+                },
+                "summary": {
+                  "text": "Bu SDK sürümü, CLI sürümü 0.25.2'yi içerir.",
+                  "evidence": "This SDK release bundles CLI version: 0.25.2"
+                },
+                "highlights": [
+                  {
+                    "text": "Bu SDK sürümü, CLI sürümü 0.25.2'yi içerir.",
+                    "evidence": "This SDK release bundles CLI version: 0.25.2"
+                  }
+                ],
+                "releaseTiming": {
+                  "text": "",
+                  "evidence": ""
+                }
+              }
+            },
+            "editedAt": "2026-10-18T22:21:07.570Z"
+          }
+        }
+      }
+    },
+    {
+      "reason": "sdk-version-bump-or-duplicate-desktop-release",
+      "item": {
+        "id": "auto-qwen-574e80617d01f5c011da",
+        "company": "qwen",
+        "product": "Qwen Code",
+        "kind": "feature",
+        "date": "2026-10-15",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/desktop-v0.25.2",
+        "title": {
+          "en": "Qwen Code Desktop v0.25.2 Update",
+          "tr": "Qwen Code Desktop v0.25.2 Güncellemesi"
+        },
+        "summary": {
+          "en": "Connector and broker robustness updates were made for the managed agent.",
+          "tr": "Yönetilen aracı için bağlayıcı ve aracı dayanıklılığı güncellemeleri yapıldı."
+        },
+        "highlights": {
+          "en": [
+            "Connector and broker robustness was improved for the managed agent."
+          ],
+          "tr": [
+            "Yönetilen aracı için bağlayıcı ve aracı dayanıklılığı iyileştirildi."
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The source text does not specify a confirmed availability date. See the official announcement.",
+          "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "qwen-code",
+          "sourceId": "QwenLM/qwen-code:414036138",
+          "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+          "translation": "ai-edited",
+          "originalLanguage": "und",
+          "excerpt": "extractive",
+          "editing": {
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "promptVersion": "bilingual-editor-v2",
+            "sourceHash": "8d766204c4c816608614e5bffdd53d0404128008077e5a40e93f0ec78edbc68c",
+            "original": {
+              "title": "Qwen Code: Qwen Code Desktop v0.25.2",
+              "summary": "fix(managed-agent): connector and broker robustness from the #12692 R2 review by @wenshao in https://github.com/QwenLM/qwen-code/pull/13330",
+              "highlights": [
+                "fix(managed-agent): connector and broker robustness from the #12692 R2 review by @wenshao in https://github.com/QwenLM/qwen-code/pull/13330"
+              ]
+            },
+            "evidence": {
+              "needsReview": false,
+              "en": {
+                "title": {
+                  "text": "Qwen Code Desktop v0.25.2 Update",
+                  "evidence": "Qwen Code: Qwen Code Desktop v0.25.2"
+                },
+                "summary": {
+                  "text": "Connector and broker robustness updates were made for the managed agent.",
+                  "evidence": "fix(managed-agent): connector and broker robustness from the #12692 R2 review by @wenshao in https://github.com/QwenLM/qwen-code/pull/13330"
+                },
+                "highlights": [
+                  {
+                    "text": "Connector and broker robustness was improved for the managed agent.",
+                    "evidence": "fix(managed-agent): connector and broker robustness from the #12692 R2 review by @wenshao in https://github.com/QwenLM/qwen-code/pull/13330"
+                  }
+                ],
+                "releaseTiming": {
+                  "text": "",
+                  "evidence": ""
+                }
+              },
+              "tr": {
+                "title": {
+                  "text": "Qwen Code Desktop v0.25.2 Güncellemesi",
+                  "evidence": "Qwen Code: Qwen Code Desktop v0.25.2"
+                },
+                "summary": {
+                  "text": "Yönetilen aracı için bağlayıcı ve aracı dayanıklılığı güncellemeleri yapıldı.",
+                  "evidence": "fix(managed-agent): connector and broker robustness from the #12692 R2 review by @wenshao in https://github.com/QwenLM/qwen-code/pull/13330"
+                },
+                "highlights": [
+                  {
+                    "text": "Yönetilen aracı için bağlayıcı ve aracı dayanıklılığı iyileştirildi.",
+                    "evidence": "fix(managed-agent): connector and broker robustness from the #12692 R2 review by @wenshao in https://github.com/QwenLM/qwen-code/pull/13330"
+                  }
+                ],
+                "releaseTiming": {
+                  "text": "",
+                  "evidence": ""
+                }
+              }
+            },
+            "editedAt": "2026-10-18T22:21:07.570Z"
+          }
+        }
+      }
+    },
+    {
+      "reason": "sdk-version-bump-or-duplicate-desktop-release",
+      "item": {
+        "id": "auto-qwen-249f1c346057e761a79d",
+        "company": "qwen",
+        "product": "Qwen Code",
+        "kind": "api_update",
+        "date": "2026-10-11",
+        "url": "https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.19",
+        "title": {
+          "en": "Qwen Code SDK TypeScript v0.1.19 Released",
+          "tr": "Qwen Code SDK TypeScript v0.1.19 Çıktı"
+        },
+        "summary": {
+          "en": "This SDK release bundles CLI version 0.25.1.",
+          "tr": "Bu SDK sürümü, CLI sürüm 0.25.1'i içermektedir."
+        },
+        "highlights": {
+          "en": [
+            "This SDK release bundles CLI version 0.25.1."
+          ],
+          "tr": [
+            "Bu SDK sürümü, CLI sürüm 0.25.1'i içermektedir."
+          ]
+        },
+        "impact": {
+          "en": "See the official announcement for details.",
+          "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+        },
+        "availability": {
+          "en": "Check the official source for access conditions.",
+          "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+        },
+        "releaseTiming": {
+          "en": "The source text does not specify a confirmed availability date. See the official announcement.",
+          "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
+        },
+        "audience": "developer",
+        "preview": false,
+        "provenance": {
+          "mode": "automatic",
+          "verification": "official-source",
+          "adapterId": "qwen-code",
+          "sourceId": "QwenLM/qwen-code:409632185",
+          "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+          "translation": "ai-edited",
+          "originalLanguage": "und",
+          "excerpt": "extractive",
+          "editing": {
+            "provider": "gemini",
+            "model": "gemini-3.5-flash-lite",
+            "promptVersion": "bilingual-editor-v2",
+            "sourceHash": "f3e87e1641573da5fee80be27ae4731b8975c021f062790afba2682c30bfcaa8",
+            "original": {
+              "title": "Qwen Code: SDK TypeScript Release v0.1.19",
+              "summary": "This SDK release bundles CLI version: 0.25.1",
+              "highlights": [
+                "This SDK release bundles CLI version: 0.25.1"
+              ]
+            },
+            "evidence": {
+              "needsReview": false,
+              "en": {
+                "title": {
+                  "text": "Qwen Code SDK TypeScript v0.1.19 Released",
+                  "evidence": "Qwen Code: SDK TypeScript Release v0.1.19"
+                },
+                "summary": {
+                  "text": "This SDK release bundles CLI version 0.25.1.",
+                  "evidence": "This SDK release bundles CLI version: 0.25.1"
+                },
+                "highlights": [
+                  {
+                    "text": "This SDK release bundles CLI version 0.25.1.",
+                    "evidence": "This SDK release bundles CLI version: 0.25.1"
+                  }
+                ],
+                "releaseTiming": {
+                  "text": "",
+                  "evidence": ""
+                }
+              },
+              "tr": {
+                "title": {
+                  "text": "Qwen Code SDK TypeScript v0.1.19 Çıktı",
+                  "evidence": "Qwen Code: SDK TypeScript Release v0.1.19"
+                },
+                "summary": {
+                  "text": "Bu SDK sürümü, CLI sürüm 0.25.1'i içermektedir.",
+                  "evidence": "This SDK release bundles CLI version: 0.25.1"
+                },
+                "highlights": [
+                  {
+                    "text": "Bu SDK sürümü, CLI sürüm 0.25.1'i içermektedir.",
+                    "evidence": "This SDK release bundles CLI version: 0.25.1"
+                  }
+                ],
+                "releaseTiming": {
+                  "text": "",
+                  "evidence": ""
+                }
+              }
+            },
+            "editedAt": "2026-10-18T22:21:57.103Z"
+          }
+        }
+      }
+    }
+  ]
+}
