@@ -141,16 +141,6 @@
       "description": "OpenAI is preparing its next internal security sprint with Cathedral Systems to test and strengthen its defenses using AI."
     },
     {
-      "id": "1938c9c625dd8ff65e46",
-      "adapterId": "mistral-news",
-      "company": "mistral",
-      "reason": "needs-editorial-classification",
-      "title": "Le Chonk: Built for Coders, Trusted by Defenders.",
-      "url": "https://mistral.ai/news/mistral-large-4-oss/",
-      "publishedAt": "Thu, 29 Oct 2026 12:00:07 GMT",
-      "description": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe."
-    },
-    {
       "id": "19f0127c66c5f22cea52",
       "adapterId": "openai-news",
       "company": "openai",
@@ -229,16 +219,6 @@
       "url": "https://github.com/openai/codex/releases/tag/libcap-v2.75",
       "publishedAt": "2026-11-03T23:04:31Z",
       "description": "Mirror of the unmodified libcap 2.75 source archive used to build Bubblewrap for Codex's Linux musl packages.\nUpstream archive\nSHA-256 for libcap-2.75.tar.xz is de4e7e064c9ba451d5234dd46e897d7c71c96a9ebf9a0c445bc04f4742d83632."
-    },
-    {
-      "id": "2f4da112d52c2d7e1fd3",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "How to use Gemini to update your resume",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
-      "publishedAt": "Thu, 29 Oct 2026 11:33:00 +0000",
-      "description": "Turn raw notes into high-impact, ATS-friendly resume bullets using Gemini. Follow these four steps to polish your professional profile. Get the details."
     },
     {
       "id": "2facf3bb3b030b299ce1",
@@ -449,16 +429,6 @@
       "url": "https://openai.com/index/chatgpt-plus-for-veterans",
       "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT",
       "description": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers."
-    },
-    {
-      "id": "6203d167ad5d6f72f0b1",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "An updated Model Spec for more capable and beneficial AI",
-      "url": "https://openai.com/index/updated-model-spec",
-      "publishedAt": "Thu, 29 Oct 2026 17:00:00 GMT",
-      "description": "OpenAI’s updated Model Spec outlines five core values to guide more capable AI toward sound judgment, human agency, and faithfulness to human intent."
     },
     {
       "id": "620bd934524f67ca5e1d",
@@ -761,16 +731,6 @@
       "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery."
     },
     {
-      "id": "a50f2b08db62519e5435",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "How we detect frontier model misalignment",
-      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "publishedAt": "Thu, 29 Oct 2026 09:00:00 GMT",
-      "description": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate."
-    },
-    {
       "id": "a92603a9e90269141de0",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -881,16 +841,6 @@
       "description": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT."
     },
     {
-      "id": "d6aa35667380334a030c",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Credit Saison achieves 954% ROI in a ChatGPT Enterprise pilot",
-      "url": "https://openai.com/index/credit-saison",
-      "publishedAt": "Thu, 29 Oct 2026 00:00:00 GMT",
-      "description": "Credit Saison’s ChatGPT Enterprise pilot delivered 954% ROI. See how leaders and employees helped turn the results into companywide adoption."
-    },
-    {
       "id": "d76053fda85aa2069c4c",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -981,16 +931,6 @@
       "description": "Release 0.168.0-alpha.2"
     },
     {
-      "id": "ed439c957267a914a9cc",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.166.0-alpha.6",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.166.0-alpha.6",
-      "publishedAt": "2026-10-29T01:41:25Z",
-      "description": "Release 0.166.0-alpha.6"
-    },
-    {
       "id": "edit-auto-gemini-b4e7eb6b90620c55fa13",
       "adapterId": "gemini-cli",
       "company": "gemini",
@@ -1035,16 +975,6 @@
       "url": "https://openai.com/business/customer-stories/shield",
       "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
       "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
-    },
-    {
-      "id": "f0efe6b7d78035b04147",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "How Ropes & Gray is developing AI for transactional diligence",
-      "url": "https://openai.com/index/ropes-gray-ai-diligence",
-      "publishedAt": "Thu, 29 Oct 2026 07:00:00 GMT",
-      "description": "Ropes & Gray is developing AI for transactional diligence with OpenAI. Lawyers review grouped documents, summaries, and reports before advising clients."
     },
     {
       "id": "f301e74e982fb8f0f9e5",
