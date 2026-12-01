@@ -91,16 +91,6 @@
       "description": "Release 0.167.0-alpha.3.2"
     },
     {
-      "id": "0d43f0a64341ec8527ed",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Fair use benefits everyone",
-      "url": "https://openai.com/index/fair-use-benefits-everyone",
-      "publishedAt": "Fri, 30 Oct 2026 00:00:00 GMT",
-      "description": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation."
-    },
-    {
       "id": "116f51a039753407c8d7",
       "adapterId": "openai-news",
       "company": "openai",
@@ -221,16 +211,6 @@
       "description": "Mirror of the unmodified libcap 2.75 source archive used to build Bubblewrap for Codex's Linux musl packages.\nUpstream archive\nSHA-256 for libcap-2.75.tar.xz is de4e7e064c9ba451d5234dd46e897d7c71c96a9ebf9a0c445bc04f4742d83632."
     },
     {
-      "id": "2facf3bb3b030b299ce1",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Community safety report and new protections for teens",
-      "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "publishedAt": "Fri, 30 Oct 2026 09:00:00 GMT",
-      "description": "OpenAI is strengthening violence prevention in ChatGPT with expanded safeguards, earlier interventions, and a new commitment to public safety reporting."
-    },
-    {
       "id": "301859cccbcec636eeb5",
       "adapterId": "openai-news",
       "company": "openai",
@@ -329,16 +309,6 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0-nightly.20261101.g6814e00d6",
       "publishedAt": "2026-11-01T01:14:56Z",
       "description": ""
-    },
-    {
-      "id": "4a3aa5137215c05dbfc6",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Making it easier for websites to express AI training preferences",
-      "url": "https://openai.com/index/helping-websites-express-ai-training-preferences",
-      "publishedAt": "Fri, 30 Oct 2026 09:30:00 GMT",
-      "description": "OpenAI will honor a shared robots.txt signal to help website operators communicate their AI training preferences to participating providers."
     },
     {
       "id": "536dcdb90baaa1e84ea0",
@@ -1713,6 +1683,96 @@
       "description": "Changelog for v0.70.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30361",
       "sourceHash": "b3d4c46fff35ca6be9662741cad1a109e0206d194a6a0ad51b907a639d58f8af",
       "promptVersion": "bilingual-editor-v3"
+    },
+    {
+      "id": "bfe5ff517401672291f4",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "publishedAt": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+    },
+    {
+      "id": "65ba037567d80f740f17",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
+    },
+    {
+      "id": "5b3e92d3b8a27f226a38",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "publishedAt": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
+    },
+    {
+      "id": "c506e19ffd8cf934796c",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.12",
+      "publishedAt": "2026-12-01T03:32:04Z",
+      "description": "Release 0.174.0-alpha.12"
+    },
+    {
+      "id": "73ca6945754a26f74986",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.11",
+      "publishedAt": "2026-12-01T01:20:41Z",
+      "description": "Release 0.174.0-alpha.11"
+    },
+    {
+      "id": "125b7ed850457e2a2c7b",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.174.0-alpha.10",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.10",
+      "publishedAt": "2026-11-30T23:02:56Z",
+      "description": "Release 0.174.0-alpha.10"
+    },
+    {
+      "id": "14e1235adfa37289186a",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "What this year’s Black Friday trends say about how people shop",
+      "url": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+      "publishedAt": "Mon, 30 Nov 2026 19:00:00 +0000",
+      "description": "This year’s Black Friday trends reveal how shoppers used AI to research, compare, and find gifts."
+    },
+    {
+      "id": "b6c15f94c18d0a5ca7a7",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "publishedAt": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering."
+    },
+    {
+      "id": "b38bb188830bc94eb719",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Gemini CLI: Release v0.73.0-nightly.20261201.g60f8082b1",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1",
+      "publishedAt": "2026-12-01T01:36:53Z",
+      "description": ""
     }
   ]
 }

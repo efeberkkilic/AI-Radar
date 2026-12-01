@@ -2,6 +2,150 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-anthropic-844fad51986edc7b6eea",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-11-30",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "title": {
+        "en": "Claude Code: v2.1.333",
+        "tr": "Claude Code: v2.1.333"
+      },
+      "summary": {
+        "en": "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch",
+        "tr": "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch"
+      },
+      "highlights": {
+        "en": [
+          "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch"
+        ],
+        "tr": [
+          "Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:463814025",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-287958108fe448eee223",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-11-30",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1",
+      "title": {
+        "en": "Gemini CLI: Release v0.73.0-nightly.20261130.g60f8082b1",
+        "tr": "Gemini CLI: Release v0.73.0-nightly.20261130.g60f8082b1"
+      },
+      "summary": {
+        "en": "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426",
+        "tr": "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+      },
+      "highlights": {
+        "en": [
+          "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+        ],
+        "tr": [
+          "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:463831667",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-mistral-5d1d54e36eb43e67cb01",
+      "company": "mistral",
+      "product": "Mistral",
+      "kind": "model",
+      "date": "2026-11-30",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "title": {
+        "en": "Introducing Mistral Multimodal Embed",
+        "tr": "Introducing Mistral Multimodal Embed"
+      },
+      "summary": {
+        "en": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+        "tr": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment."
+      },
+      "highlights": {
+        "en": [
+          "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment."
+        ],
+        "tr": [
+          "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "mistral-news",
+        "sourceId": "https://mistral.ai/news/mistral-multimodal-embed/",
+        "sourceUrl": "https://mistral.ai/news/rss",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-qwen-d2f44bf5a465522a48f1",
       "company": "qwen",
       "product": "Qwen Code",
@@ -8179,427 +8323,7 @@
           "editedAt": "2026-11-14T07:16:49.346Z"
         }
       }
-    },
-    {
-      "id": "auto-anthropic-3dfdb8bbb9621425c78c",
-      "company": "anthropic",
-      "product": "Claude Code",
-      "kind": "feature",
-      "date": "2026-10-31",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.316",
-      "title": {
-        "en": "Claude Code v2.1.316",
-        "tr": "Claude Code v2.1.316"
-      },
-      "summary": {
-        "en": "Added CLAUDE_CODE_DISABLE_ULTRATHINK to disable the ultrathink keyword.",
-        "tr": "ultrathink anahtar kelimesini devre dışı bırakan CLAUDE_CODE_DISABLE_ULTRATHINK eklendi."
-      },
-      "highlights": {
-        "en": [
-          "Added CLAUDE_CODE_DISABLE_ULTRATHINK to turn off the ultrathink keyword."
-        ],
-        "tr": [
-          "ultrathink anahtar kelimesini kapatan CLAUDE_CODE_DISABLE_ULTRATHINK eklendi."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "claude-code",
-        "sourceId": "anthropics/claude-code:429617179",
-        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "43ddb967171c9583ff6d3b9b9d0803264d11f354a0f64ac428a673af5bb27509",
-          "original": {
-            "title": "Claude Code: v2.1.316",
-            "summary": "Added CLAUDE_CODE_DISABLE_ULTRATHINK, which turns the ultrathink keyword off",
-            "highlights": [
-              "Added CLAUDE_CODE_DISABLE_ULTRATHINK, which turns the ultrathink keyword off"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Claude Code v2.1.316",
-                "evidence": "Claude Code: v2.1.316"
-              },
-              "summary": {
-                "text": "Added CLAUDE_CODE_DISABLE_ULTRATHINK to disable the ultrathink keyword.",
-                "evidence": "Added CLAUDE_CODE_DISABLE_ULTRATHINK, which turns the ultrathink keyword off"
-              },
-              "highlights": [
-                {
-                  "text": "Added CLAUDE_CODE_DISABLE_ULTRATHINK to turn off the ultrathink keyword.",
-                  "evidence": "Added CLAUDE_CODE_DISABLE_ULTRATHINK, which turns the ultrathink keyword off"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Claude Code v2.1.316",
-                "evidence": "Claude Code: v2.1.316"
-              },
-              "summary": {
-                "text": "ultrathink anahtar kelimesini devre dışı bırakan CLAUDE_CODE_DISABLE_ULTRATHINK eklendi.",
-                "evidence": "Added CLAUDE_CODE_DISABLE_ULTRATHINK, which turns the ultrathink keyword off"
-              },
-              "highlights": [
-                {
-                  "text": "ultrathink anahtar kelimesini kapatan CLAUDE_CODE_DISABLE_ULTRATHINK eklendi.",
-                  "evidence": "Added CLAUDE_CODE_DISABLE_ULTRATHINK, which turns the ultrathink keyword off"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-10-31T09:20:49.186Z"
-        }
-      }
-    },
-    {
-      "id": "auto-gemini-50a82ecad674e3c3a198",
-      "company": "gemini",
-      "product": "Gemini CLI",
-      "kind": "feature",
-      "date": "2026-10-31",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0-nightly.20261031.g6814e00d6",
-      "title": {
-        "en": "Gemini CLI v0.67.0-nightly.20261031.g6814e00d6 Released",
-        "tr": "Gemini CLI v0.67.0-nightly.20261031.g6814e00d6 Çıktı"
-      },
-      "summary": {
-        "en": "This release fixes the core functionality to honor .git/info/exclude and core.excludesFile in the shadow repository.",
-        "tr": "Bu sürüm, gölge depoda .git/info/exclude ve core.excludesFile dosyalarının dikkate alınmasını sağlayacak şekilde çekirdeği düzeltir."
-      },
-      "highlights": {
-        "en": [
-          "The core now honors .git/info/exclude and core.excludesFile in the shadow repository."
-        ],
-        "tr": [
-          "Çekirdek artık gölge depoda .git/info/exclude ve core.excludesFile dosyalarını dikkate alıyor."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": true,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-cli",
-        "sourceId": "google-gemini/gemini-cli:429637949",
-        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "7c955bb10677089851691c652f1464f7d49400caf6cbc37b6e70875cfe3fd2cc",
-          "original": {
-            "title": "Gemini CLI: Release v0.67.0-nightly.20261031.g6814e00d6",
-            "summary": "fix(core): honor .git/info/exclude and core.excludesFile in shadow repo by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30034",
-            "highlights": [
-              "fix(core): honor .git/info/exclude and core.excludesFile in shadow repo by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30034"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Gemini CLI v0.67.0-nightly.20261031.g6814e00d6 Released",
-                "evidence": "Gemini CLI: Release v0.67.0-nightly.20261031.g6814e00d6"
-              },
-              "summary": {
-                "text": "This release fixes the core functionality to honor .git/info/exclude and core.excludesFile in the shadow repository.",
-                "evidence": "fix(core): honor .git/info/exclude and core.excludesFile in shadow repo by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30034"
-              },
-              "highlights": [
-                {
-                  "text": "The core now honors .git/info/exclude and core.excludesFile in the shadow repository.",
-                  "evidence": "fix(core): honor .git/info/exclude and core.excludesFile in shadow repo by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30034"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Gemini CLI v0.67.0-nightly.20261031.g6814e00d6 Çıktı",
-                "evidence": "Gemini CLI: Release v0.67.0-nightly.20261031.g6814e00d6"
-              },
-              "summary": {
-                "text": "Bu sürüm, gölge depoda .git/info/exclude ve core.excludesFile dosyalarının dikkate alınmasını sağlayacak şekilde çekirdeği düzeltir.",
-                "evidence": "fix(core): honor .git/info/exclude and core.excludesFile in shadow repo by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30034"
-              },
-              "highlights": [
-                {
-                  "text": "Çekirdek artık gölge depoda .git/info/exclude ve core.excludesFile dosyalarını dikkate alıyor.",
-                  "evidence": "fix(core): honor .git/info/exclude and core.excludesFile in shadow repo by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30034"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-10-31T09:20:31.284Z"
-        }
-      }
-    },
-    {
-      "id": "auto-anthropic-846fa7927f03f696aebe",
-      "company": "anthropic",
-      "product": "Claude Code",
-      "kind": "feature",
-      "date": "2026-10-30",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.314",
-      "title": {
-        "en": "Claude Code v2.1.314",
-        "tr": "Claude Code v2.1.314"
-      },
-      "summary": {
-        "en": "Added permissions.blockWritesOutsideWorkingDirectories to refuse paths outside working directories in every permission mode.",
-        "tr": "Her izin modunda çalışma dizinleri dışındaki yolları reddeden permissions.blockWritesOutsideWorkingDirectories eklendi."
-      },
-      "highlights": {
-        "en": [
-          "Write, Edit, and NotebookEdit now refuse paths outside working directories in every permission mode via permissions.blockWritesOutsideWorkingDirectories."
-        ],
-        "tr": [
-          "Write, Edit ve NotebookEdit, permissions.blockWritesOutsideWorkingDirectories ile her izin modunda çalışma dizinleri dışındaki yolları reddeder."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "claude-code",
-        "sourceId": "anthropics/claude-code:428518421",
-        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "741968063a576217e295e26543213910e6f234a35e4506cd811d1fe0c46fc138",
-          "original": {
-            "title": "Claude Code: v2.1.314",
-            "summary": "Added permissions.blockWritesOutsideWorkingDirectories: Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode",
-            "highlights": [
-              "Added permissions.blockWritesOutsideWorkingDirectories: Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Claude Code v2.1.314",
-                "evidence": "Claude Code: v2.1.314"
-              },
-              "summary": {
-                "text": "Added permissions.blockWritesOutsideWorkingDirectories to refuse paths outside working directories in every permission mode.",
-                "evidence": "Added permissions.blockWritesOutsideWorkingDirectories: Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode"
-              },
-              "highlights": [
-                {
-                  "text": "Write, Edit, and NotebookEdit now refuse paths outside working directories in every permission mode via permissions.blockWritesOutsideWorkingDirectories.",
-                  "evidence": "Added permissions.blockWritesOutsideWorkingDirectories: Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Claude Code v2.1.314",
-                "evidence": "Claude Code: v2.1.314"
-              },
-              "summary": {
-                "text": "Her izin modunda çalışma dizinleri dışındaki yolları reddeden permissions.blockWritesOutsideWorkingDirectories eklendi.",
-                "evidence": "Added permissions.blockWritesOutsideWorkingDirectories: Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode"
-              },
-              "highlights": [
-                {
-                  "text": "Write, Edit ve NotebookEdit, permissions.blockWritesOutsideWorkingDirectories ile her izin modunda çalışma dizinleri dışındaki yolları reddeder.",
-                  "evidence": "Added permissions.blockWritesOutsideWorkingDirectories: Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-10-31T09:20:49.186Z"
-        }
-      }
-    },
-    {
-      "id": "auto-gemini-79ed600cd6dabb5bdafa",
-      "company": "gemini",
-      "product": "Gemini CLI",
-      "kind": "feature",
-      "date": "2026-10-30",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0-nightly.20261030.gb633c0703",
-      "title": {
-        "en": "Gemini CLI v0.67.0-nightly.20261030.gb633c0703 Released",
-        "tr": "Gemini CLI v0.67.0-nightly.20261030.gb633c0703 Sürümü Çıktı"
-      },
-      "summary": {
-        "en": "The update clarifies the scope, limitations, and tool landscape of Gemini CLI in the readme.",
-        "tr": "Güncelleme, benioku dosyasında Gemini CLI kapsamını, sınırlamalarını ve araç ortamını netleştiriyor."
-      },
-      "highlights": {
-        "en": [
-          "Clarified Gemini CLI scope, limitations, and tool landscape in the readme."
-        ],
-        "tr": [
-          "Benioku dosyasında Gemini CLI kapsamı, sınırlamaları ve araç ortamı netleştirildi."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": true,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-cli",
-        "sourceId": "google-gemini/gemini-cli:428557825",
-        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "1e4a3755758098f11f194482f62a24ee148976318c51cee27009ee2a4d3381f3",
-          "original": {
-            "title": "Gemini CLI: Release v0.67.0-nightly.20261030.gb633c0703",
-            "summary": "docs(readme): clarify Gemini CLI scope, limitations, and tool landscape by @LyalinDotCom in https://github.com/google-gemini/gemini-cli/pull/29995",
-            "highlights": [
-              "docs(readme): clarify Gemini CLI scope, limitations, and tool landscape by @LyalinDotCom in https://github.com/google-gemini/gemini-cli/pull/29995"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Gemini CLI v0.67.0-nightly.20261030.gb633c0703 Released",
-                "evidence": "Gemini CLI: Release v0.67.0-nightly.20261030.gb633c0703"
-              },
-              "summary": {
-                "text": "The update clarifies the scope, limitations, and tool landscape of Gemini CLI in the readme.",
-                "evidence": "docs(readme): clarify Gemini CLI scope, limitations, and tool landscape by @LyalinDotCom in https://github.com/google-gemini/gemini-cli/pull/29995"
-              },
-              "highlights": [
-                {
-                  "text": "Clarified Gemini CLI scope, limitations, and tool landscape in the readme.",
-                  "evidence": "docs(readme): clarify Gemini CLI scope, limitations, and tool landscape by @LyalinDotCom in https://github.com/google-gemini/gemini-cli/pull/29995"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Gemini CLI v0.67.0-nightly.20261030.gb633c0703 Sürümü Çıktı",
-                "evidence": "Gemini CLI: Release v0.67.0-nightly.20261030.gb633c0703"
-              },
-              "summary": {
-                "text": "Güncelleme, benioku dosyasında Gemini CLI kapsamını, sınırlamalarını ve araç ortamını netleştiriyor.",
-                "evidence": "docs(readme): clarify Gemini CLI scope, limitations, and tool landscape by @LyalinDotCom in https://github.com/google-gemini/gemini-cli/pull/29995"
-              },
-              "highlights": [
-                {
-                  "text": "Benioku dosyasında Gemini CLI kapsamı, sınırlamaları ve araç ortamı netleştirildi.",
-                  "evidence": "docs(readme): clarify Gemini CLI scope, limitations, and tool landscape by @LyalinDotCom in https://github.com/google-gemini/gemini-cli/pull/29995"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-10-31T09:20:31.284Z"
-        }
-      }
     }
   ],
-  "updatedAt": "2026-11-30T02:58:58.306Z"
+  "updatedAt": "2026-12-01T04:06:40.635Z"
 }
