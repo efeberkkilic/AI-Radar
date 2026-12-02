@@ -151,16 +151,6 @@
       "description": "All Gemini app users in the U.S. can connect Google Wallet to get responses informed by their spending habits."
     },
     {
-      "id": "1c9ba7820ff7380221ae",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.167.0-alpha.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.2",
-      "publishedAt": "2026-11-01T19:00:13Z",
-      "description": "Release 0.167.0-alpha.2"
-    },
-    {
       "id": "20382ca31a854cc273e5",
       "adapterId": "openai-news",
       "company": "openai",
@@ -169,16 +159,6 @@
       "url": "https://openai.com/index/control-room",
       "publishedAt": "Mon, 09 Nov 2026 13:00:00 GMT",
       "description": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
-    },
-    {
-      "id": "22f3e5e4fbc38ae1e6ef",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.167.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3",
-      "publishedAt": "2026-11-01T22:26:17Z",
-      "description": "Release 0.167.0-alpha.3"
     },
     {
       "id": "22f97b8c21e1f2dbd3b8",
@@ -299,16 +279,6 @@
       "url": "https://openai.com/index/kuken",
       "publishedAt": "Mon, 09 Nov 2026 08:00:00 GMT",
       "description": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
-    },
-    {
-      "id": "46ecfe4bad49982318bd",
-      "adapterId": "gemini-cli",
-      "company": "gemini",
-      "reason": "insufficient-source-description",
-      "title": "Gemini CLI: Release v0.67.0-nightly.20261101.g6814e00d6",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0-nightly.20261101.g6814e00d6",
-      "publishedAt": "2026-11-01T01:14:56Z",
-      "description": ""
     },
     {
       "id": "536dcdb90baaa1e84ea0",
@@ -1853,6 +1823,116 @@
       "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
       "publishedAt": "Tue, 01 Dec 2026 17:00:00 +0000",
       "description": "Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking."
+    },
+    {
+      "id": "37c7e6681d03af36e707",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publishedAt": "Wed, 02 Dec 2026 00:00:00 GMT",
+      "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+    },
+    {
+      "id": "df6cbe5c7158c5913e05",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.9",
+      "publishedAt": "2026-12-02T16:46:45Z",
+      "description": "Release 0.175.0-alpha.9"
+    },
+    {
+      "id": "8b6a7ffeba0a4f9c4e97",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.8",
+      "publishedAt": "2026-12-02T15:15:20Z",
+      "description": "Release 0.175.0-alpha.8"
+    },
+    {
+      "id": "35299edeb8f7299d008d",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.7",
+      "publishedAt": "2026-12-02T13:45:49Z",
+      "description": "Release 0.175.0-alpha.7"
+    },
+    {
+      "id": "1fcd15fa0c6424e93bca",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.6",
+      "publishedAt": "2026-12-02T12:28:27Z",
+      "description": "Release 0.175.0-alpha.6"
+    },
+    {
+      "id": "82f2826f14d76e4aa71e",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5",
+      "publishedAt": "2026-12-02T11:47:00Z",
+      "description": "Release 0.175.0-alpha.5"
+    },
+    {
+      "id": "2fccc0ffc3c94e3b3e90",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.4",
+      "publishedAt": "2026-12-02T10:24:39Z",
+      "description": "Release 0.175.0-alpha.4"
+    },
+    {
+      "id": "c29848650860ca15d588",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.3",
+      "publishedAt": "2026-12-02T09:06:04Z",
+      "description": "Release 0.175.0-alpha.3"
+    },
+    {
+      "id": "f0c10482d460f0438709",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.2",
+      "publishedAt": "2026-12-02T07:47:58Z",
+      "description": "Release 0.175.0-alpha.2"
+    },
+    {
+      "id": "8fde56e0edd3d56736f6",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.1",
+      "publishedAt": "2026-12-02T06:22:10Z",
+      "description": "Release 0.175.0-alpha.1"
+    },
+    {
+      "id": "633c075729e64b00953c",
+      "adapterId": "mistral-news",
+      "company": "mistral",
+      "reason": "needs-editorial-classification",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "publishedAt": "Wed, 02 Dec 2026 10:46:44 GMT",
+      "description": "Keyrings introduces a distortion-free LLM watermarking method using Gumbel-max sampling with secret PRF keys, ensuring undistorted token distributions while maintaining diversity through multiple hidden keyrings and optional Gaussian-copula mixing. Its detector, TextOrca, provides exact conservative p-values via probability-binned weighting, outperforming ex"
     }
   ]
 }

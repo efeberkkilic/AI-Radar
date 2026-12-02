@@ -2,6 +2,390 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-gemini-28f434a7aea822de9eea",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-02",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2",
+      "title": {
+        "en": "Gemini CLI: Release v0.73.0-preview.2",
+        "tr": "Gemini CLI: Release v0.73.0-preview.2"
+      },
+      "summary": {
+        "en": "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426",
+        "tr": "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+      },
+      "highlights": {
+        "en": [
+          "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+        ],
+        "tr": [
+          "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:465854420",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-6b41150c3d047179fe1b",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-02",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0",
+      "title": {
+        "en": "Gemini CLI: Release v0.72.0",
+        "tr": "Gemini CLI: Release v0.72.0"
+      },
+      "summary": {
+        "en": "Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380",
+        "tr": "Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380"
+      },
+      "highlights": {
+        "en": [
+          "Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380"
+        ],
+        "tr": [
+          "Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:465865295",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-748ff4f5fef43ad780a1",
+      "company": "gemini",
+      "product": "Gemini",
+      "kind": "model",
+      "date": "2026-12-02",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+      "title": {
+        "en": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "tr": "Introducing Gemini 4 Live and Gemini 4 Live Translate"
+      },
+      "summary": {
+        "en": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear.",
+        "tr": "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear."
+      },
+      "highlights": {
+        "en": [
+          "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear."
+        ],
+        "tr": [
+          "Gemini 4 Live and Gemini 4 Live Translate bring faster audio and live translation, 2,000+ voices, proactive video, and intelligent eyewear."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-blog",
+        "sourceId": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/rss/",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-a48e9110af0702cb7153",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-02",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261202.ge98c23e8a",
+      "title": {
+        "en": "Gemini CLI: Release v0.73.0-nightly.20261202.ge98c23e8a",
+        "tr": "Gemini CLI: Release v0.73.0-nightly.20261202.ge98c23e8a"
+      },
+      "summary": {
+        "en": "fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493",
+        "tr": "fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493"
+      },
+      "highlights": {
+        "en": [
+          "fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493"
+        ],
+        "tr": [
+          "fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:465688132",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-mistral-8b1ff921947f21142a98",
+      "company": "mistral",
+      "product": "Mistral",
+      "kind": "feature",
+      "date": "2026-12-02",
+      "url": "https://mistral.ai/news/content-authenticity",
+      "title": {
+        "en": "Content authenticity and detection tools for generative AI transparency",
+        "tr": "Content authenticity and detection tools for generative AI transparency"
+      },
+      "summary": {
+        "en": "Mistral has introduced generative output marking and detection in its products, combining watermarking and metadata (following the C2PA standard) to identify AI-generated content efficiently.",
+        "tr": "Mistral has introduced generative output marking and detection in its products, combining watermarking and metadata (following the C2PA standard) to identify AI-generated content efficiently."
+      },
+      "highlights": {
+        "en": [
+          "Mistral has introduced generative output marking and detection in its products, combining watermarking and metadata (following the C2PA standard) to identify AI-generated content efficiently."
+        ],
+        "tr": [
+          "Mistral has introduced generative output marking and detection in its products, combining watermarking and metadata (following the C2PA standard) to identify AI-generated content efficiently."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "mistral-news",
+        "sourceId": "https://mistral.ai/news/content-authenticity/",
+        "sourceUrl": "https://mistral.ai/news/rss",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-mistral-bbe7d5f6d624fbb98693",
+      "company": "mistral",
+      "product": "Mistral",
+      "kind": "model",
+      "date": "2026-12-02",
+      "url": "https://mistral.ai/news/glm-5-4",
+      "title": {
+        "en": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+        "tr": "GLM-5.4 is now available on Mistral Cloud, on day zero."
+      },
+      "summary": {
+        "en": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+        "tr": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
+      },
+      "highlights": {
+        "en": [
+          "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
+        ],
+        "tr": [
+          "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "mistral-news",
+        "sourceId": "https://mistral.ai/news/glm-5-4/",
+        "sourceUrl": "https://mistral.ai/news/rss",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-openai-6197f169a9798d640472",
+      "company": "openai",
+      "product": "Codex",
+      "kind": "feature",
+      "date": "2026-12-02",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "title": {
+        "en": "Codex: 0.173.0",
+        "tr": "Codex: 0.173.0"
+      },
+      "summary": {
+        "en": "Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)",
+        "tr": "Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)"
+      },
+      "highlights": {
+        "en": [
+          "Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)"
+        ],
+        "tr": [
+          "Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-codex",
+        "sourceId": "openai/codex:465721177",
+        "sourceUrl": "https://github.com/openai/codex/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-3274f60ce13b3170fea7",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-02",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+      "title": {
+        "en": "Qwen Code: Release v0.29.2",
+        "tr": "Qwen Code: Release v0.29.2"
+      },
+      "summary": {
+        "en": "New read-only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user-invocable Session Skills. (#18674)",
+        "tr": "New read-only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user-invocable Session Skills. (#18674)"
+      },
+      "highlights": {
+        "en": [
+          "New read-only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user-invocable Session Skills. (#18674)"
+        ],
+        "tr": [
+          "New read-only API GET /v1/agents/sessions/{sessionId}/skills returns ordered names and descriptions of user-invocable Session Skills. (#18674)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:465663303",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-anthropic-c36600fcc151e4b99ea1",
       "company": "anthropic",
       "product": "Claude Code",
@@ -8469,5 +8853,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T22:37:24.194Z"
+  "updatedAt": "2026-12-02T17:53:16.038Z"
 }
