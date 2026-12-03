@@ -2,6 +2,198 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-anthropic-0c7f3c53c852ec510dd7",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-03",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "title": {
+        "en": "Claude Code: v2.1.335",
+        "tr": "Claude Code: v2.1.335"
+      },
+      "summary": {
+        "en": "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
+        "tr": "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans"
+      },
+      "highlights": {
+        "en": [
+          "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans"
+        ],
+        "tr": [
+          "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:466942621",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-b6e455ae01df7b6ffbab",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "feature",
+      "date": "2026-12-03",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a",
+      "title": {
+        "en": "Gemini CLI: Release v0.73.0-nightly.20261203.gd2d10b90a",
+        "tr": "Gemini CLI: Release v0.73.0-nightly.20261203.gd2d10b90a"
+      },
+      "summary": {
+        "en": "fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415",
+        "tr": "fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415"
+      },
+      "highlights": {
+        "en": [
+          "fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415"
+        ],
+        "tr": [
+          "fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:467121937",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-mistral-33510c0020d004d60d46",
+      "company": "mistral",
+      "product": "Mistral",
+      "kind": "model",
+      "date": "2026-12-03",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "title": {
+        "en": "Introducing Mistral Crash Dynamics.",
+        "tr": "Introducing Mistral Crash Dynamics."
+      },
+      "summary": {
+        "en": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+        "tr": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+      },
+      "highlights": {
+        "en": [
+          "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+        ],
+        "tr": [
+          "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "mistral-news",
+        "sourceId": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "sourceUrl": "https://mistral.ai/news/rss",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-65eb3c843c64907b64cc",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-03",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
+      "title": {
+        "en": "Qwen Code: Release v0.29.3",
+        "tr": "Qwen Code: Release v0.29.3"
+      },
+      "summary": {
+        "en": "Web Shell streaming status line adds an estimate tooltip, clickable stop button, clearer Esc cancel hints, and localized elapsed time in all four locales. (#18703)",
+        "tr": "Web Shell streaming status line adds an estimate tooltip, clickable stop button, clearer Esc cancel hints, and localized elapsed time in all four locales. (#18703)"
+      },
+      "highlights": {
+        "en": [
+          "Web Shell streaming status line adds an estimate tooltip, clickable stop button, clearer Esc cancel hints, and localized elapsed time in all four locales. (#18703)"
+        ],
+        "tr": [
+          "Web Shell streaming status line adds an estimate tooltip, clickable stop button, clearer Esc cancel hints, and localized elapsed time in all four locales. (#18703)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:467239014",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-gemini-28f434a7aea822de9eea",
       "company": "gemini",
       "product": "Gemini CLI",
@@ -284,6 +476,54 @@
         "adapterId": "mistral-news",
         "sourceId": "https://mistral.ai/news/glm-5-4/",
         "sourceUrl": "https://mistral.ai/news/rss",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-openai-2e597f35067148b2f136",
+      "company": "openai",
+      "product": "OpenAI",
+      "kind": "improvement",
+      "date": "2026-12-02",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "title": {
+        "en": "Joint statement on transition to post-quantum cryptography",
+        "tr": "Joint statement on transition to post-quantum cryptography"
+      },
+      "summary": {
+        "en": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+        "tr": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+      },
+      "highlights": {
+        "en": [
+          "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+        ],
+        "tr": [
+          "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-news",
+        "sourceId": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+        "sourceUrl": "https://openai.com/news/rss.xml",
         "translation": "source-original",
         "originalLanguage": "und",
         "excerpt": "extractive"
@@ -8853,5 +9093,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-02T17:53:16.038Z"
+  "updatedAt": "2026-12-03T19:22:33.696Z"
 }
