@@ -2,6 +2,102 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-openai-7f9bf841caef2400acfc",
+      "company": "openai",
+      "product": "Codex",
+      "kind": "feature",
+      "date": "2026-12-04",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "title": {
+        "en": "Codex: 0.174.0",
+        "tr": "Codex: 0.174.0"
+      },
+      "summary": {
+        "en": "Start a Cloud chat with codex --cloud, or reopen one with codex resume --cloud. Use --env to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)",
+        "tr": "Start a Cloud chat with codex --cloud, or reopen one with codex resume --cloud. Use --env to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)"
+      },
+      "highlights": {
+        "en": [
+          "Start a Cloud chat with codex --cloud, or reopen one with codex resume --cloud. Use --env to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)"
+        ],
+        "tr": [
+          "Start a Cloud chat with codex --cloud, or reopen one with codex resume --cloud. Use --env to choose an environment for a new chat. The terminal also remembers the environment you select for each project. (#65063, #65033)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-codex",
+        "sourceId": "openai/codex:468588976",
+        "sourceUrl": "https://github.com/openai/codex/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-4005e30c090b8e895366",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-04",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4",
+      "title": {
+        "en": "Qwen Code: Release v0.29.4",
+        "tr": "Qwen Code: Release v0.29.4"
+      },
+      "summary": {
+        "en": "Web Shell adds opt-in task suggestions above the welcome composer for trusted workspaces, with cached results, host-controlled refresh, and editable prompts. (#18928)",
+        "tr": "Web Shell adds opt-in task suggestions above the welcome composer for trusted workspaces, with cached results, host-controlled refresh, and editable prompts. (#18928)"
+      },
+      "highlights": {
+        "en": [
+          "Web Shell adds opt-in task suggestions above the welcome composer for trusted workspaces, with cached results, host-controlled refresh, and editable prompts. (#18928)"
+        ],
+        "tr": [
+          "Web Shell adds opt-in task suggestions above the welcome composer for trusted workspaces, with cached results, host-controlled refresh, and editable prompts. (#18928)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:468551619",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-anthropic-0c7f3c53c852ec510dd7",
       "company": "anthropic",
       "product": "Claude Code",
@@ -43,6 +139,54 @@
         "verification": "official-source",
         "adapterId": "claude-code",
         "sourceId": "anthropics/claude-code:466942621",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-anthropic-c8e71401a10cbf94e20a",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-03",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "title": {
+        "en": "Claude Code: v2.1.336",
+        "tr": "Claude Code: v2.1.336"
+      },
+      "summary": {
+        "en": "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console",
+        "tr": "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console"
+      },
+      "highlights": {
+        "en": [
+          "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console"
+        ],
+        "tr": [
+          "Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:468155424",
         "sourceUrl": "https://github.com/anthropics/claude-code/releases",
         "translation": "source-original",
         "originalLanguage": "und",
@@ -8881,217 +9025,7 @@
           "editedAt": "2026-11-14T07:14:58.141Z"
         }
       }
-    },
-    {
-      "id": "auto-anthropic-495f075ac7d6035f9f70",
-      "company": "anthropic",
-      "product": "Claude Code",
-      "kind": "feature",
-      "date": "2026-11-03",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.317",
-      "title": {
-        "en": "Claude Code v2.1.317",
-        "tr": "Claude Code v2.1.317"
-      },
-      "summary": {
-        "en": "Added a warning to /schedule when a new cloud scheduled task gets unrequested connectors and instructions on how to remove them.",
-        "tr": "Yeni bir bulut zamanlanmış görevinde istenmeyen bağlayıcılar olduğunda ve bunların nasıl kaldırılacağı konusunda /schedule komutuna bir uyarı eklendi."
-      },
-      "highlights": {
-        "en": [
-          "Added a warning to /schedule when a new cloud scheduled task receives unrequested connectors, along with removal instructions."
-        ],
-        "tr": [
-          "Yeni bir bulut zamanlanmış görevi istenmeyen bağlayıcılar içerdiğinde /schedule komutuna bir uyarı ve kaldırma talimatları eklendi."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "claude-code",
-        "sourceId": "anthropics/claude-code:432094076",
-        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "7ff67b79714551381ffee4e9a45a98f9357000c22841c741309e0376950cf9b4",
-          "original": {
-            "title": "Claude Code: v2.1.317",
-            "summary": "Added a warning to /schedule when a new cloud scheduled task gets connectors you did not ask for, with how to remove them",
-            "highlights": [
-              "Added a warning to /schedule when a new cloud scheduled task gets connectors you did not ask for, with how to remove them"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Claude Code v2.1.317",
-                "evidence": "Claude Code: v2.1.317"
-              },
-              "summary": {
-                "text": "Added a warning to /schedule when a new cloud scheduled task gets unrequested connectors and instructions on how to remove them.",
-                "evidence": "Added a warning to /schedule when a new cloud scheduled task gets connectors you did not ask for, with how to remove them"
-              },
-              "highlights": [
-                {
-                  "text": "Added a warning to /schedule when a new cloud scheduled task receives unrequested connectors, along with removal instructions.",
-                  "evidence": "Added a warning to /schedule when a new cloud scheduled task gets connectors you did not ask for, with how to remove them"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Claude Code v2.1.317",
-                "evidence": "Claude Code: v2.1.317"
-              },
-              "summary": {
-                "text": "Yeni bir bulut zamanlanmış görevinde istenmeyen bağlayıcılar olduğunda ve bunların nasıl kaldırılacağı konusunda /schedule komutuna bir uyarı eklendi.",
-                "evidence": "Added a warning to /schedule when a new cloud scheduled task gets connectors you did not ask for, with how to remove them"
-              },
-              "highlights": [
-                {
-                  "text": "Yeni bir bulut zamanlanmış görevi istenmeyen bağlayıcılar içerdiğinde /schedule komutuna bir uyarı ve kaldırma talimatları eklendi.",
-                  "evidence": "Added a warning to /schedule when a new cloud scheduled task gets connectors you did not ask for, with how to remove them"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:17:27.737Z"
-        }
-      }
-    },
-    {
-      "id": "auto-gemini-612748adaeb339204ec5",
-      "company": "gemini",
-      "product": "Gemini CLI",
-      "kind": "improvement",
-      "date": "2026-11-03",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0-nightly.20261103.g0ac57c029",
-      "title": {
-        "en": "Gemini CLI v0.67.0-nightly.20261103.g0ac57c029 Released",
-        "tr": "Gemini CLI v0.67.0-nightly.20261103.g0ac57c029 Yayınlandı"
-      },
-      "summary": {
-        "en": "An update fixes an issue where interrupted Whisper model downloads were treated as installed.",
-        "tr": "Yarıda kesilen Whisper model indirmelerinin kurulu olarak kabul edilmesi engellendi."
-      },
-      "highlights": {
-        "en": [
-          "Prevented interrupted Whisper model downloads from being treated as installed."
-        ],
-        "tr": [
-          "Yarıda kesilen Whisper model indirmelerinin kurulu olarak kabul edilmesi önlendi."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": true,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-cli",
-        "sourceId": "google-gemini/gemini-cli:432150161",
-        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "e0a2ea8e01d19f6ab11dee4ac46a66c1ca2153eceeacccee2aedd4ecfeb00047",
-          "original": {
-            "title": "Gemini CLI: Release v0.67.0-nightly.20261103.g0ac57c029",
-            "summary": "fix(core): prevent interrupted Whisper model downloads from being treated as installed by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30058",
-            "highlights": [
-              "fix(core): prevent interrupted Whisper model downloads from being treated as installed by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30058"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Gemini CLI v0.67.0-nightly.20261103.g0ac57c029 Released",
-                "evidence": "Gemini CLI: Release v0.67.0-nightly.20261103.g0ac57c029"
-              },
-              "summary": {
-                "text": "An update fixes an issue where interrupted Whisper model downloads were treated as installed.",
-                "evidence": "fix(core): prevent interrupted Whisper model downloads from being treated as installed by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30058"
-              },
-              "highlights": [
-                {
-                  "text": "Prevented interrupted Whisper model downloads from being treated as installed.",
-                  "evidence": "fix(core): prevent interrupted Whisper model downloads from being treated as installed by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30058"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Gemini CLI v0.67.0-nightly.20261103.g0ac57c029 Yayınlandı",
-                "evidence": "Gemini CLI: Release v0.67.0-nightly.20261103.g0ac57c029"
-              },
-              "summary": {
-                "text": "Yarıda kesilen Whisper model indirmelerinin kurulu olarak kabul edilmesi engellendi.",
-                "evidence": "fix(core): prevent interrupted Whisper model downloads from being treated as installed by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30058"
-              },
-              "highlights": [
-                {
-                  "text": "Yarıda kesilen Whisper model indirmelerinin kurulu olarak kabul edilmesi önlendi.",
-                  "evidence": "fix(core): prevent interrupted Whisper model downloads from being treated as installed by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30058"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:16:49.346Z"
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-03T19:22:33.696Z"
+  "updatedAt": "2026-12-04T09:58:55.703Z"
 }
