@@ -2133,6 +2133,56 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a",
       "publishedAt": "2026-12-04T01:22:17Z",
       "description": ""
+    },
+    {
+      "id": "00a52944e63aa288013e",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "publishedAt": "Fri, 04 Dec 2026 16:00:00 GMT",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "id": "ded5c1620aabf2818203",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9",
+      "publishedAt": "2026-12-04T18:11:15Z",
+      "description": "Release 0.176.0-alpha.9"
+    },
+    {
+      "id": "bed551272a7f252e812b",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.8",
+      "publishedAt": "2026-12-04T16:38:36Z",
+      "description": "Release 0.176.0-alpha.8"
+    },
+    {
+      "id": "4df4ec94071c78b547cc",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7",
+      "publishedAt": "2026-12-04T13:06:41Z",
+      "description": "Release 0.176.0-alpha.7"
+    },
+    {
+      "id": "908ded03450ba1207b38",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.6",
+      "publishedAt": "2026-12-04T11:36:26Z",
+      "description": "Release 0.176.0-alpha.6"
     }
   ]
 }
