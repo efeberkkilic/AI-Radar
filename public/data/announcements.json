@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-openai-29967a7c5c658010fb0e",
+      "company": "openai",
+      "product": "OpenAI",
+      "kind": "improvement",
+      "date": "2026-12-05",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "title": {
+        "en": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "tr": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+      },
+      "summary": {
+        "en": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "tr": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      },
+      "highlights": {
+        "en": [
+          "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+        ],
+        "tr": [
+          "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-news",
+        "sourceId": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-anthropic-fdd39f72ad9e70d7dd91",
       "company": "anthropic",
       "product": "Claude Code",
@@ -284,6 +332,110 @@
         "adapterId": "gemini-cli",
         "sourceId": "google-gemini/gemini-cli:467121937",
         "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-kimi-d33b04230811ff5c5b08",
+      "company": "kimi",
+      "product": "Kimi Code CLI",
+      "kind": "feature",
+      "date": "2026-12-03",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#v2-9-0-december-3-2026",
+      "title": {
+        "en": "Kimi Code CLI v2.9.0: Isolate parallel tasks with Git worktrees, Fullscreen TUI by default with conversation search, Load MCP tools on demand by default",
+        "tr": "Kimi Code CLI v2.9.0: Isolate parallel tasks with Git worktrees, Fullscreen TUI by default with conversation search, Load MCP tools on demand by default"
+      },
+      "summary": {
+        "en": "Run kimi -w to start a new session in an isolated worktree, optionally set a base ref with --worktree-base, or use /worktree in the TUI to list, create, switch, and delete worktrees.",
+        "tr": "Run kimi -w to start a new session in an isolated worktree, optionally set a base ref with --worktree-base, or use /worktree in the TUI to list, create, switch, and delete worktrees."
+      },
+      "highlights": {
+        "en": [
+          "Run kimi -w to start a new session in an isolated worktree, optionally set a base ref with --worktree-base, or use /worktree in the TUI to list, create, switch, and delete worktrees.",
+          "The terminal UI now starts in fullscreen mode by default, where you can press Ctrl+F or run /find to search the current conversation. Switch back to Regular under TUI mode in /settings if you prefer the classic layout.",
+          "Every MCP server's tools now load on demand by default, and session startup waits at most 2 seconds for initial discovery while slower servers keep connecting in the background, saving context and startup time."
+        ],
+        "tr": [
+          "Run kimi -w to start a new session in an isolated worktree, optionally set a base ref with --worktree-base, or use /worktree in the TUI to list, create, switch, and delete worktrees.",
+          "The terminal UI now starts in fullscreen mode by default, where you can press Ctrl+F or run /find to search the current conversation. Switch back to Regular under TUI mode in /settings if you prefer the classic layout.",
+          "Every MCP server's tools now load on demand by default, and session startup waits at most 2 seconds for initial discovery while slower servers keep connecting in the background, saving context and startup time."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "both",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "kimi-product-features",
+        "sourceId": "kimi-features:v2-9-0-december-3-2026",
+        "sourceUrl": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-kimi-dcffd230c2ad7424cb53",
+      "company": "kimi",
+      "product": "Kimi Code Desktop",
+      "kind": "feature",
+      "date": "2026-12-03",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#v1-6-0-december-3-2026",
+      "title": {
+        "en": "Kimi Code Desktop v1.6.0: Run sessions in isolated Git worktrees, Switch between personal and business workspaces, Insert skill pills mid-draft",
+        "tr": "Kimi Code Desktop v1.6.0: Run sessions in isolated Git worktrees, Switch between personal and business workspaces, Insert skill pills mid-draft"
+      },
+      "summary": {
+        "en": "Choose Worktree in the Environment selector of a local Git project to run a session on its own branch and directory, keeping parallel tasks from overwriting each other.",
+        "tr": "Choose Worktree in the Environment selector of a local Git project to run a session on its own branch and directory, keeping parallel tasks from overwriting each other."
+      },
+      "highlights": {
+        "en": [
+          "Choose Worktree in the Environment selector of a local Git project to run a session on its own branch and directory, keeping parallel tasks from overwriting each other. View and clean up existing worktrees under Settings",
+          "Use the Workspaces section in the lower-left account menu to switch between your personal workspace and joined business workspaces, with sessions and plan usage scoped to the active workspace.",
+          "Type / after a space or newline in a draft to insert a skill tag at the cursor while keeping the surrounding text, without clearing and retyping your draft."
+        ],
+        "tr": [
+          "Choose Worktree in the Environment selector of a local Git project to run a session on its own branch and directory, keeping parallel tasks from overwriting each other. View and clean up existing worktrees under Settings",
+          "Use the Workspaces section in the lower-left account menu to switch between your personal workspace and joined business workspaces, with sessions and plan usage scoped to the active workspace.",
+          "Type / after a space or newline in a draft to insert a skill tag at the cursor while keeping the surrounding text, without clearing and retyping your draft."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "both",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "kimi-product-features",
+        "sourceId": "kimi-features:v1-6-0-december-3-2026",
+        "sourceUrl": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
         "translation": "source-original",
         "originalLanguage": "und",
         "excerpt": "extractive"
@@ -8364,5 +8516,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-05T01:43:48.062Z"
+  "updatedAt": "2026-12-05T18:37:49.765Z"
 }
