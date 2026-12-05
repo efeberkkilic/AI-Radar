@@ -101,16 +101,6 @@
       "description": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce."
     },
     {
-      "id": "170ca2ab3d8903fb103c",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.167.0-alpha.3.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3.1",
-      "publishedAt": "2026-11-04T19:05:21Z",
-      "description": "Release 0.167.0-alpha.3.1"
-    },
-    {
       "id": "19fc767818346974b894",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -129,16 +119,6 @@
       "url": "https://openai.com/index/control-room",
       "publishedAt": "Mon, 09 Nov 2026 13:00:00 GMT",
       "description": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
-    },
-    {
-      "id": "22f97b8c21e1f2dbd3b8",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.168.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.1",
-      "publishedAt": "2026-11-04T02:54:53Z",
-      "description": "Release 0.168.0-alpha.1"
     },
     {
       "id": "29d1ec04fc78072b8119",
@@ -189,16 +169,6 @@
       "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
       "publishedAt": "Thu, 12 Nov 2026 09:30:00 GMT",
       "description": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth."
-    },
-    {
-      "id": "3a5eb540dc897d8b36fb",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "A thousand fewer paths to root",
-      "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-      "publishedAt": "Wed, 04 Nov 2026 08:00:00 GMT",
-      "description": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel."
     },
     {
       "id": "42fc5017e6fc828191cf",
@@ -351,16 +321,6 @@
       "description": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership."
     },
     {
-      "id": "7a13add0fd776a808f86",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.167.0-alpha.5",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.5",
-      "publishedAt": "2026-11-04T18:09:02Z",
-      "description": "Release 0.167.0-alpha.5"
-    },
-    {
       "id": "7a5acf4c05386a1133be",
       "adapterId": "openai-news",
       "company": "openai",
@@ -441,16 +401,6 @@
       "description": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work."
     },
     {
-      "id": "8db7413b116a929561f7",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "OpenAI to acquire Pierre Computer Company, Inc.",
-      "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "publishedAt": "Wed, 04 Nov 2026 14:30:00 GMT",
-      "description": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code."
-    },
-    {
       "id": "8e4ba996c71123dba1a1",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -469,16 +419,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.9",
       "publishedAt": "2026-11-10T22:09:09Z",
       "description": "Release 0.169.0-alpha.9"
-    },
-    {
-      "id": "933bb131786b902c15cc",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
-      "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "publishedAt": "Wed, 04 Nov 2026 00:00:00 GMT",
-      "description": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service."
     },
     {
       "id": "953272c82f8719c6c755",
@@ -721,28 +661,6 @@
       "description": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates."
     },
     {
-      "id": "eadb7634030489ccd193",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.168.0-alpha.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.2",
-      "publishedAt": "2026-11-04T20:47:50Z",
-      "description": "Release 0.168.0-alpha.2"
-    },
-    {
-      "id": "edit-auto-gemini-b4e7eb6b90620c55fa13",
-      "adapterId": "gemini-cli",
-      "company": "gemini",
-      "reason": "editor-invalid-text",
-      "title": "Gemini CLI: Release v0.67.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.67.0",
-      "publishedAt": "2026-11-04",
-      "description": "Changelog for v0.65.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29853",
-      "sourceHash": "fc692d37c16499174bc83f4f331cb5675ac133aa66e79e1c5a06d667abb593f4",
-      "promptVersion": "bilingual-editor-v3"
-    },
-    {
       "id": "edit-auto-gemini-cc8cd06e78286ef5e05e",
       "adapterId": "gemini-cli",
       "company": "gemini",
@@ -805,16 +723,6 @@
       "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
       "publishedAt": "Fri, 06 Nov 2026 00:00:00 GMT",
       "description": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
-    },
-    {
-      "id": "fe95a05d6ae41e61d1bf",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
-      "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "publishedAt": "Wed, 04 Nov 2026 07:00:00 GMT",
-      "description": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work."
     },
     {
       "id": "2c83e3afb3261cdcf45c",
@@ -2183,6 +2091,66 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.6",
       "publishedAt": "2026-12-04T11:36:26Z",
       "description": "Release 0.176.0-alpha.6"
+    },
+    {
+      "id": "4f4212cae1406fbd56c4",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "publishedAt": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    },
+    {
+      "id": "0f8dfaf1e24b34b9af9f",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.13",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.13",
+      "publishedAt": "2026-12-05T00:22:51Z",
+      "description": "Release 0.176.0-alpha.13"
+    },
+    {
+      "id": "147bc2b124e427e7c989",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.12",
+      "publishedAt": "2026-12-04T22:55:51Z",
+      "description": "Release 0.176.0-alpha.12"
+    },
+    {
+      "id": "c5510f422ddfcb73b135",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.11",
+      "publishedAt": "2026-12-04T21:32:47Z",
+      "description": "Release 0.176.0-alpha.11"
+    },
+    {
+      "id": "4c554d7b70ff945405e9",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.10",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10",
+      "publishedAt": "2026-12-04T19:50:11Z",
+      "description": "Release 0.176.0-alpha.10"
+    },
+    {
+      "id": "3fd9f6c9ddf4b883feda",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Gemini CLI: Release v0.73.0-nightly.20261205.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
+      "publishedAt": "2026-12-05T01:19:21Z",
+      "description": "refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601\nchore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594"
     }
   ]
 }
