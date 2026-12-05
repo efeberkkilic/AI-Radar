@@ -2151,6 +2151,36 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29",
       "publishedAt": "2026-12-05T01:19:21Z",
       "description": "refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601\nchore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594"
+    },
+    {
+      "id": "0ddd5f383466d8fd7b7f",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.16",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
+      "publishedAt": "2026-12-05T06:07:03Z",
+      "description": "Release 0.176.0-alpha.16"
+    },
+    {
+      "id": "e615a715712b7aafe7d2",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15",
+      "publishedAt": "2026-12-05T03:57:10Z",
+      "description": "Release 0.176.0-alpha.15"
+    },
+    {
+      "id": "829a6223cc0f7c673ef3",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.14",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.14",
+      "publishedAt": "2026-12-05T02:30:04Z",
+      "description": "Release 0.176.0-alpha.14"
     }
   ]
 }
