@@ -2119,6 +2119,56 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
       "publishedAt": "2026-12-05T20:46:36Z",
       "description": "Release 0.176.0-alpha.21"
+    },
+    {
+      "id": "ea0f22ba33d98bbadee4",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.25",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
+      "publishedAt": "2026-12-06T07:32:11Z",
+      "description": "Release 0.176.0-alpha.25"
+    },
+    {
+      "id": "bbf1feb56448f74911f3",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.24",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
+      "publishedAt": "2026-12-06T04:45:04Z",
+      "description": "Release 0.176.0-alpha.24"
+    },
+    {
+      "id": "fc3e06b03606897a9dba",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+      "publishedAt": "2026-12-06T02:32:13Z",
+      "description": "Release 0.176.0-alpha.23"
+    },
+    {
+      "id": "b1228c35a2fca597a072",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.22",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+      "publishedAt": "2026-12-06T00:56:11Z",
+      "description": "Release 0.176.0-alpha.22"
+    },
+    {
+      "id": "637002aa726e4f78d071",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Gemini CLI: Release v0.73.0-nightly.20261206.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
+      "publishedAt": "2026-12-06T01:17:42Z",
+      "description": ""
     }
   ]
 }
