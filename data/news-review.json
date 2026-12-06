@@ -2169,6 +2169,26 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29",
       "publishedAt": "2026-12-06T01:17:42Z",
       "description": ""
+    },
+    {
+      "id": "a8ff33c46f90417cb9a3",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.27",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
+      "publishedAt": "2026-12-06T21:49:58Z",
+      "description": "Release 0.176.0-alpha.27"
+    },
+    {
+      "id": "7ebb853ec0e09cd506a5",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.26",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+      "publishedAt": "2026-12-06T18:30:13Z",
+      "description": "Release 0.176.0-alpha.26"
     }
   ]
 }
