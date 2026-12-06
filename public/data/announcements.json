@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-qwen-f3c45014981e07373237",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-06",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "title": {
+        "en": "Qwen Code: Release v0.29.5",
+        "tr": "Qwen Code: Release v0.29.5"
+      },
+      "summary": {
+        "en": "Skill grants now run in a writable transaction, fixing HTTP 500 errors when Hosted Harness requests skills in a new Session. (#19242)",
+        "tr": "Skill grants now run in a writable transaction, fixing HTTP 500 errors when Hosted Harness requests skills in a new Session. (#19242)"
+      },
+      "highlights": {
+        "en": [
+          "Skill grants now run in a writable transaction, fixing HTTP 500 errors when Hosted Harness requests skills in a new Session. (#19242)"
+        ],
+        "tr": [
+          "Skill grants now run in a writable transaction, fixing HTTP 500 errors when Hosted Harness requests skills in a new Session. (#19242)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:471287017",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-openai-29967a7c5c658010fb0e",
       "company": "openai",
       "product": "OpenAI",
@@ -8143,5 +8191,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-06T00:35:01.271Z"
+  "updatedAt": "2026-12-06T17:16:15.387Z"
 }
