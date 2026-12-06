@@ -21,16 +21,6 @@
       "description": "Release 0.167.0-alpha.4.1"
     },
     {
-      "id": "0441b92461048af84fbd",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.168.0-alpha.6",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.6",
-      "publishedAt": "2026-11-05T19:52:28Z",
-      "description": "Release 0.168.0-alpha.6"
-    },
-    {
       "id": "0620ef42b84cb01a5981",
       "adapterId": "openai-news",
       "company": "openai",
@@ -51,16 +41,6 @@
       "description": "Release 0.167.0-alpha.4.3"
     },
     {
-      "id": "083a47146ec4f57435ef",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.168.0-alpha.7",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.7",
-      "publishedAt": "2026-11-05T22:55:03Z",
-      "description": "Release 0.168.0-alpha.7"
-    },
-    {
       "id": "098c94da63bc9b9765f5",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -69,36 +49,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.4",
       "publishedAt": "2026-11-13T18:52:02Z",
       "description": "Release 0.171.0-alpha.4"
-    },
-    {
-      "id": "09e2bd594d25728bf480",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.167.0-alpha.3.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.3.2",
-      "publishedAt": "2026-11-05T13:16:05Z",
-      "description": "Release 0.167.0-alpha.3.2"
-    },
-    {
-      "id": "116f51a039753407c8d7",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Setting a new standard for responsible AI infrastructure",
-      "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
-      "publishedAt": "Thu, 05 Nov 2026 02:00:00 GMT",
-      "description": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development."
-    },
-    {
-      "id": "118709d308ec4e15b82a",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Australian universities are creating AI-native graduates",
-      "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "publishedAt": "Thu, 05 Nov 2026 17:00:00 GMT",
-      "description": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce."
     },
     {
       "id": "19fc767818346974b894",
@@ -191,16 +141,6 @@
       "description": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
     },
     {
-      "id": "536dcdb90baaa1e84ea0",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
-      "publishedAt": "Thu, 05 Nov 2026 17:00:00 +0000",
-      "description": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing."
-    },
-    {
       "id": "54b9b0a1ad55a760881a",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -209,26 +149,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/",
       "publishedAt": "Tue, 10 Nov 2026 16:00:00 +0000",
       "description": "We’re launching Multimodal Knowledge Agent, a new benchmark to evaluate how agents reason across visually-complex multimodal tasks."
-    },
-    {
-      "id": "55a9f4ed89478d53d347",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Franklin Templeton uses OpenAI to support investment research",
-      "url": "https://openai.com/index/franklin-templeton",
-      "publishedAt": "Thu, 05 Nov 2026 00:00:00 GMT",
-      "description": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks."
-    },
-    {
-      "id": "56ebcbecf81d7196887f",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Transform a quick drawing into a live app with Gemini.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/turn-drawings-into-apps-gemini/",
-      "publishedAt": "Thu, 05 Nov 2026 17:00:00 +0000",
-      "description": "Turn your sketches into functional apps using Gemini. Upload your drawings to the Canvas tool to generate and refine code instantly. Try it now."
     },
     {
       "id": "586242fdc4c65663a9e1",
@@ -521,16 +441,6 @@
       "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery."
     },
     {
-      "id": "a92603a9e90269141de0",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.168.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0-alpha.3",
-      "publishedAt": "2026-11-05T02:34:18Z",
-      "description": "Release 0.168.0-alpha.3"
-    },
-    {
       "id": "abe01da851e32338edff",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -651,16 +561,6 @@
       "description": "Release 0.171.0-alpha.6"
     },
     {
-      "id": "e463a40c875d5be85d32",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Merge builds product and business tools with OpenAI technology",
-      "url": "https://openai.com/index/merge-builds-with-openai",
-      "publishedAt": "Thu, 05 Nov 2026 08:00:00 GMT",
-      "description": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates."
-    },
-    {
       "id": "edit-auto-gemini-cc8cd06e78286ef5e05e",
       "adapterId": "gemini-cli",
       "company": "gemini",
@@ -670,18 +570,6 @@
       "publishedAt": "2026-11-10",
       "description": "Changelog for v0.67.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29990",
       "sourceHash": "2804fa59d3ff50aabd519c29e7946ca81afb72244c28829c394d0254931853fd",
-      "promptVersion": "bilingual-editor-v3"
-    },
-    {
-      "id": "edit-auto-openai-d0fff48d13a4a7bb7b96",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "editor-needs-review",
-      "title": "Flipsnack grows product signups with conversion optimization",
-      "url": "https://openai.com/ads/customers/flipsnack",
-      "publishedAt": "2026-11-05",
-      "description": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup.",
-      "sourceHash": "8f20f9aaa32bfe1f468f66d83735be01c5799f93a504e76b669bee2d38020485",
       "promptVersion": "bilingual-editor-v3"
     },
     {
@@ -2221,6 +2109,16 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17",
       "publishedAt": "2026-12-05T12:14:51Z",
       "description": "Release 0.176.0-alpha.17"
+    },
+    {
+      "id": "fbdfac8e4eea761706be",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.21",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "publishedAt": "2026-12-05T20:46:36Z",
+      "description": "Release 0.176.0-alpha.21"
     }
   ]
 }
