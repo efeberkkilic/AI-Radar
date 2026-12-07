@@ -211,16 +211,6 @@
       "description": "Release 0.169.0-alpha.11"
     },
     {
-      "id": "65b9d7db5a3a7d690187",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
-      "url": "https://openai.com/index/partnering-with-hacktron",
-      "publishedAt": "Fri, 06 Nov 2026 08:00:00 GMT",
-      "description": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI."
-    },
-    {
       "id": "74505ef5307dd134b4bd",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -583,16 +573,6 @@
       "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
     },
     {
-      "id": "f6c59fb763114e9d57eb",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.169.0-alpha.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.2",
-      "publishedAt": "2026-11-06T22:13:30Z",
-      "description": "Release 0.169.0-alpha.2"
-    },
-    {
       "id": "fb1955d4c20cf5118dab",
       "adapterId": "openai-news",
       "company": "openai",
@@ -601,16 +581,6 @@
       "url": "https://openai.com/index/jiostar-vijay-seshadri",
       "publishedAt": "Wed, 11 Nov 2026 00:00:00 GMT",
       "description": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production."
-    },
-    {
-      "id": "fca281ab64223e00f302",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Measuring how AI agents handle everyday wet-lab science",
-      "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-      "publishedAt": "Fri, 06 Nov 2026 00:00:00 GMT",
-      "description": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
     },
     {
       "id": "2c83e3afb3261cdcf45c",
@@ -2189,6 +2159,46 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
       "publishedAt": "2026-12-06T18:30:13Z",
       "description": "Release 0.176.0-alpha.26"
+    },
+    {
+      "id": "8cae29a03535ae367d56",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.30",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+      "publishedAt": "2026-12-07T04:22:11Z",
+      "description": "Release 0.176.0-alpha.30"
+    },
+    {
+      "id": "79a9c51af0fbeac63fd8",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.29",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+      "publishedAt": "2026-12-07T02:09:12Z",
+      "description": "Release 0.176.0-alpha.29"
+    },
+    {
+      "id": "43319419285a877ca642",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.28",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+      "publishedAt": "2026-12-07T00:00:07Z",
+      "description": "Release 0.176.0-alpha.28"
+    },
+    {
+      "id": "79c88551924901699916",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Gemini CLI: Release v0.73.0-nightly.20261207.g8ba1fdb29",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29",
+      "publishedAt": "2026-12-07T01:17:52Z",
+      "description": ""
     }
   ]
 }
