@@ -2199,6 +2199,56 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29",
       "publishedAt": "2026-12-07T01:17:52Z",
       "description": ""
+    },
+    {
+      "id": "d9b547584851d2bb62d7",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.35",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
+      "publishedAt": "2026-12-07T14:10:42Z",
+      "description": "Release 0.176.0-alpha.35"
+    },
+    {
+      "id": "38983e683732add3ffd5",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.34",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34",
+      "publishedAt": "2026-12-07T13:00:12Z",
+      "description": "Release 0.176.0-alpha.34"
+    },
+    {
+      "id": "3e69d7ee25b2353b8795",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.33",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+      "publishedAt": "2026-12-07T10:51:27Z",
+      "description": "Release 0.176.0-alpha.33"
+    },
+    {
+      "id": "3cb9140bdf4647a03222",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.32",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
+      "publishedAt": "2026-12-07T08:34:42Z",
+      "description": "Release 0.176.0-alpha.32"
+    },
+    {
+      "id": "0d071b4818915907da2e",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.31",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
+      "publishedAt": "2026-12-07T07:06:03Z",
+      "description": "Release 0.176.0-alpha.31"
     }
   ]
 }

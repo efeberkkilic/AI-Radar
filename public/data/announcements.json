@@ -2,6 +2,102 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-gemini-7facd79159b8673fc4ac",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-07",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1",
+      "title": {
+        "en": "Gemini CLI: Release v0.72.1",
+        "tr": "Gemini CLI: Release v0.72.1"
+      },
+      "summary": {
+        "en": "fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593",
+        "tr": "fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593"
+      },
+      "highlights": {
+        "en": [
+          "fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593"
+        ],
+        "tr": [
+          "fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:472047545",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-46c87832f47ea44c1c94",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-07",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
+      "title": {
+        "en": "Qwen Code: Release v0.29.6",
+        "tr": "Qwen Code: Release v0.29.6"
+      },
+      "summary": {
+        "en": "feat(release): add linux-riscv64 native package for session-scan by @wenshao in https://github.com/QwenLM/qwen-code/pull/19284",
+        "tr": "feat(release): add linux-riscv64 native package for session-scan by @wenshao in https://github.com/QwenLM/qwen-code/pull/19284"
+      },
+      "highlights": {
+        "en": [
+          "feat(release): add linux-riscv64 native package for session-scan by @wenshao in https://github.com/QwenLM/qwen-code/pull/19284"
+        ],
+        "tr": [
+          "feat(release): add linux-riscv64 native package for session-scan by @wenshao in https://github.com/QwenLM/qwen-code/pull/19284"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:472559737",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-qwen-f3c45014981e07373237",
       "company": "qwen",
       "product": "Qwen Code",
@@ -7846,5 +7942,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-07T04:32:45.550Z"
+  "updatedAt": "2026-12-07T16:15:00.149Z"
 }
