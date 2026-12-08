@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-qwen-b213a9d750ec0e3c0610",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-08",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7",
+      "title": {
+        "en": "Qwen Code: Release v0.29.7",
+        "tr": "Qwen Code: Release v0.29.7"
+      },
+      "summary": {
+        "en": "feat(ci): support remote SSH Docker control for ephemeral runner manager by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/19356",
+        "tr": "feat(ci): support remote SSH Docker control for ephemeral runner manager by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/19356"
+      },
+      "highlights": {
+        "en": [
+          "feat(ci): support remote SSH Docker control for ephemeral runner manager by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/19356"
+        ],
+        "tr": [
+          "feat(ci): support remote SSH Docker control for ephemeral runner manager by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/19356"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:474040835",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-anthropic-28a65c006fd0664f0350",
       "company": "anthropic",
       "product": "Claude Code",
@@ -7885,5 +7933,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T05:12:23.888Z"
+  "updatedAt": "2026-12-08T16:51:36.806Z"
 }
