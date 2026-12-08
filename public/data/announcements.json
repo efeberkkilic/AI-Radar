@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-anthropic-28a65c006fd0664f0350",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-07",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "title": {
+        "en": "Claude Code: v2.1.339",
+        "tr": "Claude Code: v2.1.339"
+      },
+      "summary": {
+        "en": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
+        "tr": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry"
+      },
+      "highlights": {
+        "en": [
+          "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry"
+        ],
+        "tr": [
+          "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:472796646",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-gemini-7facd79159b8673fc4ac",
       "company": "gemini",
       "product": "Gemini CLI",
@@ -61,15 +109,15 @@
         "tr": "Qwen Code: Release v0.29.6"
       },
       "summary": {
-        "en": "feat(release): add linux-riscv64 native package for session-scan by @wenshao in https://github.com/QwenLM/qwen-code/pull/19284",
-        "tr": "feat(release): add linux-riscv64 native package for session-scan by @wenshao in https://github.com/QwenLM/qwen-code/pull/19284"
+        "en": "New controls and fixes for how subagents, turns, and session limits are enforced.",
+        "tr": "New controls and fixes for how subagents, turns, and session limits are enforced."
       },
       "highlights": {
         "en": [
-          "feat(release): add linux-riscv64 native package for session-scan by @wenshao in https://github.com/QwenLM/qwen-code/pull/19284"
+          "New controls and fixes for how subagents, turns, and session limits are enforced."
         ],
         "tr": [
-          "feat(release): add linux-riscv64 native package for session-scan by @wenshao in https://github.com/QwenLM/qwen-code/pull/19284"
+          "New controls and fixes for how subagents, turns, and session limits are enforced."
         ]
       },
       "impact": {
@@ -7835,112 +7883,7 @@
           "editedAt": "2026-11-14T07:18:18.224Z"
         }
       }
-    },
-    {
-      "id": "auto-qwen-b6fe7677348ce34754e5",
-      "company": "qwen",
-      "product": "Qwen Code",
-      "kind": "feature",
-      "date": "2026-11-07",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.27.0",
-      "title": {
-        "en": "Qwen Code v0.27.0 Released",
-        "tr": "Qwen Code v0.27.0 Sürümü"
-      },
-      "summary": {
-        "en": "The Web Shell now includes a task Q&A heatmap and an Ask for details side task to explain pending user question options without answering.",
-        "tr": "Web Kabuğu, bekleyen Kullanıcı Sorusu Seçeneklerini yanıtlamadan açıklayan bir görev S&C ısı haritası ve Ayrıntı iste yan görevi ekler."
-      },
-      "highlights": {
-        "en": [
-          "Web Shell adds a task Q&A heatmap and an Ask for details side task that explains pending Ask User Question options without answering."
-        ],
-        "tr": [
-          "Web Kabuğu, bekleyen Kullanıcı Sorusu Seçeneklerini yanıtlamadan açıklayan bir görev S&C ısı haritası ve Ayrıntı iste yan görevi ekler."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "qwen-code",
-        "sourceId": "QwenLM/qwen-code:437832779",
-        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "d9289ec6fe3ad7bce44aaa7e10f317de7d26a932675ca0c45c1a3241556a60df",
-          "original": {
-            "title": "Qwen Code: Release v0.27.0",
-            "summary": "Web Shell adds a task Q&A heatmap and an Ask for details side task that explains pending Ask User Question options without answering. (#16037, #16458)",
-            "highlights": [
-              "Web Shell adds a task Q&A heatmap and an Ask for details side task that explains pending Ask User Question options without answering. (#16037, #16458)"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Qwen Code v0.27.0 Released",
-                "evidence": "Qwen Code: Release v0.27.0"
-              },
-              "summary": {
-                "text": "The Web Shell now includes a task Q&A heatmap and an Ask for details side task to explain pending user question options without answering.",
-                "evidence": "Web Shell adds a task Q&A heatmap and an Ask for details side task that explains pending Ask User Question options without answering."
-              },
-              "highlights": [
-                {
-                  "text": "Web Shell adds a task Q&A heatmap and an Ask for details side task that explains pending Ask User Question options without answering.",
-                  "evidence": "Web Shell adds a task Q&A heatmap and an Ask for details side task that explains pending Ask User Question options without answering."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Qwen Code v0.27.0 Sürümü",
-                "evidence": "Qwen Code: Release v0.27.0"
-              },
-              "summary": {
-                "text": "Web Kabuğu, bekleyen Kullanıcı Sorusu Seçeneklerini yanıtlamadan açıklayan bir görev S&C ısı haritası ve Ayrıntı iste yan görevi ekler.",
-                "evidence": "Web Shell adds a task Q&A heatmap and an Ask for details side task that explains pending Ask User Question options without answering."
-              },
-              "highlights": [
-                {
-                  "text": "Web Kabuğu, bekleyen Kullanıcı Sorusu Seçeneklerini yanıtlamadan açıklayan bir görev S&C ısı haritası ve Ayrıntı iste yan görevi ekler.",
-                  "evidence": "Web Shell adds a task Q&A heatmap and an Ask for details side task that explains pending Ask User Question options without answering."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:18:18.224Z"
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-07T16:15:00.149Z"
+  "updatedAt": "2026-12-08T05:12:23.888Z"
 }

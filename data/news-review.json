@@ -511,16 +511,6 @@
       "description": "Release 0.167.0-alpha.4.2"
     },
     {
-      "id": "d8da9604f1afbcf1c130",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.169.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.3",
-      "publishedAt": "2026-11-07T19:31:41Z",
-      "description": "Release 0.169.0-alpha.3"
-    },
-    {
       "id": "df2dc18659bdff854479",
       "adapterId": "openai-news",
       "company": "openai",
@@ -2249,6 +2239,66 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
       "publishedAt": "2026-12-07T07:06:03Z",
       "description": "Release 0.176.0-alpha.31"
+    },
+    {
+      "id": "7def92379a57627253e2",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.39",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+      "publishedAt": "2026-12-08T04:11:42Z",
+      "description": "Release 0.176.0-alpha.39"
+    },
+    {
+      "id": "1dea904413de9dfdb1ac",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.38",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+      "publishedAt": "2026-12-08T01:13:03Z",
+      "description": "Release 0.176.0-alpha.38"
+    },
+    {
+      "id": "513d1f7be9801d17dcfe",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.37",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
+      "publishedAt": "2026-12-07T22:36:11Z",
+      "description": "Release 0.176.0-alpha.37"
+    },
+    {
+      "id": "69e4a03e9255f559f5c2",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.36",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36",
+      "publishedAt": "2026-12-07T20:20:11Z",
+      "description": "Release 0.176.0-alpha.36"
+    },
+    {
+      "id": "c10e06a66624682cd9a3",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "publishedAt": "Mon, 07 Dec 2026 18:00:00 +0000",
+      "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open."
+    },
+    {
+      "id": "376213400b32f2c65bb6",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Gemini CLI: Release v0.73.0-nightly.20261208.g1de1add13",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13",
+      "publishedAt": "2026-12-08T01:25:09Z",
+      "description": "chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629"
     }
   ]
 }
