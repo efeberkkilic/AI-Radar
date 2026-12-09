@@ -2349,6 +2349,106 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40",
       "publishedAt": "2026-12-08T08:06:30Z",
       "description": "Release 0.176.0-alpha.40"
+    },
+    {
+      "id": "0ebc78079e8222e35fdc",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "publishedAt": "Tue, 08 Dec 2026 18:00:00 GMT",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
+    },
+    {
+      "id": "04a1667ae8f60ec4ec0a",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "publishedAt": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+    },
+    {
+      "id": "5b5a537c13537c996885",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.177.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "publishedAt": "2026-12-09T01:18:10Z",
+      "description": "Release 0.177.0-alpha.1"
+    },
+    {
+      "id": "23c99709e0a77aaf3555",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.45",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "publishedAt": "2026-12-09T01:08:10Z",
+      "description": "Release 0.176.0-alpha.45"
+    },
+    {
+      "id": "a9a56efb3d4d5d99ea9c",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.44",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+      "publishedAt": "2026-12-08T19:36:00Z",
+      "description": "Release 0.176.0-alpha.44"
+    },
+    {
+      "id": "abb2516b37dc4730ed82",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.175.0-alpha.28.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1",
+      "publishedAt": "2026-12-08T23:48:24Z",
+      "description": "Release 0.175.0-alpha.28.1"
+    },
+    {
+      "id": "aa1550d175153866f834",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Bringing Nano Banana 3 to Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "description": "Today we're bringing Nano Banana 3 into Google Flow alongside a new image editor and dedicated image editing Flow Tools, helping creators and visual designers refine the…"
+    },
+    {
+      "id": "7af44e43fa554a4e0245",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "description": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows."
+    },
+    {
+      "id": "d65d02614003a25ecea3",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "publishedAt": "Tue, 08 Dec 2026 17:00:00 +0000",
+      "description": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits."
+    },
+    {
+      "id": "6357c1c3aa12cdd0c45e",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Gemini CLI: Release v0.73.0-nightly.20261209.g47337ee16",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16",
+      "publishedAt": "2026-12-09T01:26:13Z",
+      "description": "chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672"
     }
   ]
 }

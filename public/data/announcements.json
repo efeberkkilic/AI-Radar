@@ -2,6 +2,198 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-openai-c3a141710bb9bd56e8ac",
+      "company": "openai",
+      "product": "Codex",
+      "kind": "feature",
+      "date": "2026-12-09",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "title": {
+        "en": "Codex: 0.175.0",
+        "tr": "Codex: 0.175.0"
+      },
+      "summary": {
+        "en": "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON. (#65586)",
+        "tr": "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON. (#65586)"
+      },
+      "highlights": {
+        "en": [
+          "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON. (#65586)"
+        ],
+        "tr": [
+          "Run Cloud tasks from scripts with codex exec --cloud, resume existing Cloud threads, and stream results as JSON. (#65586)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-codex",
+        "sourceId": "openai/codex:474571381",
+        "sourceUrl": "https://github.com/openai/codex/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-anthropic-a894b76b6097773bac6b",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-08",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+      "title": {
+        "en": "Claude Code: v2.1.340",
+        "tr": "Claude Code: v2.1.340"
+      },
+      "summary": {
+        "en": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization",
+        "tr": "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization"
+      },
+      "highlights": {
+        "en": [
+          "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization"
+        ],
+        "tr": [
+          "Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:474271659",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-2d77431d7275c340b769",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "feature",
+      "date": "2026-12-08",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0",
+      "title": {
+        "en": "Gemini CLI: Release v0.74.0-preview.0",
+        "tr": "Gemini CLI: Release v0.74.0-preview.0"
+      },
+      "summary": {
+        "en": "fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415",
+        "tr": "fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415"
+      },
+      "highlights": {
+        "en": [
+          "fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415"
+        ],
+        "tr": [
+          "fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:474421576",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-cd0ba01b09f034a82a25",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-08",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "title": {
+        "en": "Gemini CLI: Release v0.73.0",
+        "tr": "Gemini CLI: Release v0.73.0"
+      },
+      "summary": {
+        "en": "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426",
+        "tr": "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+      },
+      "highlights": {
+        "en": [
+          "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+        ],
+        "tr": [
+          "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:474432267",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-qwen-b213a9d750ec0e3c0610",
       "company": "qwen",
       "product": "Qwen Code",
@@ -13,15 +205,15 @@
         "tr": "Qwen Code: Release v0.29.7"
       },
       "summary": {
-        "en": "feat(ci): support remote SSH Docker control for ephemeral runner manager by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/19356",
-        "tr": "feat(ci): support remote SSH Docker control for ephemeral runner manager by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/19356"
+        "en": "Qwen Code Desktop adds a Conversations folder setting to choose where standalone-conversation working files are stored, restarting the runtime on change. (#19468)",
+        "tr": "Qwen Code Desktop adds a Conversations folder setting to choose where standalone-conversation working files are stored, restarting the runtime on change. (#19468)"
       },
       "highlights": {
         "en": [
-          "feat(ci): support remote SSH Docker control for ephemeral runner manager by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/19356"
+          "Qwen Code Desktop adds a Conversations folder setting to choose where standalone-conversation working files are stored, restarting the runtime on change. (#19468)"
         ],
         "tr": [
-          "feat(ci): support remote SSH Docker control for ephemeral runner manager by @yiliang114 in https://github.com/QwenLM/qwen-code/pull/19356"
+          "Qwen Code Desktop adds a Conversations folder setting to choose where standalone-conversation working files are stored, restarting the runtime on change. (#19468)"
         ]
       },
       "impact": {
@@ -7933,5 +8125,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-08T16:51:36.806Z"
+  "updatedAt": "2026-12-09T02:16:37.630Z"
 }
