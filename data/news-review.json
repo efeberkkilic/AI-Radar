@@ -2449,6 +2449,16 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16",
       "publishedAt": "2026-12-09T01:26:13Z",
       "description": "chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672"
+    },
+    {
+      "id": "5f6cba90822d87429ce9",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.177.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
+      "publishedAt": "2026-12-09T11:59:20Z",
+      "description": "Release 0.177.0-alpha.2"
     }
   ]
 }
