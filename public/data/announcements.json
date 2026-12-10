@@ -2,6 +2,150 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-gemini-11543a35a673550e7a65",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-10",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c",
+      "title": {
+        "en": "Gemini CLI: Release v0.75.0-nightly.20261210.g35ffa2f5c",
+        "tr": "Gemini CLI: Release v0.75.0-nightly.20261210.g35ffa2f5c"
+      },
+      "summary": {
+        "en": "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695",
+        "tr": "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695"
+      },
+      "highlights": {
+        "en": [
+          "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695"
+        ],
+        "tr": [
+          "chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:476044896",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-anthropic-4f521055ff7a63161ece",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-09",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+      "title": {
+        "en": "Claude Code: v2.1.341",
+        "tr": "Claude Code: v2.1.341"
+      },
+      "summary": {
+        "en": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token",
+        "tr": "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token"
+      },
+      "highlights": {
+        "en": [
+          "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token"
+        ],
+        "tr": [
+          "Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:475604530",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-openai-16c3bed19f7e452a3fe0",
+      "company": "openai",
+      "product": "OpenAI",
+      "kind": "improvement",
+      "date": "2026-12-09",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": {
+        "en": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "tr": "How Mazda and OpenAI are rethinking automotive design with Astra"
+      },
+      "summary": {
+        "en": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "tr": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+      },
+      "highlights": {
+        "en": [
+          "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+        ],
+        "tr": [
+          "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-news",
+        "sourceId": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-openai-c3a141710bb9bd56e8ac",
       "company": "openai",
       "product": "Codex",
@@ -44,6 +188,54 @@
         "adapterId": "openai-codex",
         "sourceId": "openai/codex:474571381",
         "sourceUrl": "https://github.com/openai/codex/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-5d6828b20113e22d910a",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-09",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
+      "title": {
+        "en": "Qwen Code: Release v0.29.8",
+        "tr": "Qwen Code: Release v0.29.8"
+      },
+      "summary": {
+        "en": "PR watch views add failure backoff, rate-limit circuit breaking, and cross-workspace deduplication, cutting repeated queries for unreachable PRs by over 98%. (#19593)",
+        "tr": "PR watch views add failure backoff, rate-limit circuit breaking, and cross-workspace deduplication, cutting repeated queries for unreachable PRs by over 98%. (#19593)"
+      },
+      "highlights": {
+        "en": [
+          "PR watch views add failure backoff, rate-limit circuit breaking, and cross-workspace deduplication, cutting repeated queries for unreachable PRs by over 98%. (#19593)"
+        ],
+        "tr": [
+          "PR watch views add failure backoff, rate-limit circuit breaking, and cross-workspace deduplication, cutting repeated queries for unreachable PRs by over 98%. (#19593)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:475537753",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
         "translation": "source-original",
         "originalLanguage": "und",
         "excerpt": "extractive"
@@ -7913,217 +8105,7 @@
           "editedAt": "2026-11-14T07:18:18.224Z"
         }
       }
-    },
-    {
-      "id": "auto-anthropic-702797f0ce47a5e07c1f",
-      "company": "anthropic",
-      "product": "Claude Code",
-      "kind": "feature",
-      "date": "2026-11-09",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.321",
-      "title": {
-        "en": "Claude Code v2.1.321",
-        "tr": "Claude Code v2.1.321"
-      },
-      "summary": {
-        "en": "Claude Code v2.1.321 adds Claude Fable 5.2 as the default Fable model featuring 1M context and pricing of $8/$40 per Mtok with $0.20/Mtok cache reads.",
-        "tr": "Claude Code v2.1.321, 1M bağlam, Mtok başına 8$/40$ fiyatlandırma ve Mtok başına 0,20$ önbellek okuma özellikleri ile varsayılan Fable modeli olan Claude Fable 5.2 modelini ekledi."
-      },
-      "highlights": {
-        "en": [
-          "Added Claude Fable 5.2 (claude-fable-5-2) as the default Fable model with 1M context, $8/$40 per Mtok pricing, and $0.20/Mtok cache reads."
-        ],
-        "tr": [
-          "1M bağlam, Mtok başına 8$/40$ ve Mtok başına 0,20$ önbellek okuma özelliklerine sahip yeni varsayılan Fable modeli Claude Fable 5.2 (claude-fable-5-2) eklendi."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "claude-code",
-        "sourceId": "anthropics/claude-code:439536010",
-        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "e41c539b4ca779505af58361338f2eb42ec02b73e029d6808618508a9896e7d3",
-          "original": {
-            "title": "Claude Code: v2.1.321",
-            "summary": "Added Claude Fable 5.2 (claude-fable-5-2), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads",
-            "highlights": [
-              "Added Claude Fable 5.2 (claude-fable-5-2), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Claude Code v2.1.321",
-                "evidence": "Claude Code: v2.1.321"
-              },
-              "summary": {
-                "text": "Claude Code v2.1.321 adds Claude Fable 5.2 as the default Fable model featuring 1M context and pricing of $8/$40 per Mtok with $0.20/Mtok cache reads.",
-                "evidence": "Added Claude Fable 5.2 (claude-fable-5-2), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads"
-              },
-              "highlights": [
-                {
-                  "text": "Added Claude Fable 5.2 (claude-fable-5-2) as the default Fable model with 1M context, $8/$40 per Mtok pricing, and $0.20/Mtok cache reads.",
-                  "evidence": "Added Claude Fable 5.2 (claude-fable-5-2), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Claude Code v2.1.321",
-                "evidence": "Claude Code: v2.1.321"
-              },
-              "summary": {
-                "text": "Claude Code v2.1.321, 1M bağlam, Mtok başına 8$/40$ fiyatlandırma ve Mtok başına 0,20$ önbellek okuma özellikleri ile varsayılan Fable modeli olan Claude Fable 5.2 modelini ekledi.",
-                "evidence": "Added Claude Fable 5.2 (claude-fable-5-2), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads"
-              },
-              "highlights": [
-                {
-                  "text": "1M bağlam, Mtok başına 8$/40$ ve Mtok başına 0,20$ önbellek okuma özelliklerine sahip yeni varsayılan Fable modeli Claude Fable 5.2 (claude-fable-5-2) eklendi.",
-                  "evidence": "Added Claude Fable 5.2 (claude-fable-5-2), now the default Fable model — 1M context, $8/$40 per Mtok with $0.20/Mtok cache reads"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:17:00.042Z"
-        }
-      }
-    },
-    {
-      "id": "auto-qwen-357ccb9ea1af2df79ae5",
-      "company": "qwen",
-      "product": "Qwen Code",
-      "kind": "feature",
-      "date": "2026-11-09",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.27.1",
-      "title": {
-        "en": "Qwen Code: Release v0.27.1",
-        "tr": "Qwen Code: v0.27.1 Sürümü"
-      },
-      "summary": {
-        "en": "The core feature names the active shell in the startup context.",
-        "tr": "Çekirdek özellik, başlangıç bağlamında aktif kabuğu adlandırır."
-      },
-      "highlights": {
-        "en": [
-          "Names the active shell in the startup context."
-        ],
-        "tr": [
-          "Başlangıç bağlamında aktif kabuk adlandırıldı."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "qwen-code",
-        "sourceId": "QwenLM/qwen-code:439169208",
-        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "c54115fdf09ca979fe6158b1acecaf3bf7d206561d8425e09592265a4b6c7574",
-          "original": {
-            "title": "Qwen Code: Release v0.27.1",
-            "summary": "feat(core): name the active shell in the startup context (#16491) by @2SinceJuly",
-            "highlights": [
-              "feat(core): name the active shell in the startup context (#16491) by @2SinceJuly"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Qwen Code: Release v0.27.1",
-                "evidence": "Qwen Code: Release v0.27.1"
-              },
-              "summary": {
-                "text": "The core feature names the active shell in the startup context.",
-                "evidence": "feat(core): name the active shell in the startup context (#16491) by @2SinceJuly"
-              },
-              "highlights": [
-                {
-                  "text": "Names the active shell in the startup context.",
-                  "evidence": "feat(core): name the active shell in the startup context (#16491) by @2SinceJuly"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Qwen Code: v0.27.1 Sürümü",
-                "evidence": "Qwen Code: Release v0.27.1"
-              },
-              "summary": {
-                "text": "Çekirdek özellik, başlangıç bağlamında aktif kabuğu adlandırır.",
-                "evidence": "feat(core): name the active shell in the startup context (#16491) by @2SinceJuly"
-              },
-              "highlights": [
-                {
-                  "text": "Başlangıç bağlamında aktif kabuk adlandırıldı.",
-                  "evidence": "feat(core): name the active shell in the startup context (#16491) by @2SinceJuly"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:18:18.224Z"
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-09T02:16:37.630Z"
+  "updatedAt": "2026-12-10T05:44:09.160Z"
 }

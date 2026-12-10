@@ -11,26 +11,6 @@
       "description": "Release 0.171.0-alpha.1"
     },
     {
-      "id": "005cd4279805174be07e",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.167.0-alpha.4.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.1",
-      "publishedAt": "2026-11-09T23:45:38Z",
-      "description": "Release 0.167.0-alpha.4.1"
-    },
-    {
-      "id": "0620ef42b84cb01a5981",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "CodeRabbit scales agentic software development and ships 20x more",
-      "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "publishedAt": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "description": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team."
-    },
-    {
       "id": "07ee487cca68da5b793d",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -59,16 +39,6 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
       "publishedAt": "Fri, 13 Nov 2026 17:00:00 +0000",
       "description": "All Gemini app users in the U.S. can connect Google Wallet to get responses informed by their spending habits."
-    },
-    {
-      "id": "20382ca31a854cc273e5",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-      "url": "https://openai.com/index/control-room",
-      "publishedAt": "Mon, 09 Nov 2026 13:00:00 GMT",
-      "description": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
     },
     {
       "id": "29d1ec04fc78072b8119",
@@ -131,16 +101,6 @@
       "description": "Gemini is now available on Apple CarPlay."
     },
     {
-      "id": "443c23ca32462d592682",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Kuken Industries searches 70 years of drawings in minutes",
-      "url": "https://openai.com/index/kuken",
-      "publishedAt": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "description": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
-    },
-    {
       "id": "54b9b0a1ad55a760881a",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -151,16 +111,6 @@
       "description": "We’re launching Multimodal Knowledge Agent, a new benchmark to evaluate how agents reason across visually-complex multimodal tasks."
     },
     {
-      "id": "586242fdc4c65663a9e1",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.169.0-alpha.7",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.7",
-      "publishedAt": "2026-11-09T21:55:10Z",
-      "description": "Release 0.169.0-alpha.7"
-    },
-    {
       "id": "5896bd2db57dd6606079",
       "adapterId": "openai-news",
       "company": "openai",
@@ -169,16 +119,6 @@
       "url": "https://openai.com/index/closing-ai-guidance-gap-education",
       "publishedAt": "Tue, 10 Nov 2026 09:00:00 GMT",
       "description": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning."
-    },
-    {
-      "id": "5bbdb3d9dc7d0cad3cb6",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.169.0-alpha.6",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.6",
-      "publishedAt": "2026-11-09T19:25:26Z",
-      "description": "Release 0.169.0-alpha.6"
     },
     {
       "id": "605f79ca708170ecd9ad",
@@ -279,16 +219,6 @@
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
       "publishedAt": "Mon, 16 Nov 2026 17:00:00 GMT",
       "description": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models."
-    },
-    {
-      "id": "84164790cf2f3fc7a6fa",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "ChatGPT Enterprise now available in AWS Marketplace",
-      "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "publishedAt": "Mon, 09 Nov 2026 19:00:00 GMT",
-      "description": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships."
     },
     {
       "id": "8b9248c35cdbf66bcb7d",
@@ -821,16 +751,6 @@
       "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
       "publishedAt": "Thu, 12 Nov 2026 00:00:00 GMT",
       "description": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies"
-    },
-    {
-      "id": "a369c80f0c43058d4334",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "How VistaPrint helps small businesses get the word out",
-      "url": "https://openai.com/ads/customers/vistaprint",
-      "publishedAt": "Mon, 09 Nov 2026 00:00:00 GMT",
-      "description": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out."
     },
     {
       "id": "1c965433b422989d3a87",
@@ -2459,6 +2379,96 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
       "publishedAt": "2026-12-09T11:59:20Z",
       "description": "Release 0.177.0-alpha.2"
+    },
+    {
+      "id": "12206fc1c3b0c1df4223",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "publishedAt": "Wed, 09 Dec 2026 18:00:00 GMT",
+      "description": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+    },
+    {
+      "id": "85cecd61b1709f57c472",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "publishedAt": "Wed, 09 Dec 2026 09:00:00 GMT",
+      "description": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
+    },
+    {
+      "id": "67cb13ba284468a261ef",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.177.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5",
+      "publishedAt": "2026-12-10T05:18:30Z",
+      "description": "Release 0.177.0-alpha.5"
+    },
+    {
+      "id": "b7ff794b18f5039c961e",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.177.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4",
+      "publishedAt": "2026-12-10T02:40:24Z",
+      "description": "Release 0.177.0-alpha.4"
+    },
+    {
+      "id": "8b8145702820de80fcf7",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.177.0-alpha.2.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1",
+      "publishedAt": "2026-12-10T05:27:36Z",
+      "description": "Release 0.177.0-alpha.2.1"
+    },
+    {
+      "id": "89960f72d97c9adf7871",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.177.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3",
+      "publishedAt": "2026-12-09T20:14:09Z",
+      "description": "Release 0.177.0-alpha.3"
+    },
+    {
+      "id": "1bf4f897bc0f835d1de1",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.0-alpha.10.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1",
+      "publishedAt": "2026-12-09T20:29:58Z",
+      "description": "Release 0.176.0-alpha.10.1"
+    },
+    {
+      "id": "7b00fb63bafbfdb6dc43",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "publishedAt": "Wed, 09 Dec 2026 22:30:00 +0000",
+      "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
+    },
+    {
+      "id": "2cde3be256d284774346",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "7 ways to take the stress out of wedding planning with Gemini",
+      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+      "publishedAt": "Wed, 09 Dec 2026 17:00:00 +0000",
+      "description": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating chart."
     }
   ]
 }
