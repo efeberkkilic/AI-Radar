@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-gemini-09ce5f8d39503c19aa9a",
+      "company": "gemini",
+      "product": "Gemini",
+      "kind": "feature",
+      "date": "2026-12-10",
+      "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update",
+      "title": {
+        "en": "Get more done in Chrome with 3 updates to skills",
+        "tr": "Get more done in Chrome with 3 updates to skills"
+      },
+      "summary": {
+        "en": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you.",
+        "tr": "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you."
+      },
+      "highlights": {
+        "en": [
+          "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you."
+        ],
+        "tr": [
+          "Now you can chat with Gemini to build a skill, add your own files, and let Gemini apply the right Skill for you."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-blog",
+        "sourceId": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+        "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/rss/",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-gemini-11543a35a673550e7a65",
       "company": "gemini",
       "product": "Gemini CLI",
@@ -44,6 +92,154 @@
         "adapterId": "gemini-cli",
         "sourceId": "google-gemini/gemini-cli:476044896",
         "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-kimi-3454a890ea666e270f4f",
+      "company": "kimi",
+      "product": "Kimi Code Desktop",
+      "kind": "feature",
+      "date": "2026-12-10",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#v1-7-0-december-10-2026",
+      "title": {
+        "en": "Kimi Code Desktop v1.7.0: Go back and forward between viewed sessions, View and act on images right in the conversation",
+        "tr": "Kimi Code Desktop v1.7.0: Go back and forward between viewed sessions, View and act on images right in the conversation"
+      },
+      "summary": {
+        "en": "When comparing information across sessions, press Cmd + [ and Cmd + ] on macOS or Alt + Left and Alt + Right on Windows and Linux, or use your mouse side buttons, to move back and forward through your viewing history.",
+        "tr": "When comparing information across sessions, press Cmd + [ and Cmd + ] on macOS or Alt + Left and Alt + Right on Windows and Linux, or use your mouse side buttons, to move back and forward through your viewing history."
+      },
+      "highlights": {
+        "en": [
+          "When comparing information across sessions, press Cmd + [ and Cmd + ] on macOS or Alt + Left and Alt + Right on Windows and Linux, or use your mouse side buttons, to move back and forward through your viewing history.",
+          "Images returned by tools appear inside their tool row so you can expand them in place. Reply images stay compact, and the image viewer adds actions to copy, save, reveal in the file manager, and open with the default app."
+        ],
+        "tr": [
+          "When comparing information across sessions, press Cmd + [ and Cmd + ] on macOS or Alt + Left and Alt + Right on Windows and Linux, or use your mouse side buttons, to move back and forward through your viewing history.",
+          "Images returned by tools appear inside their tool row so you can expand them in place. Reply images stay compact, and the image viewer adds actions to copy, save, reveal in the file manager, and open with the default app."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "both",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "kimi-product-features",
+        "sourceId": "kimi-features:v1-7-0-december-10-2026",
+        "sourceUrl": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-kimi-adc9a5f9b6081dc01b07",
+      "company": "kimi",
+      "product": "Kimi Code CLI",
+      "kind": "feature",
+      "date": "2026-12-10",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#v2-10-0-december-10-2026",
+      "title": {
+        "en": "Kimi Code CLI v2.10.0: Apply Hooks configuration changes immediately, Batch-schedule Tower subagents via scripts",
+        "tr": "Kimi Code CLI v2.10.0: Apply Hooks configuration changes immediately, Batch-schedule Tower subagents via scripts"
+      },
+      "summary": {
+        "en": "With file watching enabled, saving changes to [[hooks]] in config.toml applies the new rules to running sessions automatically, without restarting the session or running /reload.",
+        "tr": "With file watching enabled, saving changes to [[hooks]] in config.toml applies the new rules to running sessions automatically, without restarting the session or running /reload."
+      },
+      "highlights": {
+        "en": [
+          "With file watching enabled, saving changes to [[hooks]] in config.toml applies the new rules to running sessions automatically, without restarting the session or running /reload.",
+          "When you turn on experimental Tower mode with /tower on, subagents are orchestrated through the TowerExec JavaScript sandbox, letting a single script spawn and check tasks in batches to reduce token usage in multi-agent workflows."
+        ],
+        "tr": [
+          "With file watching enabled, saving changes to [[hooks]] in config.toml applies the new rules to running sessions automatically, without restarting the session or running /reload.",
+          "When you turn on experimental Tower mode with /tower on, subagents are orchestrated through the TowerExec JavaScript sandbox, letting a single script spawn and check tasks in batches to reduce token usage in multi-agent workflows."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "both",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "kimi-product-features",
+        "sourceId": "kimi-features:v2-10-0-december-10-2026",
+        "sourceUrl": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-75718ba5e7c578b82824",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-10",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
+      "title": {
+        "en": "Qwen Code: Release v0.29.9",
+        "tr": "Qwen Code: Release v0.29.9"
+      },
+      "summary": {
+        "en": "On narrow mobile viewports, the Web Shell new-session composer shows approval mode, Plan/Workflow indicators, and model on a dedicated 44 px touch row above the action bar. (#19689)",
+        "tr": "On narrow mobile viewports, the Web Shell new-session composer shows approval mode, Plan/Workflow indicators, and model on a dedicated 44 px touch row above the action bar. (#19689)"
+      },
+      "highlights": {
+        "en": [
+          "On narrow mobile viewports, the Web Shell new-session composer shows approval mode, Plan/Workflow indicators, and model on a dedicated 44 px touch row above the action bar. (#19689)"
+        ],
+        "tr": [
+          "On narrow mobile viewports, the Web Shell new-session composer shows approval mode, Plan/Workflow indicators, and model on a dedicated 44 px touch row above the action bar. (#19689)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:477074053",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
         "translation": "source-original",
         "originalLanguage": "und",
         "excerpt": "extractive"
@@ -8107,5 +8303,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-10T05:44:09.160Z"
+  "updatedAt": "2026-12-10T21:27:56.549Z"
 }
