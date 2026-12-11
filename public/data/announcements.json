@@ -2,6 +2,150 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-gemini-6f0312ead702a1abd2a7",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-11",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada",
+      "title": {
+        "en": "Gemini CLI: Release v0.75.0-nightly.20261211.g3b93d2ada",
+        "tr": "Gemini CLI: Release v0.75.0-nightly.20261211.g3b93d2ada"
+      },
+      "summary": {
+        "en": "fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088",
+        "tr": "fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088"
+      },
+      "highlights": {
+        "en": [
+          "fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088"
+        ],
+        "tr": [
+          "fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:477549991",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-openai-628e423b1462986117a1",
+      "company": "openai",
+      "product": "Codex",
+      "kind": "feature",
+      "date": "2026-12-11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "title": {
+        "en": "Codex: 0.177.0",
+        "tr": "Codex: 0.177.0"
+      },
+      "summary": {
+        "en": "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589)",
+        "tr": "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589)"
+      },
+      "highlights": {
+        "en": [
+          "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589)"
+        ],
+        "tr": [
+          "Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-codex",
+        "sourceId": "openai/codex:477503919",
+        "sourceUrl": "https://github.com/openai/codex/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-anthropic-9a1fd9a8c219a6a3dc51",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-10",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "title": {
+        "en": "Claude Code: v2.1.345",
+        "tr": "Claude Code: v2.1.345"
+      },
+      "summary": {
+        "en": "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again",
+        "tr": "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again"
+      },
+      "highlights": {
+        "en": [
+          "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again"
+        ],
+        "tr": [
+          "Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:477129310",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-gemini-09ce5f8d39503c19aa9a",
       "company": "gemini",
       "product": "Gemini",
@@ -7613,695 +7757,7 @@
           "editedAt": "2026-11-14T07:14:28.920Z"
         }
       }
-    },
-    {
-      "id": "auto-anthropic-03dd1d6f01dbf0fa6a46",
-      "company": "anthropic",
-      "product": "Claude Code",
-      "kind": "feature",
-      "date": "2026-11-10",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.322",
-      "title": {
-        "en": "Claude Code v2.1.322",
-        "tr": "Claude Code v2.1.322"
-      },
-      "summary": {
-        "en": "Fast mode was added on Vertex in global, US, and EU regions, with a fallback to standard speed if Vertex refuses it.",
-        "tr": "Vertex üzerinde küresel, ABD ve AB bölgelerinde hızlı mod eklendi; Vertex reddederse standart hıza geri dönülecek."
-      },
-      "highlights": {
-        "en": [
-          "Added fast mode on Vertex in global, US, and EU regions with a fallback to standard speed if refused."
-        ],
-        "tr": [
-          "Vertex üzerinde küresel, ABD ve AB bölgelerinde hızlı mod eklendi ve reddedilmesi durumunda standart hıza geçiş sağlandı."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "claude-code",
-        "sourceId": "anthropics/claude-code:439863658",
-        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "a9d5bceddbb998d12dabe4d4a1eae41b4197871a8a5729a48a9ca02cf2db58ed",
-          "original": {
-            "title": "Claude Code: v2.1.322",
-            "summary": "Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it",
-            "highlights": [
-              "Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Claude Code v2.1.322",
-                "evidence": "Claude Code: v2.1.322"
-              },
-              "summary": {
-                "text": "Fast mode was added on Vertex in global, US, and EU regions, with a fallback to standard speed if Vertex refuses it.",
-                "evidence": "Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it"
-              },
-              "highlights": [
-                {
-                  "text": "Added fast mode on Vertex in global, US, and EU regions with a fallback to standard speed if refused.",
-                  "evidence": "Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Claude Code v2.1.322",
-                "evidence": "Claude Code: v2.1.322"
-              },
-              "summary": {
-                "text": "Vertex üzerinde küresel, ABD ve AB bölgelerinde hızlı mod eklendi; Vertex reddederse standart hıza geri dönülecek.",
-                "evidence": "Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it"
-              },
-              "highlights": [
-                {
-                  "text": "Vertex üzerinde küresel, ABD ve AB bölgelerinde hızlı mod eklendi ve reddedilmesi durumunda standart hıza geçiş sağlandı.",
-                  "evidence": "Added fast mode on Vertex in the global, us and eu regions, falling back to standard speed if Vertex refuses it"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:17:00.042Z"
-        }
-      }
-    },
-    {
-      "id": "auto-gemini-31a3a3da4332cd013c6b",
-      "company": "gemini",
-      "product": "Gemini",
-      "kind": "feature",
-      "date": "2026-11-10",
-      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices",
-      "title": {
-        "en": "Gemini Intelligence: New features, on more devices",
-        "tr": "Gemini Intelligence: Daha fazla cihazda yeni özellikler"
-      },
-      "summary": {
-        "en": "Gemini Intelligence is rolling out to more devices with expanded capabilities.",
-        "tr": "Gemini Intelligence, genişletilmiş yetenekleriyle daha fazla cihaza sunuluyor."
-      },
-      "highlights": {
-        "en": [
-          "Gemini Intelligence is rolling out to more devices."
-        ],
-        "tr": [
-          "Gemini Intelligence daha fazla cihaza sunuluyor."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "Rolling out now",
-        "tr": "Kullanıma sunuluyor"
-      },
-      "audience": "general",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-blog",
-        "sourceId": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
-        "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/rss/",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "7dd13d7d751c0d3d552615a081f5f1411fb4d3e2a084de4315f1aee75ffba548",
-          "original": {
-            "title": "Gemini Intelligence: New features, on more devices",
-            "summary": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.",
-            "highlights": [
-              "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Gemini Intelligence: New features, on more devices",
-                "evidence": "Gemini Intelligence: New features, on more devices"
-              },
-              "summary": {
-                "text": "Gemini Intelligence is rolling out to more devices with expanded capabilities.",
-                "evidence": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more."
-              },
-              "highlights": [
-                {
-                  "text": "Gemini Intelligence is rolling out to more devices.",
-                  "evidence": "Gemini Intelligence is rolling out to more devices."
-                }
-              ],
-              "releaseTiming": {
-                "text": "Rolling out now",
-                "evidence": "Gemini Intelligence is rolling out to more devices."
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Gemini Intelligence: Daha fazla cihazda yeni özellikler",
-                "evidence": "Gemini Intelligence: New features, on more devices"
-              },
-              "summary": {
-                "text": "Gemini Intelligence, genişletilmiş yetenekleriyle daha fazla cihaza sunuluyor.",
-                "evidence": "Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more."
-              },
-              "highlights": [
-                {
-                  "text": "Gemini Intelligence daha fazla cihaza sunuluyor.",
-                  "evidence": "Gemini Intelligence is rolling out to more devices."
-                }
-              ],
-              "releaseTiming": {
-                "text": "Kullanıma sunuluyor",
-                "evidence": "Gemini Intelligence is rolling out to more devices."
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:15:44.944Z"
-        }
-      }
-    },
-    {
-      "id": "auto-gemini-50c64aa91ca30de3f983",
-      "company": "gemini",
-      "product": "Gemini",
-      "kind": "model",
-      "date": "2026-11-10",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available",
-      "title": {
-        "en": "Gemini 4 Carbon is now available",
-        "tr": "Gemini 4 Carbon kullanıma sunuldu"
-      },
-      "summary": {
-        "en": "Gemini 4 Carbon is now available to developers, enterprises, scientists, and consumers.",
-        "tr": "Gemini 4 Carbon, geliştiriciler, işletmeler, bilim insanları ve tüketiciler için kullanıma sunuldu."
-      },
-      "highlights": {
-        "en": [
-          "Gemini 4 Carbon is available to developers, enterprises, scientists, and consumers."
-        ],
-        "tr": [
-          "Gemini 4 Carbon geliştiriciler, işletmeler, bilim insanları ve tüketiciler için sunuluyor."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "Available today.",
-        "tr": "Bugün itibarıyla sunuluyor."
-      },
-      "audience": "general",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-blog",
-        "sourceId": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-        "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/rss/",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "147f875c9b5b4e9b0accfd239de6da6aefcc3d4fb150b027db0e3b7509bd0e9e",
-          "original": {
-            "title": "Gemini 4 Carbon is now available",
-            "summary": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers.",
-            "highlights": [
-              "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Gemini 4 Carbon is now available",
-                "evidence": "Gemini 4 Carbon is now available"
-              },
-              "summary": {
-                "text": "Gemini 4 Carbon is now available to developers, enterprises, scientists, and consumers.",
-                "evidence": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers."
-              },
-              "highlights": [
-                {
-                  "text": "Gemini 4 Carbon is available to developers, enterprises, scientists, and consumers.",
-                  "evidence": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers."
-                }
-              ],
-              "releaseTiming": {
-                "text": "Available today.",
-                "evidence": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers."
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Gemini 4 Carbon kullanıma sunuldu",
-                "evidence": "Gemini 4 Carbon is now available"
-              },
-              "summary": {
-                "text": "Gemini 4 Carbon, geliştiriciler, işletmeler, bilim insanları ve tüketiciler için kullanıma sunuldu.",
-                "evidence": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers."
-              },
-              "highlights": [
-                {
-                  "text": "Gemini 4 Carbon geliştiriciler, işletmeler, bilim insanları ve tüketiciler için sunuluyor.",
-                  "evidence": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers."
-                }
-              ],
-              "releaseTiming": {
-                "text": "Bugün itibarıyla sunuluyor.",
-                "evidence": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers."
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:15:44.944Z"
-        }
-      }
-    },
-    {
-      "id": "auto-gemini-cc8cd06e78286ef5e05e",
-      "company": "gemini",
-      "product": "Gemini CLI",
-      "kind": "feature",
-      "date": "2026-11-10",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.68.0",
-      "title": {
-        "en": "Gemini CLI: Release v0.68.0",
-        "tr": "Gemini CLI: Release v0.68.0"
-      },
-      "summary": {
-        "en": "Changelog for v0.67.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29990",
-        "tr": "Changelog for v0.67.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29990"
-      },
-      "highlights": {
-        "en": [
-          "Changelog for v0.67.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29990"
-        ],
-        "tr": [
-          "Changelog for v0.67.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29990"
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The publication date is not a confirmed availability date. See the official source.",
-        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-cli",
-        "sourceId": "google-gemini/gemini-cli:440922233",
-        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
-        "translation": "source-original",
-        "originalLanguage": "und",
-        "excerpt": "extractive"
-      }
-    },
-    {
-      "id": "auto-gemini-f79fbad0f543de096678",
-      "company": "gemini",
-      "product": "Gemini CLI",
-      "kind": "feature",
-      "date": "2026-11-10",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0-preview.0",
-      "title": {
-        "en": "Gemini CLI v0.69.0-preview.0 Released",
-        "tr": "Gemini CLI v0.69.0-preview.0 Çıktı"
-      },
-      "summary": {
-        "en": "Gemini CLI v0.69.0-preview.0 fixes literal $ character preservation during template placeholder replacement in the core and CLI.",
-        "tr": "Gemini CLI v0.69.0-preview.0, çekirdek ve arayüzde şablon yer tutucu değişimi sırasında düz metin $ karakterlerinin korunmasını sağlar."
-      },
-      "highlights": {
-        "en": [
-          "Preserves literal $ characters during template placeholder replacement in core and CLI."
-        ],
-        "tr": [
-          "Çekirdek ve arayüzde şablon yer tutucu değişimi sırasında düz metin $ karakterlerini korur."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": true,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-cli",
-        "sourceId": "google-gemini/gemini-cli:440910717",
-        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "c3e9d8def561dc2c18deb58cd5b4c61489f9af593e41f99f744a5bb1e3093316",
-          "original": {
-            "title": "Gemini CLI: Release v0.69.0-preview.0",
-            "summary": "fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136",
-            "highlights": [
-              "fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Gemini CLI v0.69.0-preview.0 Released",
-                "evidence": "Gemini CLI: Release v0.69.0-preview.0"
-              },
-              "summary": {
-                "text": "Gemini CLI v0.69.0-preview.0 fixes literal $ character preservation during template placeholder replacement in the core and CLI.",
-                "evidence": "fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136"
-              },
-              "highlights": [
-                {
-                  "text": "Preserves literal $ characters during template placeholder replacement in core and CLI.",
-                  "evidence": "fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Gemini CLI v0.69.0-preview.0 Çıktı",
-                "evidence": "Gemini CLI: Release v0.69.0-preview.0"
-              },
-              "summary": {
-                "text": "Gemini CLI v0.69.0-preview.0, çekirdek ve arayüzde şablon yer tutucu değişimi sırasında düz metin $ karakterlerinin korunmasını sağlar.",
-                "evidence": "fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136"
-              },
-              "highlights": [
-                {
-                  "text": "Çekirdek ve arayüzde şablon yer tutucu değişimi sırasında düz metin $ karakterlerini korur.",
-                  "evidence": "fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:16:17.120Z"
-        }
-      }
-    },
-    {
-      "id": "auto-openai-a12252eec66010781121",
-      "company": "openai",
-      "product": "OpenAI",
-      "kind": "improvement",
-      "date": "2026-11-10",
-      "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "title": {
-        "en": "Singapore Airlines Enhances Travel and Work with OpenAI Technology",
-        "tr": "Singapore Airlines, OpenAI Teknolojisi ile Seyahat ve Çalışma Deneyimini İyileştiriyor"
-      },
-      "summary": {
-        "en": "Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-        "tr": "Singapore Airlines, müşteri desteğini, seyahat keşfini ve çalışan verimliliğini artırmak, ayrıca Kris sohbet botunun müşteri memnuniyetini iki katına çıkarmak için OpenAI modellerini ve API'sini kullanıyor."
-      },
-      "highlights": {
-        "en": [
-          "Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
-        ],
-        "tr": [
-          "Singapore Airlines, müşteri desteğini, seyahat keşfini ve çalışan verimliliğini artırmak, ayrıca Kris sohbet botunun müşteri memnuniyetini iki katına çıkarmak için OpenAI modellerini ve API'sini kullanıyor."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "general",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "openai-news",
-        "sourceId": "https://openai.com/index/singapore-airlines-travel-work",
-        "sourceUrl": "https://openai.com/news/rss.xml",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "b93c36006764448d203584391898ba49a85d626e098a5f559d98e66e5cdad42d",
-          "original": {
-            "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-            "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-            "highlights": [
-              "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Singapore Airlines Enhances Travel and Work with OpenAI Technology",
-                "evidence": "Singapore Airlines elevates travel & work with OpenAI technology"
-              },
-              "summary": {
-                "text": "Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-                "evidence": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
-              },
-              "highlights": [
-                {
-                  "text": "Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-                  "evidence": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Singapore Airlines, OpenAI Teknolojisi ile Seyahat ve Çalışma Deneyimini İyileştiriyor",
-                "evidence": "Singapore Airlines elevates travel & work with OpenAI technology"
-              },
-              "summary": {
-                "text": "Singapore Airlines, müşteri desteğini, seyahat keşfini ve çalışan verimliliğini artırmak, ayrıca Kris sohbet botunun müşteri memnuniyetini iki katına çıkarmak için OpenAI modellerini ve API'sini kullanıyor.",
-                "evidence": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
-              },
-              "highlights": [
-                {
-                  "text": "Singapore Airlines, müşteri desteğini, seyahat keşfini ve çalışan verimliliğini artırmak, ayrıca Kris sohbet botunun müşteri memnuniyetini iki katına çıkarmak için OpenAI modellerini ve API'sini kullanıyor.",
-                  "evidence": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:14:28.920Z"
-        }
-      }
-    },
-    {
-      "id": "auto-qwen-5453b90c9efe16588a9f",
-      "company": "qwen",
-      "product": "Qwen Code",
-      "kind": "feature",
-      "date": "2026-11-10",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.27.2",
-      "title": {
-        "en": "Qwen Code: Release v0.27.2",
-        "tr": "Qwen Code: Sürüm v0.27.2"
-      },
-      "summary": {
-        "en": "Side questions are replayed for context, and Managed Agent adds private follow-ups with session recaps.",
-        "tr": "Bağlam için yan sorular yeniden oynatılıyor ve Yönetilen Aracı, manuel veya isteğe bağlı otomatik oturum özetleriyle özel takip ekliyor."
-      },
-      "highlights": {
-        "en": [
-          "Side questions are replayed for context.",
-          "Managed Agent adds private follow-ups with manual or optional automatic session recaps."
-        ],
-        "tr": [
-          "Bağlam için yan sorular yeniden oynatılıyor.",
-          "Yönetilen Aracı, manuel veya isteğe bağlı otomatik oturum özetleriyle özel takip ekliyor."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "qwen-code",
-        "sourceId": "QwenLM/qwen-code:440805756",
-        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "0ff91c9b4d7a8fb3b94bb3e778715c807f4726bb41a977a07a38d83192c4ee84",
-          "original": {
-            "title": "Qwen Code: Release v0.27.2",
-            "summary": "/btw side questions are replayed for context, and Managed Agent adds private follow-ups with manual or optional automatic session recaps. (#16408, #16758)",
-            "highlights": [
-              "/btw side questions are replayed for context, and Managed Agent adds private follow-ups with manual or optional automatic session recaps. (#16408, #16758)"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Qwen Code: Release v0.27.2",
-                "evidence": "Qwen Code: Release v0.27.2"
-              },
-              "summary": {
-                "text": "Side questions are replayed for context, and Managed Agent adds private follow-ups with session recaps.",
-                "evidence": "/btw side questions are replayed for context, and Managed Agent adds private follow-ups with manual or optional automatic session recaps. (#16408, #16758)"
-              },
-              "highlights": [
-                {
-                  "text": "Side questions are replayed for context.",
-                  "evidence": "/btw side questions are replayed for context"
-                },
-                {
-                  "text": "Managed Agent adds private follow-ups with manual or optional automatic session recaps.",
-                  "evidence": "Managed Agent adds private follow-ups with manual or optional automatic session recaps."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Qwen Code: Sürüm v0.27.2",
-                "evidence": "Qwen Code: Release v0.27.2"
-              },
-              "summary": {
-                "text": "Bağlam için yan sorular yeniden oynatılıyor ve Yönetilen Aracı, manuel veya isteğe bağlı otomatik oturum özetleriyle özel takip ekliyor.",
-                "evidence": "/btw side questions are replayed for context, and Managed Agent adds private follow-ups with manual or optional automatic session recaps. (#16408, #16758)"
-              },
-              "highlights": [
-                {
-                  "text": "Bağlam için yan sorular yeniden oynatılıyor.",
-                  "evidence": "/btw side questions are replayed for context"
-                },
-                {
-                  "text": "Yönetilen Aracı, manuel veya isteğe bağlı otomatik oturum özetleriyle özel takip ekliyor.",
-                  "evidence": "Managed Agent adds private follow-ups with manual or optional automatic session recaps."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:18:18.224Z"
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-10T21:27:56.549Z"
+  "updatedAt": "2026-12-11T11:07:19.619Z"
 }

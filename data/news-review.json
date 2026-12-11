@@ -61,16 +61,6 @@
       "description": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work."
     },
     {
-      "id": "348a65260636febc365a",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Helping caregivers use AI in everyday life",
-      "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "publishedAt": "Tue, 10 Nov 2026 12:00:00 GMT",
-      "description": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life."
-    },
-    {
       "id": "35d25ba4e6ce79cd4ef4",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -99,26 +89,6 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/",
       "publishedAt": "Wed, 11 Nov 2026 17:00:00 +0000",
       "description": "Gemini is now available on Apple CarPlay."
-    },
-    {
-      "id": "54b9b0a1ad55a760881a",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Introducing the Multimodal Knowledge Agent benchmark",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/multimodal-knowledge-agent-benchmark/",
-      "publishedAt": "Tue, 10 Nov 2026 16:00:00 +0000",
-      "description": "We’re launching Multimodal Knowledge Agent, a new benchmark to evaluate how agents reason across visually-complex multimodal tasks."
-    },
-    {
-      "id": "5896bd2db57dd6606079",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Closing the AI guidance gap in education",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "publishedAt": "Tue, 10 Nov 2026 09:00:00 GMT",
-      "description": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning."
     },
     {
       "id": "605f79ca708170ecd9ad",
@@ -159,26 +129,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.7",
       "publishedAt": "2026-11-15T23:13:50Z",
       "description": "Release 0.171.0-alpha.7"
-    },
-    {
-      "id": "79ae1b05fdcedb13135e",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.",
-      "url": "https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/",
-      "publishedAt": "Tue, 10 Nov 2026 14:00:00 +0000",
-      "description": "Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership."
-    },
-    {
-      "id": "7a5acf4c05386a1133be",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Introducing Businesses in ChatGPT",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "publishedAt": "Tue, 10 Nov 2026 10:00:00 GMT",
-      "description": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT."
     },
     {
       "id": "7a926fac82165e8c06d6",
@@ -251,16 +201,6 @@
       "description": "Release 0.169.0-alpha.11.1"
     },
     {
-      "id": "9259baea011d94a911bb",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.169.0-alpha.9",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.9",
-      "publishedAt": "2026-11-10T22:09:09Z",
-      "description": "Release 0.169.0-alpha.9"
-    },
-    {
       "id": "953272c82f8719c6c755",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -279,16 +219,6 @@
       "url": "https://openai.com/index/children-first-declaration",
       "publishedAt": "Thu, 12 Nov 2026 00:00:00 GMT",
       "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
-    },
-    {
-      "id": "97d7b127f8b93bc77215",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "url": "https://openai.com/index/cogent-security",
-      "publishedAt": "Tue, 10 Nov 2026 00:00:00 GMT",
-      "description": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents."
     },
     {
       "id": "9992c27338945139a84a",
@@ -331,16 +261,6 @@
       "description": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin."
     },
     {
-      "id": "a349123a5297638b853c",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "publishedAt": "Tue, 10 Nov 2026 07:00:00 GMT",
-      "description": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects."
-    },
-    {
       "id": "a3db72b1d8bc16d692e9",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -379,16 +299,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.2",
       "publishedAt": "2026-11-11T22:44:46Z",
       "description": "New Features\nCodex now sends tool updates incrementally by default on Google Cloud Vertex AI. To opt out, set incremental_tools_legacy_gcp = false under [features] in config.toml. (#60617, #60848)\nChangelog"
-    },
-    {
-      "id": "aed48f419b1ec12d9be3",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.167.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.1",
-      "publishedAt": "2026-11-10T21:32:01Z",
-      "description": "Changelog"
     },
     {
       "id": "b6205b04029c951e2526",
@@ -469,18 +379,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.6",
       "publishedAt": "2026-11-15T18:58:35Z",
       "description": "Release 0.171.0-alpha.6"
-    },
-    {
-      "id": "edit-auto-gemini-cc8cd06e78286ef5e05e",
-      "adapterId": "gemini-cli",
-      "company": "gemini",
-      "reason": "editor-needs-review",
-      "title": "Gemini CLI: Release v0.68.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.68.0",
-      "publishedAt": "2026-11-10",
-      "description": "Changelog for v0.67.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29990",
-      "sourceHash": "2804fa59d3ff50aabd519c29e7946ca81afb72244c28829c394d0254931853fd",
-      "promptVersion": "bilingual-editor-v3"
     },
     {
       "id": "f0c8234642de72c5e506",
@@ -2559,6 +2457,46 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "publishedAt": "Thu, 10 Dec 2026 17:00:00 +0000",
       "description": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing."
+    },
+    {
+      "id": "a50537979b5ac785670d",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.177.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "publishedAt": "2026-12-11T05:52:49Z",
+      "description": "Changelog"
+    },
+    {
+      "id": "269fb3caa104448d0cce",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.176.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
+      "publishedAt": "2026-12-11T04:46:14Z",
+      "description": "Changelog"
+    },
+    {
+      "id": "259ea8c212010b23cc06",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.178.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+      "publishedAt": "2026-12-11T03:19:47Z",
+      "description": "Release 0.178.0-alpha.3"
+    },
+    {
+      "id": "bab9d095065fd34fc98f",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.178.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
+      "publishedAt": "2026-12-10T23:58:17Z",
+      "description": "Release 0.178.0-alpha.2"
     }
   ]
 }
