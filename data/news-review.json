@@ -11,16 +11,6 @@
       "description": "Release 0.171.0-alpha.1"
     },
     {
-      "id": "07ee487cca68da5b793d",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.167.0-alpha.4.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.3",
-      "publishedAt": "2026-11-11T23:54:59Z",
-      "description": "Release 0.167.0-alpha.4.3"
-    },
-    {
       "id": "098c94da63bc9b9765f5",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -79,46 +69,6 @@
       "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
       "publishedAt": "Thu, 12 Nov 2026 09:30:00 GMT",
       "description": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth."
-    },
-    {
-      "id": "42fc5017e6fc828191cf",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Talk it through with Gemini, now on Apple CarPlay",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-on-apple-carplay/",
-      "publishedAt": "Wed, 11 Nov 2026 17:00:00 +0000",
-      "description": "Gemini is now available on Apple CarPlay."
-    },
-    {
-      "id": "605f79ca708170ecd9ad",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "ChatGPT Plus for veterans and servicemembers",
-      "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "publishedAt": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "description": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers."
-    },
-    {
-      "id": "620bd934524f67ca5e1d",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.170.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.1",
-      "publishedAt": "2026-11-11T20:06:13Z",
-      "description": "Release 0.170.0-alpha.1"
-    },
-    {
-      "id": "646ec731dd6f687230f5",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.169.0-alpha.11",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.11",
-      "publishedAt": "2026-11-11T10:11:06Z",
-      "description": "Release 0.169.0-alpha.11"
     },
     {
       "id": "74505ef5307dd134b4bd",
@@ -189,16 +139,6 @@
       "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
       "publishedAt": "Mon, 16 Nov 2026 00:00:00 GMT",
       "description": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work."
-    },
-    {
-      "id": "8e4ba996c71123dba1a1",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.169.0-alpha.11.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.11.1",
-      "publishedAt": "2026-11-11T22:22:11Z",
-      "description": "Release 0.169.0-alpha.11.1"
     },
     {
       "id": "953272c82f8719c6c755",
@@ -291,16 +231,6 @@
       "description": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses."
     },
     {
-      "id": "ad041f8b9d44f970f537",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Codex: 0.167.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.2",
-      "publishedAt": "2026-11-11T22:44:46Z",
-      "description": "New Features\nCodex now sends tool updates incrementally by default on Google Cloud Vertex AI. To opt out, set incremental_tools_legacy_gcp = false under [features] in config.toml. (#60617, #60848)\nChangelog"
-    },
-    {
       "id": "b6205b04029c951e2526",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -329,26 +259,6 @@
       "url": "https://openai.com/index/lvmh-media-division-partnership",
       "publishedAt": "Mon, 16 Nov 2026 09:00:00 GMT",
       "description": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT."
-    },
-    {
-      "id": "d76053fda85aa2069c4c",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.169.0-alpha.10",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0-alpha.10",
-      "publishedAt": "2026-11-11T03:33:09Z",
-      "description": "Release 0.169.0-alpha.10"
-    },
-    {
-      "id": "d8827cd5cd43610b6601",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.167.0-alpha.4.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.167.0-alpha.4.2",
-      "publishedAt": "2026-11-11T01:29:15Z",
-      "description": "Release 0.167.0-alpha.4.2"
     },
     {
       "id": "df2dc18659bdff854479",
@@ -389,16 +299,6 @@
       "url": "https://openai.com/business/customer-stories/shield",
       "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
       "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
-    },
-    {
-      "id": "fb1955d4c20cf5118dab",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
-      "url": "https://openai.com/index/jiostar-vijay-seshadri",
-      "publishedAt": "Wed, 11 Nov 2026 00:00:00 GMT",
-      "description": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production."
     },
     {
       "id": "2c83e3afb3261cdcf45c",
@@ -565,7 +465,7 @@
       "adapterId": "openai-news",
       "company": "openai",
       "reason": "needs-editorial-classification",
-      "title": "The Silent Consensus",
+      "title": "The silent consensus",
       "url": "https://openai.com/index/the-silent-consensus",
       "publishedAt": "Wed, 18 Nov 2026 10:00:00 GMT",
       "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions."
@@ -2497,6 +2397,26 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2",
       "publishedAt": "2026-12-10T23:58:17Z",
       "description": "Release 0.178.0-alpha.2"
+    },
+    {
+      "id": "ff5b5cf5d7fd256f8d2b",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "id": "173bef19b1ff17f02a39",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "14 of the top Nano Banana trends of 2026",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+      "publishedAt": "Fri, 11 Dec 2026 17:00:00 +0000",
+      "description": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters."
     }
   ]
 }
