@@ -2417,6 +2417,16 @@
       "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
       "publishedAt": "Fri, 11 Dec 2026 17:00:00 +0000",
       "description": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters."
+    },
+    {
+      "id": "8b032d1b530503a9e317",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.178.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "publishedAt": "2026-12-12T17:32:19Z",
+      "description": "Release 0.178.0-alpha.4"
     }
   ]
 }
