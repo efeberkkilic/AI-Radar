@@ -31,16 +31,6 @@
       "description": "All Gemini app users in the U.S. can connect Google Wallet to get responses informed by their spending habits."
     },
     {
-      "id": "29d1ec04fc78072b8119",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.170.0-alpha.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4",
-      "publishedAt": "2026-11-12T22:59:08Z",
-      "description": "Release 0.170.0-alpha.4"
-    },
-    {
       "id": "31621dbb561d316f371a",
       "adapterId": "openai-news",
       "company": "openai",
@@ -49,26 +39,6 @@
       "url": "https://openai.com/index/the-kings-trust-and-openai",
       "publishedAt": "Mon, 16 Nov 2026 00:00:00 GMT",
       "description": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work."
-    },
-    {
-      "id": "35d25ba4e6ce79cd4ef4",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.170.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.3",
-      "publishedAt": "2026-11-12T19:32:20Z",
-      "description": "Release 0.170.0-alpha.3"
-    },
-    {
-      "id": "38e75848e223af20274d",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Holiday Extras is rethinking what it can build with Codex",
-      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "publishedAt": "Thu, 12 Nov 2026 09:30:00 GMT",
-      "description": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth."
     },
     {
       "id": "74505ef5307dd134b4bd",
@@ -121,16 +91,6 @@
       "description": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models."
     },
     {
-      "id": "8b9248c35cdbf66bcb7d",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "url": "https://openai.com/business/customer-stories/gondola",
-      "publishedAt": "Thu, 12 Nov 2026 12:00:00 GMT",
-      "description": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work."
-    },
-    {
       "id": "8dab2d46e1cf48510f53",
       "adapterId": "openai-news",
       "company": "openai",
@@ -139,26 +99,6 @@
       "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
       "publishedAt": "Mon, 16 Nov 2026 00:00:00 GMT",
       "description": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work."
-    },
-    {
-      "id": "953272c82f8719c6c755",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.170.0-alpha.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.2",
-      "publishedAt": "2026-11-12T01:30:28Z",
-      "description": "Release 0.170.0-alpha.2"
-    },
-    {
-      "id": "96012199d09cebcb9cf8",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Supporting research on AI and children’s safety",
-      "url": "https://openai.com/index/children-first-declaration",
-      "publishedAt": "Thu, 12 Nov 2026 00:00:00 GMT",
-      "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
     },
     {
       "id": "9992c27338945139a84a",
@@ -191,16 +131,6 @@
       "description": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems."
     },
     {
-      "id": "9feceaa6ee12ed7f8798",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Gilbert + Tobin rethinks the business of law with AI",
-      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "publishedAt": "Thu, 12 Nov 2026 00:00:00 GMT",
-      "description": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin."
-    },
-    {
       "id": "a3db72b1d8bc16d692e9",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -219,26 +149,6 @@
       "url": "https://openai.com/index/our-new-blog-for-science",
       "publishedAt": "Sun, 15 Nov 2026 22:00:00 GMT",
       "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery."
-    },
-    {
-      "id": "abe01da851e32338edff",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "publishedAt": "Thu, 12 Nov 2026 18:00:00 +0000",
-      "description": "We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses."
-    },
-    {
-      "id": "b6205b04029c951e2526",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Get quick answers from Gemini on any website.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome/",
-      "publishedAt": "Thu, 12 Nov 2026 17:00:00 +0000",
-      "description": "Get quick answers with Gemini in Chrome. Summarize articles, compare products, and explain complex topics directly in your side panel. Try it now."
     },
     {
       "id": "c47000bf2b1308e94ad3",
@@ -539,16 +449,6 @@
       "url": "https://openai.com/business/customer-stories/revolut",
       "publishedAt": "Mon, 16 Nov 2026 09:30:00 GMT",
       "description": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security."
-    },
-    {
-      "id": "05f342d7daf3f00fb356",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "ChatGPT Ads increases its market presence in 44 countries",
-      "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "publishedAt": "Thu, 12 Nov 2026 00:00:00 GMT",
-      "description": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies"
     },
     {
       "id": "1c965433b422989d3a87",
@@ -2427,6 +2327,36 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
       "publishedAt": "2026-12-12T17:32:19Z",
       "description": "Release 0.178.0-alpha.4"
+    },
+    {
+      "id": "c228974b7f834570a918",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "publishedAt": "2026-12-12T21:59:07Z",
+      "description": "Changelog"
+    },
+    {
+      "id": "49b7a3246e6d34973ba4",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.178.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "publishedAt": "2026-12-12T20:04:12Z",
+      "description": "Release 0.178.0-alpha.5"
+    },
+    {
+      "id": "b653efd3f43b32b534db",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Gemini CLI: Release v0.75.0-nightly.20261213.g2ecf9dce4",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
+      "publishedAt": "2026-12-13T01:28:47Z",
+      "description": ""
     }
   ]
 }
