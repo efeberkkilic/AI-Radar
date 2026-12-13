@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-qwen-faedeb5eec736fb9ab51",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-13",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "title": {
+        "en": "Qwen Code: Release v0.30.0",
+        "tr": "Qwen Code: Release v0.30.0"
+      },
+      "summary": {
+        "en": "Web Shell sidebar rename adds an on-demand AI title generation button that fills the draft for review without overwriting existing titles. (#19845)",
+        "tr": "Web Shell sidebar rename adds an on-demand AI title generation button that fills the draft for review without overwriting existing titles. (#19845)"
+      },
+      "highlights": {
+        "en": [
+          "Web Shell sidebar rename adds an on-demand AI title generation button that fills the draft for review without overwriting existing titles. (#19845)"
+        ],
+        "tr": [
+          "Web Shell sidebar rename adds an on-demand AI title generation button that fills the draft for review without overwriting existing titles. (#19845)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:480707848",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-gemini-cf60d0f3faec8e5d7396",
       "company": "gemini",
       "product": "Gemini CLI",
@@ -7325,5 +7373,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-13T08:14:49.337Z"
+  "updatedAt": "2026-12-13T23:55:50.931Z"
 }
