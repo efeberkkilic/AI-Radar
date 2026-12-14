@@ -1,36 +1,6 @@
 {
   "items": [
     {
-      "id": "00258bc522424abc2712",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.1",
-      "publishedAt": "2026-11-13T04:15:28Z",
-      "description": "Release 0.171.0-alpha.1"
-    },
-    {
-      "id": "098c94da63bc9b9765f5",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.4",
-      "publishedAt": "2026-11-13T18:52:02Z",
-      "description": "Release 0.171.0-alpha.4"
-    },
-    {
-      "id": "19fc767818346974b894",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Connect Google Wallet to Gemini for personal finance insights",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
-      "publishedAt": "Fri, 13 Nov 2026 17:00:00 +0000",
-      "description": "All Gemini app users in the U.S. can connect Google Wallet to get responses informed by their spending habits."
-    },
-    {
       "id": "31621dbb561d316f371a",
       "adapterId": "openai-news",
       "company": "openai",
@@ -59,26 +29,6 @@
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "publishedAt": "Mon, 16 Nov 2026 06:00:00 GMT",
       "description": ""
-    },
-    {
-      "id": "7d0923cbdc43cea1dd03",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Introducing ChatGPT Wallet",
-      "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "publishedAt": "Fri, 13 Nov 2026 15:00:00 GMT",
-      "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections."
-    },
-    {
-      "id": "7d70b9c07b15dad6bb96",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.2",
-      "publishedAt": "2026-11-13T07:59:06Z",
-      "description": "Release 0.171.0-alpha.2"
     },
     {
       "id": "80fa14a0172ee998a887",
@@ -199,16 +149,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.6",
       "publishedAt": "2026-11-15T18:58:35Z",
       "description": "Release 0.171.0-alpha.6"
-    },
-    {
-      "id": "f0c8234642de72c5e506",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-      "url": "https://openai.com/business/customer-stories/shield",
-      "publishedAt": "Fri, 13 Nov 2026 08:00:00 GMT",
-      "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
     },
     {
       "id": "2c83e3afb3261cdcf45c",

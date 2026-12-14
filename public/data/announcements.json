@@ -2,6 +2,102 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-deepseek-6fa965b18d2519c9491a",
+      "company": "deepseek",
+      "product": "DeepSeek",
+      "kind": "improvement",
+      "date": "2026-12-14",
+      "url": "https://api-docs.deepseek.com/updates#date-2026-12-14",
+      "title": {
+        "en": "DeepSeek-V4.1-Flash-1214 Update",
+        "tr": "DeepSeek-V4.1-Flash-1214 Update"
+      },
+      "summary": {
+        "en": "DeepSeek-V4.1-Flash-1214 Update​ DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214.",
+        "tr": "DeepSeek-V4.1-Flash-1214 Update​ DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214."
+      },
+      "highlights": {
+        "en": [
+          "DeepSeek-V4.1-Flash-1214 Update​ DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214."
+        ],
+        "tr": [
+          "DeepSeek-V4.1-Flash-1214 Update​ DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "deepseek-changelog",
+        "sourceId": "deepseek-date-2026-12-14",
+        "sourceUrl": "https://api-docs.deepseek.com/updates/",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-f29fb318131f1f82b0e0",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-14",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5",
+      "title": {
+        "en": "Gemini CLI: Release v0.75.0-nightly.20261214.g1ae374fd5",
+        "tr": "Gemini CLI: Release v0.75.0-nightly.20261214.g1ae374fd5"
+      },
+      "summary": {
+        "en": "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748",
+        "tr": "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748"
+      },
+      "highlights": {
+        "en": [
+          "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748"
+        ],
+        "tr": [
+          "fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:480978110",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-qwen-faedeb5eec736fb9ab51",
       "company": "qwen",
       "product": "Qwen Code",
@@ -6826,552 +6922,7 @@
           "editedAt": "2026-11-16T23:05:31.273Z"
         }
       }
-    },
-    {
-      "id": "auto-anthropic-0ee7a9108ab2baac9aac",
-      "company": "anthropic",
-      "product": "Claude Code",
-      "kind": "feature",
-      "date": "2026-11-13",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.325",
-      "title": {
-        "en": "Claude Code v2.1.325",
-        "tr": "Claude Code v2.1.325"
-      },
-      "summary": {
-        "en": "Fixed a security issue in how zstd-compressed responses are decoded",
-        "tr": "zstd sıkıştırmalı yanıtların kod çözme işlemindeki bir güvenlik sorunu giderildi"
-      },
-      "highlights": {
-        "en": [
-          "Fixed a security issue in how zstd-compressed responses are decoded"
-        ],
-        "tr": [
-          "zstd sıkıştırmalı yanıtların kod çözme işlemindeki bir güvenlik sorunu giderildi"
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "claude-code",
-        "sourceId": "anthropics/claude-code:444686509",
-        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "b088640100ef44dca181b250fbab18b023dcc57449bf50e7201298392cf527cf",
-          "original": {
-            "title": "Claude Code: v2.1.325",
-            "summary": "Fixed a security issue in how zstd-compressed responses are decoded",
-            "highlights": [
-              "Fixed a security issue in how zstd-compressed responses are decoded"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Claude Code v2.1.325",
-                "evidence": "Claude Code: v2.1.325"
-              },
-              "summary": {
-                "text": "Fixed a security issue in how zstd-compressed responses are decoded",
-                "evidence": "Fixed a security issue in how zstd-compressed responses are decoded"
-              },
-              "highlights": [
-                {
-                  "text": "Fixed a security issue in how zstd-compressed responses are decoded",
-                  "evidence": "Fixed a security issue in how zstd-compressed responses are decoded"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Claude Code v2.1.325",
-                "evidence": "Claude Code: v2.1.325"
-              },
-              "summary": {
-                "text": "zstd sıkıştırmalı yanıtların kod çözme işlemindeki bir güvenlik sorunu giderildi",
-                "evidence": "Fixed a security issue in how zstd-compressed responses are decoded"
-              },
-              "highlights": [
-                {
-                  "text": "zstd sıkıştırmalı yanıtların kod çözme işlemindeki bir güvenlik sorunu giderildi",
-                  "evidence": "Fixed a security issue in how zstd-compressed responses are decoded"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:17:00.042Z"
-        }
-      }
-    },
-    {
-      "id": "auto-deepseek-656dbbeacb70e540346e",
-      "company": "deepseek",
-      "product": "DeepSeek",
-      "kind": "feature",
-      "date": "2026-11-13",
-      "url": "https://api-docs.deepseek.com/updates#date-2026-11-13",
-      "title": {
-        "en": "Releasing the full suite of application APIs",
-        "tr": "Tam uygulama API paketi yayında"
-      },
-      "summary": {
-        "en": "The full suite of application APIs is now released, combining web search, file input, URL reading, voice interaction, and safety with model inference.",
-        "tr": "Web araması, dosya girişi, URL okuma, sesli etkileşim ve güvenliği model çıkarımıyla birleştiren tam uygulama API paketi yayımlandı."
-      },
-      "highlights": {
-        "en": [
-          "Web search, file input, URL reading, voice interaction, and safety work together with model inference."
-        ],
-        "tr": [
-          "Web araması, dosya girişi, URL okuma, sesli etkileşim ve güvenlik, model çıkarımıyla birlikte çalışır."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "deepseek-changelog",
-        "sourceId": "deepseek-date-2026-11-13",
-        "sourceUrl": "https://api-docs.deepseek.com/updates/",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "99ea7565ce2e1067279ae5801ec6642510c43129d2c77f4bcbebc6e6f1a48560",
-          "original": {
-            "title": "Releasing the full suite of application APIs",
-            "summary": "Releasing the full suite of application APIs​ In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know.",
-            "highlights": [
-              "Releasing the full suite of application APIs​ In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Releasing the full suite of application APIs",
-                "evidence": "Releasing the full suite of application APIs"
-              },
-              "summary": {
-                "text": "The full suite of application APIs is now released, combining web search, file input, URL reading, voice interaction, and safety with model inference.",
-                "evidence": "Releasing the full suite of application APIs​ In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know."
-              },
-              "highlights": [
-                {
-                  "text": "Web search, file input, URL reading, voice interaction, and safety work together with model inference.",
-                  "evidence": "web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Tam uygulama API paketi yayında",
-                "evidence": "Releasing the full suite of application APIs"
-              },
-              "summary": {
-                "text": "Web araması, dosya girişi, URL okuma, sesli etkileşim ve güvenliği model çıkarımıyla birleştiren tam uygulama API paketi yayımlandı.",
-                "evidence": "Releasing the full suite of application APIs​ In the DeepSeek App (including the web version), web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know."
-              },
-              "highlights": [
-                {
-                  "text": "Web araması, dosya girişi, URL okuma, sesli etkileşim ve güvenlik, model çıkarımıyla birlikte çalışır.",
-                  "evidence": "web search, file input, URL reading, voice interaction and safety work together with model inference to form the conversation experience users know."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:17:39.929Z"
-        }
-      }
-    },
-    {
-      "id": "auto-openai-e6e8a5fa156a02699eaf",
-      "company": "openai",
-      "product": "Codex",
-      "kind": "feature",
-      "date": "2026-11-13",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.168.0",
-      "title": {
-        "en": "Codex 0.168.0",
-        "tr": "Codex 0.168.0"
-      },
-      "summary": {
-        "en": "Users can now browse model providers under Sessions and Model providers to choose a default for new chats.",
-        "tr": "Oturumlar ve Model sağlayıcıları altında model sağlayıcılarına göz atılabilir ve yeni sohbetler için varsayılan seçilebilir."
-      },
-      "highlights": {
-        "en": [
-          "Browse model providers under Sessions and Model providers to choose the default for new chats."
-        ],
-        "tr": [
-          "Oturumlar ve Model sağlayıcıları altında model sağlayıcılarına göz atın ve yeni sohbetler için varsayılanı seçin."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "openai-codex",
-        "sourceId": "openai/codex:443793906",
-        "sourceUrl": "https://github.com/openai/codex/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "84bb57a016a1fd5a980201a50f40a8573bd664b9c03ab9dbcc24916378d6ac01",
-          "original": {
-            "title": "Codex: 0.168.0",
-            "summary": "Browse model providers under Sessions → Model providers and choose the default for new chats. (#59541, #59722)",
-            "highlights": [
-              "Browse model providers under Sessions → Model providers and choose the default for new chats. (#59541, #59722)"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Codex 0.168.0",
-                "evidence": "Codex: 0.168.0"
-              },
-              "summary": {
-                "text": "Users can now browse model providers under Sessions and Model providers to choose a default for new chats.",
-                "evidence": "Browse model providers under Sessions → Model providers and choose the default for new chats. (#59541, #59722)"
-              },
-              "highlights": [
-                {
-                  "text": "Browse model providers under Sessions and Model providers to choose the default for new chats.",
-                  "evidence": "Browse model providers under Sessions → Model providers and choose the default for new chats. (#59541, #59722)"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Codex 0.168.0",
-                "evidence": "Codex: 0.168.0"
-              },
-              "summary": {
-                "text": "Oturumlar ve Model sağlayıcıları altında model sağlayıcılarına göz atılabilir ve yeni sohbetler için varsayılan seçilebilir.",
-                "evidence": "Browse model providers under Sessions → Model providers and choose the default for new chats. (#59541, #59722)"
-              },
-              "highlights": [
-                {
-                  "text": "Oturumlar ve Model sağlayıcıları altında model sağlayıcılarına göz atın ve yeni sohbetler için varsayılanı seçin.",
-                  "evidence": "Browse model providers under Sessions → Model providers and choose the default for new chats. (#59541, #59722)"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:15:24.424Z"
-        }
-      }
-    },
-    {
-      "id": "auto-openai-ee7e6af3608cffce0fb5",
-      "company": "openai",
-      "product": "Codex",
-      "kind": "feature",
-      "date": "2026-11-13",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0",
-      "title": {
-        "en": "Codex 0.169.0",
-        "tr": "Codex 0.169.0"
-      },
-      "summary": {
-        "en": "The opt-in terminal workspace now supports multiple side-chat tabs, enabling keyboard or mouse switching and the reopening of saved local side chats after restarting Codex.",
-        "tr": "İsteğe bağlı terminal çalışma alanı artık birden fazla yan sohbet sekmesini destekliyor; bu sayede klavye veya fare ile sekmeler arasında geçiş yapabilir ve Codex yeniden başlatıldıktan sonra kaydedilen yerel yan sohbetleri yeniden açabilirsiniz."
-      },
-      "highlights": {
-        "en": [
-          "The opt-in terminal workspace supports multiple side-chat tabs.",
-          "Switch between tabs using the keyboard or mouse.",
-          "Reopen saved local side chats after restarting Codex."
-        ],
-        "tr": [
-          "İsteğe bağlı terminal çalışma alanı birden fazla yan sohbet sekmesini destekler.",
-          "Klavye veya fare kullanarak sekmeler arasında geçiş yapın.",
-          "Codex yeniden başlatıldıktan sonra kaydedilen yerel yan sohbetleri yeniden açın."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "openai-codex",
-        "sourceId": "openai/codex:443990865",
-        "sourceUrl": "https://github.com/openai/codex/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "43ff63f74752a0af71bfaee6f769ce8b5bb68bad3b849c62598938459b1555bb",
-          "original": {
-            "title": "Codex: 0.169.0",
-            "summary": "The opt-in terminal workspace supports multiple side-chat tabs. Switch between them with the keyboard or mouse, and reopen saved local side chats after restarting Codex. (#59784, #60152, #60181)",
-            "highlights": [
-              "The opt-in terminal workspace supports multiple side-chat tabs. Switch between them with the keyboard or mouse, and reopen saved local side chats after restarting Codex. (#59784, #60152, #60181)"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Codex 0.169.0",
-                "evidence": "Codex: 0.169.0"
-              },
-              "summary": {
-                "text": "The opt-in terminal workspace now supports multiple side-chat tabs, enabling keyboard or mouse switching and the reopening of saved local side chats after restarting Codex.",
-                "evidence": "The opt-in terminal workspace supports multiple side-chat tabs. Switch between them with the keyboard or mouse, and reopen saved local side chats after restarting Codex."
-              },
-              "highlights": [
-                {
-                  "text": "The opt-in terminal workspace supports multiple side-chat tabs.",
-                  "evidence": "The opt-in terminal workspace supports multiple side-chat tabs."
-                },
-                {
-                  "text": "Switch between tabs using the keyboard or mouse.",
-                  "evidence": "Switch between them with the keyboard or mouse"
-                },
-                {
-                  "text": "Reopen saved local side chats after restarting Codex.",
-                  "evidence": "reopen saved local side chats after restarting Codex."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Codex 0.169.0",
-                "evidence": "Codex: 0.169.0"
-              },
-              "summary": {
-                "text": "İsteğe bağlı terminal çalışma alanı artık birden fazla yan sohbet sekmesini destekliyor; bu sayede klavye veya fare ile sekmeler arasında geçiş yapabilir ve Codex yeniden başlatıldıktan sonra kaydedilen yerel yan sohbetleri yeniden açabilirsiniz.",
-                "evidence": "The opt-in terminal workspace supports multiple side-chat tabs. Switch between them with the keyboard or mouse, and reopen saved local side chats after restarting Codex."
-              },
-              "highlights": [
-                {
-                  "text": "İsteğe bağlı terminal çalışma alanı birden fazla yan sohbet sekmesini destekler.",
-                  "evidence": "The opt-in terminal workspace supports multiple side-chat tabs."
-                },
-                {
-                  "text": "Klavye veya fare kullanarak sekmeler arasında geçiş yapın.",
-                  "evidence": "Switch between them with the keyboard or mouse"
-                },
-                {
-                  "text": "Codex yeniden başlatıldıktan sonra kaydedilen yerel yan sohbetleri yeniden açın.",
-                  "evidence": "reopen saved local side chats after restarting Codex."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:15:24.424Z"
-        }
-      }
-    },
-    {
-      "id": "auto-qwen-b0ac1a79c4cec079dfad",
-      "company": "qwen",
-      "product": "Qwen Code",
-      "kind": "feature",
-      "date": "2026-11-13",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.27.3",
-      "title": {
-        "en": "Qwen Code v0.27.3 Released",
-        "tr": "Qwen Code v0.27.3 Sürümü Çıktı"
-      },
-      "summary": {
-        "en": "Qwen Code version 0.27.3 adds chips above the Web Shell composer for unfinished tasks, replacing the status-bar task pill.",
-        "tr": "Qwen Code sürümü 0.27.3, tamamlanmamış arka plan iş akışları, kabuklar, monitörler ve yerel aracılar için Web Shell düzenleyicisinin üzerine etiketler ekleyerek durum çubuğu görev hapının yerini aldı."
-      },
-      "highlights": {
-        "en": [
-          "Added chips above the Web Shell composer for unfinished background workflows, shells, monitors, and local agents, replacing the status-bar task pill."
-        ],
-        "tr": [
-          "Tamamlanmamış arka plan iş akışları, kabuklar, monitörler ve yerel aracılar için Web Shell düzenleyicisinin üzerine etiketler eklenerek durum çubuğu görev hapının yeri değiştirildi."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "qwen-code",
-        "sourceId": "QwenLM/qwen-code:443667358",
-        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "70d64dafa19eaa732d04de9f8285f73d8d1b88c2fdbdd7ce495134b9713791f1",
-          "original": {
-            "title": "Qwen Code: Release v0.27.3",
-            "summary": "Added chips above the Web Shell composer for unfinished background workflows, shells, monitors, and local agents, replacing the status-bar task pill. (#16813) by @qqqys",
-            "highlights": [
-              "Added chips above the Web Shell composer for unfinished background workflows, shells, monitors, and local agents, replacing the status-bar task pill. (#16813) by @qqqys"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Qwen Code v0.27.3 Released",
-                "evidence": "Qwen Code: Release v0.27.3"
-              },
-              "summary": {
-                "text": "Qwen Code version 0.27.3 adds chips above the Web Shell composer for unfinished tasks, replacing the status-bar task pill.",
-                "evidence": "Added chips above the Web Shell composer for unfinished background workflows, shells, monitors, and local agents, replacing the status-bar task pill."
-              },
-              "highlights": [
-                {
-                  "text": "Added chips above the Web Shell composer for unfinished background workflows, shells, monitors, and local agents, replacing the status-bar task pill.",
-                  "evidence": "Added chips above the Web Shell composer for unfinished background workflows, shells, monitors, and local agents, replacing the status-bar task pill."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Qwen Code v0.27.3 Sürümü Çıktı",
-                "evidence": "Qwen Code: Release v0.27.3"
-              },
-              "summary": {
-                "text": "Qwen Code sürümü 0.27.3, tamamlanmamış arka plan iş akışları, kabuklar, monitörler ve yerel aracılar için Web Shell düzenleyicisinin üzerine etiketler ekleyerek durum çubuğu görev hapının yerini aldı.",
-                "evidence": "Added chips above the Web Shell composer for unfinished background workflows, shells, monitors, and local agents, replacing the status-bar task pill."
-              },
-              "highlights": [
-                {
-                  "text": "Tamamlanmamış arka plan iş akışları, kabuklar, monitörler ve yerel aracılar için Web Shell düzenleyicisinin üzerine etiketler eklenerek durum çubuğu görev hapının yeri değiştirildi.",
-                  "evidence": "Added chips above the Web Shell composer for unfinished background workflows, shells, monitors, and local agents, replacing the status-bar task pill."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-14T07:18:18.224Z"
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-13T23:55:50.931Z"
+  "updatedAt": "2026-12-14T13:43:21.987Z"
 }
