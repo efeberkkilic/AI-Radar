@@ -51,16 +51,6 @@
       "description": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work."
     },
     {
-      "id": "9992c27338945139a84a",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.5",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.5",
-      "publishedAt": "2026-11-14T01:20:37Z",
-      "description": "Release 0.171.0-alpha.5"
-    },
-    {
       "id": "99c3e96b851f062f209c",
       "adapterId": "openai-news",
       "company": "openai",
@@ -2297,6 +2287,136 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4",
       "publishedAt": "2026-12-13T01:28:47Z",
       "description": ""
+    },
+    {
+      "id": "fab96c9e7f0456676095",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "publishedAt": "Mon, 14 Dec 2026 20:00:00 GMT",
+      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+    },
+    {
+      "id": "f4adda241c43752621da",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "id": "ef724cb9411284bf5808",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "publishedAt": "Mon, 14 Dec 2026 18:00:00 GMT",
+      "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
+    },
+    {
+      "id": "e0040e253c11cac8353e",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
+    },
+    {
+      "id": "b9e017b318c1517a542a",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "publishedAt": "Mon, 14 Dec 2026 00:00:00 GMT",
+      "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+    },
+    {
+      "id": "f55dec2db088eb418c01",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.179.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+      "publishedAt": "2026-12-15T04:06:58Z",
+      "description": "Release 0.179.0-alpha.3"
+    },
+    {
+      "id": "7e6bac6cd92e4eb09774",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.179.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+      "publishedAt": "2026-12-14T22:08:07Z",
+      "description": "Release 0.179.0-alpha.2"
+    },
+    {
+      "id": "d5e6fd11960b814cd4b2",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.178.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+      "publishedAt": "2026-12-14T20:04:22Z",
+      "description": "Release 0.178.0-alpha.7"
+    },
+    {
+      "id": "008188e7b3c39509c122",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.178.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+      "publishedAt": "2026-12-14T17:36:06Z",
+      "description": "Release 0.178.0-alpha.6"
+    },
+    {
+      "id": "0119823c0d9f8feb363a",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.178.0-alpha.5.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+      "publishedAt": "2026-12-15T03:44:50Z",
+      "description": "Release 0.178.0-alpha.5.2"
+    },
+    {
+      "id": "2a1fdd52ed71dde83ef1",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.178.0-alpha.5.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
+      "publishedAt": "2026-12-14T22:14:57Z",
+      "description": "Release 0.178.0-alpha.5.1"
+    },
+    {
+      "id": "a8afbb15b9a57d4901c1",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "publishedAt": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "description": "We're bringing new agentic capabilities to Gemini Live globally at no cost, and introducing the new Gemini agent in select countries."
+    },
+    {
+      "id": "36c10ae318898dfe1ddd",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "The biggest upgrade to Gemini Live yet",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+      "publishedAt": "Mon, 14 Dec 2026 17:00:00 +0000",
+      "description": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent."
     }
   ]
 }

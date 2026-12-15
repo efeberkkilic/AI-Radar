@@ -2,6 +2,198 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-gemini-9d4280e4fe634c84944a",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-15",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261215.ga637190d5",
+      "title": {
+        "en": "Gemini CLI: Release v0.75.0-nightly.20261215.ga637190d5",
+        "tr": "Gemini CLI: Release v0.75.0-nightly.20261215.ga637190d5"
+      },
+      "summary": {
+        "en": "fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802",
+        "tr": "fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802"
+      },
+      "highlights": {
+        "en": [
+          "fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802"
+        ],
+        "tr": [
+          "fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:482532437",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-cfc8c3ada344ab4164bd",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-15",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.1",
+      "title": {
+        "en": "Gemini CLI: Release v0.74.0-preview.1",
+        "tr": "Gemini CLI: Release v0.74.0-preview.1"
+      },
+      "summary": {
+        "en": "fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836",
+        "tr": "fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836"
+      },
+      "highlights": {
+        "en": [
+          "fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836"
+        ],
+        "tr": [
+          "fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:482507395",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-55a06968ffd71a134e83",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-15",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+      "title": {
+        "en": "Qwen Code: Release v0.30.1",
+        "tr": "Qwen Code: Release v0.30.1"
+      },
+      "summary": {
+        "en": "Web Shell adds stacked sub-session worktrees with PR lineage, batch cleanup wizard, and a Live Monitor Wall for watching 12-20+ sessions at once. (#20296, #20427, #20440)",
+        "tr": "Web Shell adds stacked sub-session worktrees with PR lineage, batch cleanup wizard, and a Live Monitor Wall for watching 12-20+ sessions at once. (#20296, #20427, #20440)"
+      },
+      "highlights": {
+        "en": [
+          "Web Shell adds stacked sub-session worktrees with PR lineage, batch cleanup wizard, and a Live Monitor Wall for watching 12-20+ sessions at once. (#20296, #20427, #20440)"
+        ],
+        "tr": [
+          "Web Shell adds stacked sub-session worktrees with PR lineage, batch cleanup wizard, and a Live Monitor Wall for watching 12-20+ sessions at once. (#20296, #20427, #20440)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:482708277",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-anthropic-cbccd54307acdd4e1c5d",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-14",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "title": {
+        "en": "Claude Code: v2.1.347",
+        "tr": "Claude Code: v2.1.347"
+      },
+      "summary": {
+        "en": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+        "tr": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps"
+      },
+      "highlights": {
+        "en": [
+          "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps"
+        ],
+        "tr": [
+          "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:481973826",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-deepseek-6fa965b18d2519c9491a",
       "company": "deepseek",
       "product": "DeepSeek",
@@ -92,6 +284,102 @@
         "adapterId": "gemini-cli",
         "sourceId": "google-gemini/gemini-cli:480978110",
         "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-openai-019867b86006ce2902c6",
+      "company": "openai",
+      "product": "OpenAI",
+      "kind": "api_update",
+      "date": "2026-12-14",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "title": {
+        "en": "Ollive AI keeps agents in check with the Decisions API and Codex",
+        "tr": "Ollive AI keeps agents in check with the Decisions API and Codex"
+      },
+      "summary": {
+        "en": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+        "tr": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+      },
+      "highlights": {
+        "en": [
+          "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+        ],
+        "tr": [
+          "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-news",
+        "sourceId": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-openai-4a1ab03b894ef2c409d1",
+      "company": "openai",
+      "product": "OpenAI",
+      "kind": "improvement",
+      "date": "2026-12-14",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "title": {
+        "en": "Preserving human understanding in the age of superintelligence",
+        "tr": "Preserving human understanding in the age of superintelligence"
+      },
+      "summary": {
+        "en": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+        "tr": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+      },
+      "highlights": {
+        "en": [
+          "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+        ],
+        "tr": [
+          "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-news",
+        "sourceId": "https://openai.com/index/preserving-human-understanding",
+        "sourceUrl": "https://openai.com/news/rss.xml",
         "translation": "source-original",
         "originalLanguage": "und",
         "excerpt": "extractive"
@@ -6924,5 +7212,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-14T13:43:21.987Z"
+  "updatedAt": "2026-12-15T11:01:49.647Z"
 }
