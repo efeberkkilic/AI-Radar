@@ -11,16 +11,6 @@
       "description": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work."
     },
     {
-      "id": "74505ef5307dd134b4bd",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.7",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.7",
-      "publishedAt": "2026-11-15T23:13:50Z",
-      "description": "Release 0.171.0-alpha.7"
-    },
-    {
       "id": "7a926fac82165e8c06d6",
       "adapterId": "openai-news",
       "company": "openai",
@@ -81,16 +71,6 @@
       "description": "Release 0.171.0-alpha.8"
     },
     {
-      "id": "a4170c633835238a4c53",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Our new blog for science",
-      "url": "https://openai.com/index/our-new-blog-for-science",
-      "publishedAt": "Sun, 15 Nov 2026 22:00:00 GMT",
-      "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery."
-    },
-    {
       "id": "c47000bf2b1308e94ad3",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -111,16 +91,6 @@
       "description": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT."
     },
     {
-      "id": "df2dc18659bdff854479",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "A step toward defining the Standard Model on a lattice",
-      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "publishedAt": "Sun, 15 Nov 2026 22:00:01 GMT",
-      "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof."
-    },
-    {
       "id": "e136f8be89fed2238911",
       "adapterId": "openai-news",
       "company": "openai",
@@ -129,16 +99,6 @@
       "url": "https://openai.com/index/strengthening-online-child-safety",
       "publishedAt": "Mon, 16 Nov 2026 17:00:00 GMT",
       "description": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse."
-    },
-    {
-      "id": "e24f94bd96715ccf76d2",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.6",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.6",
-      "publishedAt": "2026-11-15T18:58:35Z",
-      "description": "Release 0.171.0-alpha.6"
     },
     {
       "id": "2c83e3afb3261cdcf45c",
@@ -2417,6 +2377,116 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
       "publishedAt": "Mon, 14 Dec 2026 17:00:00 +0000",
       "description": "Gemini Live is transforming from a helpful voice assistant to a proactive personal agent."
+    },
+    {
+      "id": "6154c59d365fdd5062bb",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "description": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI."
+    },
+    {
+      "id": "733e55ada5121d8dc1b4",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "Tue, 15 Dec 2026 18:00:00 GMT",
+      "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+    },
+    {
+      "id": "ac42bf462f3a6eb744a4",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "publishedAt": "Tue, 15 Dec 2026 06:00:00 GMT",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027."
+    },
+    {
+      "id": "be44784a6918d806daf8",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publishedAt": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review."
+    },
+    {
+      "id": "ec9c9418c08948fa0619",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2",
+      "publishedAt": "2026-12-16T04:53:59Z",
+      "description": "Release 0.180.0-alpha.2"
+    },
+    {
+      "id": "382e9f05b6d67e334f7e",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.179.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
+      "publishedAt": "2026-12-16T02:26:00Z",
+      "description": "Release 0.179.0-alpha.5"
+    },
+    {
+      "id": "2e2991787ee3ea38bf78",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.179.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4",
+      "publishedAt": "2026-12-15T16:40:51Z",
+      "description": "Release 0.179.0-alpha.4"
+    },
+    {
+      "id": "9e9d09b849f32b1bc2b0",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "publishedAt": "Tue, 15 Dec 2026 18:00:00 +0000",
+      "description": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace."
+    },
+    {
+      "id": "0fb4d7e9c25f297bf5ed",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "publishedAt": "Tue, 15 Dec 2026 17:30:00 +0000",
+      "description": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation."
+    },
+    {
+      "id": "2eed3b9f8975fad03ffd",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "publishedAt": "Tue, 15 Dec 2026 15:00:00 +0000",
+      "description": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions."
+    },
+    {
+      "id": "6ec15ee18b6ac1cc54fe",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Gemini CLI: Release v0.76.0-nightly.20261216.g92fd5619b",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b",
+      "publishedAt": "2026-12-16T01:12:04Z",
+      "description": "Changelog for v0.75.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30852\nChangelog for v0.74.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30853\nchore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30854"
     }
   ]
 }
