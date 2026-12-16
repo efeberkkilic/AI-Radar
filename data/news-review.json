@@ -2487,6 +2487,16 @@
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b",
       "publishedAt": "2026-12-16T01:12:04Z",
       "description": "Changelog for v0.75.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30852\nChangelog for v0.74.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30853\nchore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30854"
+    },
+    {
+      "id": "1a49b2318d8572309c84",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
     }
   ]
 }
