@@ -2,6 +2,102 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-anthropic-a5960806a1b6f2acc679",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-16",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "title": {
+        "en": "Claude Code: v2.1.349",
+        "tr": "Claude Code: v2.1.349"
+      },
+      "summary": {
+        "en": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues",
+        "tr": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues"
+      },
+      "highlights": {
+        "en": [
+          "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues"
+        ],
+        "tr": [
+          "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:484975428",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-3ecb0aef45e5daeedf41",
+      "company": "gemini",
+      "product": "Gemini",
+      "kind": "improvement",
+      "date": "2026-12-16",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "title": {
+        "en": "Advancing frontier cyber defense with Gemini Titanium",
+        "tr": "Advancing frontier cyber defense with Gemini Titanium"
+      },
+      "summary": {
+        "en": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+        "tr": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+      },
+      "highlights": {
+        "en": [
+          "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        ],
+        "tr": [
+          "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-blog",
+        "sourceId": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/rss/",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-anthropic-ed9b3c7f244d39623752",
       "company": "anthropic",
       "product": "Claude Code",
@@ -7443,5 +7539,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-16T05:01:05.659Z"
+  "updatedAt": "2026-12-16T23:00:01.303Z"
 }

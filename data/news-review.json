@@ -2497,6 +2497,36 @@
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
       "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
+    },
+    {
+      "id": "05682fa864d0f5401031",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "publishedAt": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
+    },
+    {
+      "id": "06e7b66f227849e308af",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "publishedAt": "Wed, 16 Dec 2026 20:00:00 +0000",
+      "description": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation."
+    },
+    {
+      "id": "c8ac8b6983e4d7ac57bc",
+      "adapterId": "claude-code",
+      "company": "anthropic",
+      "reason": "insufficient-source-description",
+      "title": "Claude Code: v2.1.350",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "publishedAt": "2026-12-16T19:45:09Z",
+      "description": "Bug fixes and reliability improvements"
     }
   ]
 }
