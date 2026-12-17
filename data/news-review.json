@@ -2437,6 +2437,16 @@
       "url": "https://openai.com/business/customer-stories/perfectted",
       "publishedAt": "Thu, 17 Dec 2026 00:00:00 GMT",
       "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+    },
+    {
+      "id": "aae04b35624344b9863d",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "publishedAt": "Thu, 17 Dec 2026 14:00:00 +0000",
+      "description": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
     }
   ]
 }
