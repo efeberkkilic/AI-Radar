@@ -50,6 +50,102 @@
       }
     },
     {
+      "id": "auto-gemini-1e0df6ae2baa6a9e37bb",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-17",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "title": {
+        "en": "Gemini CLI: Release v0.74.1",
+        "tr": "Gemini CLI: Release v0.74.1"
+      },
+      "summary": {
+        "en": "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30908",
+        "tr": "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30908"
+      },
+      "highlights": {
+        "en": [
+          "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30908"
+        ],
+        "tr": [
+          "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30908"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:487007755",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-gemini-8316e82b850bfb691d72",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-17",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1",
+      "title": {
+        "en": "Gemini CLI: Release v0.75.0-preview.1",
+        "tr": "Gemini CLI: Release v0.75.0-preview.1"
+      },
+      "summary": {
+        "en": "fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30907",
+        "tr": "fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30907"
+      },
+      "highlights": {
+        "en": [
+          "fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30907"
+        ],
+        "tr": [
+          "fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30907"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:487013187",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-gemini-b18f5a3da735d151bbdb",
       "company": "gemini",
       "product": "Gemini CLI",
@@ -140,6 +236,54 @@
         "adapterId": "mistral-news",
         "sourceId": "https://mistral.ai/news/mistral-5/",
         "sourceUrl": "https://mistral.ai/news/rss",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-openai-4fd25980553ac98d2071",
+      "company": "openai",
+      "product": "Codex",
+      "kind": "feature",
+      "date": "2026-12-17",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "title": {
+        "en": "Codex: 0.179.0",
+        "tr": "Codex: 0.179.0"
+      },
+      "summary": {
+        "en": "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006)",
+        "tr": "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006)"
+      },
+      "highlights": {
+        "en": [
+          "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006)"
+        ],
+        "tr": [
+          "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-codex",
+        "sourceId": "openai/codex:487135826",
+        "sourceUrl": "https://github.com/openai/codex/releases",
         "translation": "source-original",
         "originalLanguage": "und",
         "excerpt": "extractive"
@@ -7454,5 +7598,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-17T20:45:55.794Z"
+  "updatedAt": "2026-12-17T23:58:35.701Z"
 }

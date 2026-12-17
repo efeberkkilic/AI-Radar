@@ -2477,6 +2477,16 @@
       "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
       "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
       "description": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs."
+    },
+    {
+      "id": "e6f4557b24829c4b2b84",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
+      "publishedAt": "2026-12-17T21:39:44Z",
+      "description": "Release 0.180.0-alpha.3"
     }
   ]
 }
