@@ -2,6 +2,102 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-gemini-b18f5a3da735d151bbdb",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "feature",
+      "date": "2026-12-17",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e",
+      "title": {
+        "en": "Gemini CLI: Release v0.76.0-nightly.20261217.g34a994f4e",
+        "tr": "Gemini CLI: Release v0.76.0-nightly.20261217.g34a994f4e"
+      },
+      "summary": {
+        "en": "fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in https://github.com/google-gemini/gemini-cli/pull/30597",
+        "tr": "fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in https://github.com/google-gemini/gemini-cli/pull/30597"
+      },
+      "highlights": {
+        "en": [
+          "fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in https://github.com/google-gemini/gemini-cli/pull/30597"
+        ],
+        "tr": [
+          "fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in https://github.com/google-gemini/gemini-cli/pull/30597"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:485686636",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-43f7501c4020ef382f3c",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-17",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+      "title": {
+        "en": "Qwen Code: Release v0.30.5",
+        "tr": "Qwen Code: Release v0.30.5"
+      },
+      "summary": {
+        "en": "Web Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. (#20625, #20790)",
+        "tr": "Web Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. (#20625, #20790)"
+      },
+      "highlights": {
+        "en": [
+          "Web Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. (#20625, #20790)"
+        ],
+        "tr": [
+          "Web Shell now opens pull requests in an in-app detail view with changed files and CI status, plus Merge, Auto-merge, and Draft PR support. (#20625, #20790)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:485689343",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-anthropic-a5960806a1b6f2acc679",
       "company": "anthropic",
       "product": "Claude Code",
@@ -7212,332 +7308,7 @@
           "editedAt": "2026-11-28T22:22:39.132Z"
         }
       }
-    },
-    {
-      "id": "auto-anthropic-836d2082ca76a9553340",
-      "company": "anthropic",
-      "product": "Claude Code",
-      "kind": "feature",
-      "date": "2026-11-16",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.326",
-      "title": {
-        "en": "Claude Code v2.1.326",
-        "tr": "Claude Code v2.1.326"
-      },
-      "summary": {
-        "en": "Claude Code v2.1.326 adds support for enabling Code Mode while agent teams are active, automatically starting sessions with teams in Code Mode if it was previously turned on.",
-        "tr": "Claude Code v2.1.326, ajan takımları etkinken Kod Modunun açılması için destek ekledi; eğer daha önce açtıysanız, takımların açık olduğu oturumlar artık Kod Modunda başlıyor."
-      },
-      "highlights": {
-        "en": [
-          "Added support for enabling Code Mode while agent teams are enabled.",
-          "Sessions with teams now start in Code Mode if it was already turned on."
-        ],
-        "tr": [
-          "Ajan takımları etkinken Kod Modunun açılması için destek eklendi.",
-          "Eğer daha önce açtıysanız, takımların açık olduğu oturumlar artık Kod Modunda başlıyor."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "claude-code",
-        "sourceId": "anthropics/claude-code:447444139",
-        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "e68659c88dc88084205f034ff0077cb59ab0dabbd60fbcd020171bdda08cbbf8",
-          "original": {
-            "title": "Claude Code: v2.1.326",
-            "summary": "Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode",
-            "highlights": [
-              "Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Claude Code v2.1.326",
-                "evidence": "Claude Code: v2.1.326"
-              },
-              "summary": {
-                "text": "Claude Code v2.1.326 adds support for enabling Code Mode while agent teams are active, automatically starting sessions with teams in Code Mode if it was previously turned on.",
-                "evidence": "Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode"
-              },
-              "highlights": [
-                {
-                  "text": "Added support for enabling Code Mode while agent teams are enabled.",
-                  "evidence": "Added support for turning on Code Mode while agent teams are enabled"
-                },
-                {
-                  "text": "Sessions with teams now start in Code Mode if it was already turned on.",
-                  "evidence": "if you already turned it on, sessions with teams on now start in Code Mode"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Claude Code v2.1.326",
-                "evidence": "Claude Code: v2.1.326"
-              },
-              "summary": {
-                "text": "Claude Code v2.1.326, ajan takımları etkinken Kod Modunun açılması için destek ekledi; eğer daha önce açtıysanız, takımların açık olduğu oturumlar artık Kod Modunda başlıyor.",
-                "evidence": "Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode"
-              },
-              "highlights": [
-                {
-                  "text": "Ajan takımları etkinken Kod Modunun açılması için destek eklendi.",
-                  "evidence": "Added support for turning on Code Mode while agent teams are enabled"
-                },
-                {
-                  "text": "Eğer daha önce açtıysanız, takımların açık olduğu oturumlar artık Kod Modunda başlıyor.",
-                  "evidence": "if you already turned it on, sessions with teams on now start in Code Mode"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-16T23:05:31.273Z"
-        }
-      }
-    },
-    {
-      "id": "auto-gemini-b3172feaa7ee150f0866",
-      "company": "gemini",
-      "product": "Gemini",
-      "kind": "feature",
-      "date": "2026-11-16",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices",
-      "title": {
-        "en": "Regional voices are rolling out in the Gemini app",
-        "tr": "Gemini uygulamasında bölgesel sesler kullanıma sunuluyor"
-      },
-      "summary": {
-        "en": "Gemini now offers 66 regional voices on Android and iOS.",
-        "tr": "Gemini artık Android ve iOS'te 66 bölgesel ses sunuyor."
-      },
-      "highlights": {
-        "en": [
-          "Gemini now offers 66 regional voices on Android and iOS"
-        ],
-        "tr": [
-          "Gemini artık Android ve iOS'te 66 bölgesel ses sunuyor"
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "general",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-blog",
-        "sourceId": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/",
-        "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/rss/",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "b7abba1d8dbe445009ea29eb8e8747084eb432700f4506d3b8489dff5e154f69",
-          "original": {
-            "title": "Regional voices are rolling out in the Gemini app.",
-            "summary": "Gemini now offers 66 regional voices on Android and iOS. Choose a natural, local dialect for your app interactions. Pick your favorite voice today.",
-            "highlights": [
-              "Gemini now offers 66 regional voices on Android and iOS. Choose a natural, local dialect for your app interactions. Pick your favorite voice today."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Regional voices are rolling out in the Gemini app",
-                "evidence": "Regional voices are rolling out in the Gemini app."
-              },
-              "summary": {
-                "text": "Gemini now offers 66 regional voices on Android and iOS.",
-                "evidence": "Gemini now offers 66 regional voices on Android and iOS."
-              },
-              "highlights": [
-                {
-                  "text": "Gemini now offers 66 regional voices on Android and iOS",
-                  "evidence": "Gemini now offers 66 regional voices on Android and iOS."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Gemini uygulamasında bölgesel sesler kullanıma sunuluyor",
-                "evidence": "Regional voices are rolling out in the Gemini app."
-              },
-              "summary": {
-                "text": "Gemini artık Android ve iOS'te 66 bölgesel ses sunuyor.",
-                "evidence": "Gemini now offers 66 regional voices on Android and iOS."
-              },
-              "highlights": [
-                {
-                  "text": "Gemini artık Android ve iOS'te 66 bölgesel ses sunuyor",
-                  "evidence": "Gemini now offers 66 regional voices on Android and iOS."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-16T23:05:31.273Z"
-        }
-      }
-    },
-    {
-      "id": "auto-openai-c1a6d6f457a8c40de828",
-      "company": "openai",
-      "product": "OpenAI",
-      "kind": "improvement",
-      "date": "2026-11-16",
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "title": {
-        "en": "ChatGPT for Healthcare Introduces New Capabilities",
-        "tr": "Sağlık Sektörü için ChatGPT Yeni Yetenekler Sunuyor"
-      },
-      "summary": {
-        "en": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-        "tr": "Gerçek işleri yapmak amacıyla sağlık yazılımlarında çalışan bilgisayar kullanım ar ajanları, iyileştirilmiş klinik yanıtlar ve yeni sağlık eklentileri tanıtılıyor."
-      },
-      "highlights": {
-        "en": [
-          "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done."
-        ],
-        "tr": [
-          "Gerçek işleri yapmak amacıyla sağlık yazılımlarında çalışan bilgisayar kullanım ajanları, iyileştirilmiş klinik yanıtlar ve yeni sağlık eklentileri tanıtılıyor."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "general",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "openai-news",
-        "sourceId": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-        "sourceUrl": "https://openai.com/news/rss.xml",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "f7797179254b163380c6db2137576cd20b57327beced5bc5defcaeee195833d9",
-          "original": {
-            "title": "More ways to move care forward with ChatGPT for Healthcare",
-            "summary": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-            "highlights": [
-              "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "ChatGPT for Healthcare Introduces New Capabilities",
-                "evidence": "More ways to move care forward with ChatGPT for Healthcare"
-              },
-              "summary": {
-                "text": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-                "evidence": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done."
-              },
-              "highlights": [
-                {
-                  "text": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-                  "evidence": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Sağlık Sektörü için ChatGPT Yeni Yetenekler Sunuyor",
-                "evidence": "More ways to move care forward with ChatGPT for Healthcare"
-              },
-              "summary": {
-                "text": "Gerçek işleri yapmak amacıyla sağlık yazılımlarında çalışan bilgisayar kullanım ar ajanları, iyileştirilmiş klinik yanıtlar ve yeni sağlık eklentileri tanıtılıyor.",
-                "evidence": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done."
-              },
-              "highlights": [
-                {
-                  "text": "Gerçek işleri yapmak amacıyla sağlık yazılımlarında çalışan bilgisayar kullanım ajanları, iyileştirilmiş klinik yanıtlar ve yeni sağlık eklentileri tanıtılıyor.",
-                  "evidence": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-16T22:49:11.175Z"
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-16T23:00:01.303Z"
+  "updatedAt": "2026-12-17T03:13:11.632Z"
 }

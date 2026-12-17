@@ -1,116 +1,6 @@
 {
   "items": [
     {
-      "id": "31621dbb561d316f371a",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "The King’s Trust and OpenAI launch £1m partnership",
-      "url": "https://openai.com/index/the-kings-trust-and-openai",
-      "publishedAt": "Mon, 16 Nov 2026 00:00:00 GMT",
-      "description": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work."
-    },
-    {
-      "id": "7a926fac82165e8c06d6",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Advancing computer-use agents for healthcare teams",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "publishedAt": "Mon, 16 Nov 2026 06:00:00 GMT",
-      "description": ""
-    },
-    {
-      "id": "80fa14a0172ee998a887",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Broadening access to AI for scientists",
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "publishedAt": "Mon, 16 Nov 2026 17:00:00 GMT",
-      "description": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models."
-    },
-    {
-      "id": "8dab2d46e1cf48510f53",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "publishedAt": "Mon, 16 Nov 2026 00:00:00 GMT",
-      "description": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work."
-    },
-    {
-      "id": "99c3e96b851f062f209c",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Science at the Frontier: How scientists use ChatGPT",
-      "url": "https://openai.com/index/science-at-the-frontier",
-      "publishedAt": "Mon, 16 Nov 2026 12:00:00 GMT",
-      "description": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery."
-    },
-    {
-      "id": "9dbfcea8160b4e9ad0b7",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Our first phase of embedded assessments",
-      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "description": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems."
-    },
-    {
-      "id": "a3db72b1d8bc16d692e9",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.8",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.8",
-      "publishedAt": "2026-11-16T16:25:46Z",
-      "description": "Release 0.171.0-alpha.8"
-    },
-    {
-      "id": "c47000bf2b1308e94ad3",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.9",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.9",
-      "publishedAt": "2026-11-16T19:13:19Z",
-      "description": "Release 0.171.0-alpha.9"
-    },
-    {
-      "id": "cb78ddfab6d070aa1e7f",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-      "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "publishedAt": "Mon, 16 Nov 2026 09:00:00 GMT",
-      "description": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT."
-    },
-    {
-      "id": "e136f8be89fed2238911",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-      "url": "https://openai.com/index/strengthening-online-child-safety",
-      "publishedAt": "Mon, 16 Nov 2026 17:00:00 GMT",
-      "description": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse."
-    },
-    {
-      "id": "2c83e3afb3261cdcf45c",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.10",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.10",
-      "publishedAt": "2026-11-16T23:32:43Z",
-      "description": "Release 0.171.0-alpha.10"
-    },
-    {
       "id": "ff8452e90c7737fa94ac",
       "adapterId": "openai-news",
       "company": "openai",
@@ -329,16 +219,6 @@
       "url": "https://openai.com/index/introducing-openai-for-chile",
       "publishedAt": "Tue, 17 Nov 2026 00:00:00 GMT",
       "description": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications."
-    },
-    {
-      "id": "86209f3bf2011f8aa064",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "How Revolut raises ambition without lowering the bar",
-      "url": "https://openai.com/business/customer-stories/revolut",
-      "publishedAt": "Mon, 16 Nov 2026 09:30:00 GMT",
-      "description": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security."
     },
     {
       "id": "1c965433b422989d3a87",
@@ -2526,6 +2406,26 @@
       "title": "Claude Code: v2.1.350",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
       "publishedAt": "2026-12-16T19:45:09Z",
+      "description": "Bug fixes and reliability improvements"
+    },
+    {
+      "id": "86302a0f7a2162c278fc",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.179.0-alpha.5.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "publishedAt": "2026-12-17T02:05:13Z",
+      "description": "Release 0.179.0-alpha.5.1"
+    },
+    {
+      "id": "54cddd1def73ce729636",
+      "adapterId": "claude-code",
+      "company": "anthropic",
+      "reason": "insufficient-source-description",
+      "title": "Claude Code: v2.1.351",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "publishedAt": "2026-12-16T23:15:14Z",
       "description": "Bug fixes and reliability improvements"
     }
   ]
