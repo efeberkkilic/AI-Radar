@@ -2447,6 +2447,36 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
       "publishedAt": "Thu, 17 Dec 2026 14:00:00 +0000",
       "description": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026."
+    },
+    {
+      "id": "ce5d08f7306a05bf5822",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "publishedAt": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
+    {
+      "id": "65700dfa07d55701069d",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.179.0-alpha.5.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",
+      "publishedAt": "2026-12-17T19:41:19Z",
+      "description": "Release 0.179.0-alpha.5.2"
+    },
+    {
+      "id": "638ee024b22e3ee3fb24",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "publishedAt": "Thu, 17 Dec 2026 17:00:00 +0000",
+      "description": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs."
     }
   ]
 }
