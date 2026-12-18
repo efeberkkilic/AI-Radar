@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-anthropic-01564735777ea7e6deef",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-18",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "title": {
+        "en": "Claude Code: v2.1.353",
+        "tr": "Claude Code: v2.1.353"
+      },
+      "summary": {
+        "en": "Skills from MCP servers are now generally available",
+        "tr": "Skills from MCP servers are now generally available"
+      },
+      "highlights": {
+        "en": [
+          "Skills from MCP servers are now generally available"
+        ],
+        "tr": [
+          "Skills from MCP servers are now generally available"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:488229910",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-gemini-49c5090df469a5d3f4fd",
       "company": "gemini",
       "product": "Gemini CLI",
@@ -7226,5 +7274,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-18T05:05:06.578Z"
+  "updatedAt": "2026-12-18T20:55:50.655Z"
 }
