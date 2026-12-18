@@ -201,26 +201,6 @@
       "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
     },
     {
-      "id": "d3450f1ba3f6e43cf527",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Introducing ChatGPT for Sales",
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "publishedAt": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "description": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward."
-    },
-    {
-      "id": "6df59e70f7d8a3ee4129",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Introducing OpenAI for Chile",
-      "url": "https://openai.com/index/introducing-openai-for-chile",
-      "publishedAt": "Tue, 17 Nov 2026 00:00:00 GMT",
-      "description": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications."
-    },
-    {
       "id": "1c965433b422989d3a87",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -431,46 +411,6 @@
       "description": "Release 0.170.0-alpha.4.2"
     },
     {
-      "id": "110476a93ac96d1316cb",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Codex: 0.169.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.1",
-      "publishedAt": "2026-11-17T22:21:10Z",
-      "description": "Chores\nNo verified release highlights available.\nChangelog"
-    },
-    {
-      "id": "1dff7ceadc97514c6175",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.12",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.12",
-      "publishedAt": "2026-11-17T14:26:49Z",
-      "description": "Release 0.171.0-alpha.12"
-    },
-    {
-      "id": "5971b440707eaceb3889",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.11",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.11",
-      "publishedAt": "2026-11-17T04:24:57Z",
-      "description": "Release 0.171.0-alpha.11"
-    },
-    {
-      "id": "51ab3fc4839edf7f1b50",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.170.0-alpha.4.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.1",
-      "publishedAt": "2026-11-17T02:19:17Z",
-      "description": "Release 0.170.0-alpha.4.1"
-    },
-    {
       "id": "b21a233e42d7813dcfaf",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -559,26 +499,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
       "publishedAt": "Wed, 18 Nov 2026 21:00:00 +0000",
       "description": "Today, we’re introducing Gemini 4 Neon"
-    },
-    {
-      "id": "35ab15a016b43470c254",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "See what 5 builders are making with Gemini 4 Carbon",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-4-carbon-builders/",
-      "publishedAt": "Tue, 17 Nov 2026 21:00:00 +0000",
-      "description": "See what 5 builders are making with Gemini 4 Carbon."
-    },
-    {
-      "id": "b75ebb6a7b87e9345c42",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Put Gemini to work for you",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
-      "publishedAt": "Tue, 17 Nov 2026 17:00:00 +0000",
-      "description": "Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf."
     },
     {
       "id": "797261f301d11f995ca6",
@@ -2487,6 +2407,26 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
       "publishedAt": "2026-12-17T21:39:44Z",
       "description": "Release 0.180.0-alpha.3"
+    },
+    {
+      "id": "b291e0b4568f24c16931",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+      "publishedAt": "2026-12-18T04:19:12Z",
+      "description": "Release 0.180.0-alpha.5"
+    },
+    {
+      "id": "f4ad20c90c00d11d237f",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+      "publishedAt": "2026-12-18T04:07:15Z",
+      "description": "Release 0.180.0-alpha.4"
     }
   ]
 }
