@@ -2427,6 +2427,26 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
       "publishedAt": "2026-12-18T04:07:15Z",
       "description": "Release 0.180.0-alpha.4"
+    },
+    {
+      "id": "9785a92a3624e93b9a40",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
+    },
+    {
+      "id": "8662b599eeccb6e2e5e6",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "description": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks."
     }
   ]
 }
