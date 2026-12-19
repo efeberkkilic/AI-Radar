@@ -151,56 +151,6 @@
       "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started."
     },
     {
-      "id": "ee8c17bb1cef21353c03",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "The silent consensus",
-      "url": "https://openai.com/index/the-silent-consensus",
-      "publishedAt": "Wed, 18 Nov 2026 10:00:00 GMT",
-      "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions."
-    },
-    {
-      "id": "2199cd6e7aa72389ac37",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-      "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "description": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption."
-    },
-    {
-      "id": "39dc9dfaa21a62ac961a",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Inside the Codex sandbox",
-      "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "publishedAt": "Wed, 18 Nov 2026 08:00:00 GMT",
-      "description": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows."
-    },
-    {
-      "id": "848d6f176729db2b30d5",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Managing frontier AI risk: From training to deployment",
-      "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "publishedAt": "Wed, 18 Nov 2026 06:00:00 GMT",
-      "description": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
-    },
-    {
-      "id": "ec687f03efa9e734644c",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "publishedAt": "Wed, 18 Nov 2026 00:00:00 GMT",
-      "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
-    },
-    {
       "id": "1c965433b422989d3a87",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -381,36 +331,6 @@
       "description": "Release 0.171.0-alpha.13.1"
     },
     {
-      "id": "156f7aa4bd0c808dbce8",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.172.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.1",
-      "publishedAt": "2026-11-18T17:54:54Z",
-      "description": "Release 0.172.0-alpha.1"
-    },
-    {
-      "id": "697a80fd1c8c6d91a11b",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.13",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13",
-      "publishedAt": "2026-11-18T05:47:55Z",
-      "description": "Release 0.171.0-alpha.13"
-    },
-    {
-      "id": "1571352f32285b66a650",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.170.0-alpha.4.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0-alpha.4.2",
-      "publishedAt": "2026-11-18T01:52:33Z",
-      "description": "Release 0.170.0-alpha.4.2"
-    },
-    {
       "id": "b21a233e42d7813dcfaf",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -489,16 +409,6 @@
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
       "publishedAt": "Thu, 19 Nov 2026 17:00:00 +0000",
       "description": "The Gemini app for Mac now has computer use to help you with repetitive tasks."
-    },
-    {
-      "id": "a00d7692bb39c68720dc",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "insufficient-source-description",
-      "title": "Introducing Gemini 4 Neon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "publishedAt": "Wed, 18 Nov 2026 21:00:00 +0000",
-      "description": "Today, we’re introducing Gemini 4 Neon"
     },
     {
       "id": "797261f301d11f995ca6",
@@ -2487,6 +2397,26 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
       "publishedAt": "2026-12-18T17:34:19Z",
       "description": "Release 0.180.0-alpha.7"
+    },
+    {
+      "id": "0de369c7d17d13cacdbb",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    },
+    {
+      "id": "019a0ba080c13b632b17",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "publishedAt": "2026-12-18T22:17:00Z",
+      "description": "Release 0.180.0-alpha.8"
     }
   ]
 }

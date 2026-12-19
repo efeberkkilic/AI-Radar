@@ -98,6 +98,54 @@
       }
     },
     {
+      "id": "auto-openai-d376a2e3479870b0600a",
+      "company": "openai",
+      "product": "OpenAI",
+      "kind": "improvement",
+      "date": "2026-12-18",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "title": {
+        "en": "From better models to faster inference with Etched",
+        "tr": "From better models to faster inference with Etched"
+      },
+      "summary": {
+        "en": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+        "tr": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+      },
+      "highlights": {
+        "en": [
+          "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+        ],
+        "tr": [
+          "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-news",
+        "sourceId": "https://openai.com/index/faster-inference-with-etched",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-anthropic-fa6a7e641d586a870306",
       "company": "anthropic",
       "product": "Claude Code",
@@ -6737,542 +6785,7 @@
           "editedAt": "2026-11-28T22:21:07.279Z"
         }
       }
-    },
-    {
-      "id": "auto-gemini-6ba807cf99b6def43aa0",
-      "company": "gemini",
-      "product": "Gemini",
-      "kind": "feature",
-      "date": "2026-11-18",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
-      "title": {
-        "en": "The Gemini app is now available on lower-memory Android devices.",
-        "tr": "Gemini uygulaması artık düşük bellekli Android cihazlarda kullanılabilir."
-      },
-      "summary": {
-        "en": "The Google Gemini app now supports lower-memory Android devices, allowing users to access Gemini Live and custom image creation.",
-        "tr": "Google Gemini uygulaması artık düşük bellekli Android cihazları destekliyor ve telefonunuzda Gemini Live ile özel görsel oluşturma özelliklerine erişim sağlıyor."
-      },
-      "highlights": {
-        "en": [
-          "Support has been added for lower-memory Android devices.",
-          "Access Gemini Live and custom image creation on your phone."
-        ],
-        "tr": [
-          "Düşük bellekli Android cihazlar için destek eklendi.",
-          "Telefonunuzda Gemini Live ve özel görsel oluşturmaya erişin."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "Available now.",
-        "tr": "Şimdi kullanılabilir."
-      },
-      "audience": "general",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-blog",
-        "sourceId": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-        "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/rss/",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "97b7a92e76233fd6231d8133206c493792192b56dca511c286ca648d074adf3a",
-          "original": {
-            "title": "The Gemini app is now available on lower-memory Android devices.",
-            "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-            "highlights": [
-              "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "The Gemini app is now available on lower-memory Android devices.",
-                "evidence": "The Gemini app is now available on lower-memory Android devices."
-              },
-              "summary": {
-                "text": "The Google Gemini app now supports lower-memory Android devices, allowing users to access Gemini Live and custom image creation.",
-                "evidence": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone."
-              },
-              "highlights": [
-                {
-                  "text": "Support has been added for lower-memory Android devices.",
-                  "evidence": "The Google Gemini app now supports lower-memory Android devices."
-                },
-                {
-                  "text": "Access Gemini Live and custom image creation on your phone.",
-                  "evidence": "Access Gemini Live and custom image creation on your phone."
-                }
-              ],
-              "releaseTiming": {
-                "text": "Available now.",
-                "evidence": "The Gemini app is now available on lower-memory Android devices."
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Gemini uygulaması artık düşük bellekli Android cihazlarda kullanılabilir.",
-                "evidence": "The Gemini app is now available on lower-memory Android devices."
-              },
-              "summary": {
-                "text": "Google Gemini uygulaması artık düşük bellekli Android cihazları destekliyor ve telefonunuzda Gemini Live ile özel görsel oluşturma özelliklerine erişim sağlıyor.",
-                "evidence": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone."
-              },
-              "highlights": [
-                {
-                  "text": "Düşük bellekli Android cihazlar için destek eklendi.",
-                  "evidence": "The Google Gemini app now supports lower-memory Android devices."
-                },
-                {
-                  "text": "Telefonunuzda Gemini Live ve özel görsel oluşturmaya erişin.",
-                  "evidence": "Access Gemini Live and custom image creation on your phone."
-                }
-              ],
-              "releaseTiming": {
-                "text": "Şimdi kullanılabilir.",
-                "evidence": "The Gemini app is now available on lower-memory Android devices."
-              }
-            }
-          },
-          "editedAt": "2026-11-28T22:21:16.862Z"
-        }
-      }
-    },
-    {
-      "id": "auto-gemini-83669f2b29bef25083ff",
-      "company": "gemini",
-      "product": "Gemini",
-      "kind": "feature",
-      "date": "2026-11-18",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie",
-      "title": {
-        "en": "Genie 4 is now available",
-        "tr": "Genie 4 kullanıma sunuldu"
-      },
-      "summary": {
-        "en": "A new Project Genie experience is rolling out to eligible Google AI Ultra subscribers, providing access to the Genie 4 world model.",
-        "tr": "Yeni bir Project Genie deneyimi, uygun Google AI Ultra abonelerine sunuluyor ve Genie 4 dünya modeline erişim açılıyor."
-      },
-      "highlights": {
-        "en": [
-          "A new Project Genie experience is rolling out to eligible Google AI Ultra subscribers, opening access to the Genie 4 world model."
-        ],
-        "tr": [
-          "Yeni bir Project Genie deneyimi, uygun Google AI Ultra abonelerine sunuluyor ve Genie 4 dünya modeline erişim sağlanıyor."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The experience is currently rolling out to eligible Google AI Ultra subscribers.",
-        "tr": "Deneyim, uygun Google AI Ultra abonelerine kademeli olarak sunulmaktadır."
-      },
-      "audience": "general",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "gemini-blog",
-        "sourceId": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-        "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/rss/",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "1931b9724d398e4b65c5cde63fd3f3f80605da05213071d28aff19e9b4d514c6",
-          "original": {
-            "title": "Genie 4 is now available",
-            "summary": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model.",
-            "highlights": [
-              "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Genie 4 is now available",
-                "evidence": "Genie 4 is now available"
-              },
-              "summary": {
-                "text": "A new Project Genie experience is rolling out to eligible Google AI Ultra subscribers, providing access to the Genie 4 world model.",
-                "evidence": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model."
-              },
-              "highlights": [
-                {
-                  "text": "A new Project Genie experience is rolling out to eligible Google AI Ultra subscribers, opening access to the Genie 4 world model.",
-                  "evidence": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model."
-                }
-              ],
-              "releaseTiming": {
-                "text": "The experience is currently rolling out to eligible Google AI Ultra subscribers.",
-                "evidence": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers"
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Genie 4 kullanıma sunuldu",
-                "evidence": "Genie 4 is now available"
-              },
-              "summary": {
-                "text": "Yeni bir Project Genie deneyimi, uygun Google AI Ultra abonelerine sunuluyor ve Genie 4 dünya modeline erişim açılıyor.",
-                "evidence": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model."
-              },
-              "highlights": [
-                {
-                  "text": "Yeni bir Project Genie deneyimi, uygun Google AI Ultra abonelerine sunuluyor ve Genie 4 dünya modeline erişim sağlanıyor.",
-                  "evidence": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers, opening access to our new Genie 4 world model."
-                }
-              ],
-              "releaseTiming": {
-                "text": "Deneyim, uygun Google AI Ultra abonelerine kademeli olarak sunulmaktadır.",
-                "evidence": "We are rolling out a new Project Genie experience to eligible Google AI Ultra subscribers"
-              }
-            }
-          },
-          "editedAt": "2026-11-28T22:21:21.030Z"
-        }
-      }
-    },
-    {
-      "id": "auto-openai-be264aa3a31b39b12c22",
-      "company": "openai",
-      "product": "OpenAI",
-      "kind": "improvement",
-      "date": "2026-11-18",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "title": {
-        "en": "Advancing chip design with OpenAI models",
-        "tr": "OpenAI modelleri ile çip tasarımını ilerletmek"
-      },
-      "summary": {
-        "en": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC-V core designs, showing progress in AI-assisted chip design with GPT-6 Astra.",
-        "tr": "OpenAI modelleri, Jalapeño silikonunda kullanılan devreleri optimize etti ve RISC-V çekirdek tasarımlarını geliştirerek GPT-6 Astra ile yapay zeka destekli çip tasarımındaki ilerlemeyi gösterdi."
-      },
-      "highlights": {
-        "en": [
-          "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC-V core designs, showing progress in AI-assisted chip design with GPT-6 Astra."
-        ],
-        "tr": [
-          "OpenAI modelleri, Jalapeño silikonunda kullanılan devreleri optimize etti ve RISC-V çekirdek tasarımlarını geliştirerek GPT-6 Astra ile yapay zeka destekli çip tasarımındaki ilerlemeyi gösterdi."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "general",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "openai-news",
-        "sourceId": "https://openai.com/index/advancing-chip-design-with-our-models",
-        "sourceUrl": "https://openai.com/news/rss.xml",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "fdb468333b5a07665fb796aa9cf20f9094fff6c02ed5d347803b61ebb82994e2",
-          "original": {
-            "title": "Advancing chip design with OpenAI models",
-            "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-            "highlights": [
-              "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Advancing chip design with OpenAI models",
-                "evidence": "Advancing chip design with OpenAI models"
-              },
-              "summary": {
-                "text": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC-V core designs, showing progress in AI-assisted chip design with GPT-6 Astra.",
-                "evidence": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-              },
-              "highlights": [
-                {
-                  "text": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC-V core designs, showing progress in AI-assisted chip design with GPT-6 Astra.",
-                  "evidence": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "OpenAI modelleri ile çip tasarımını ilerletmek",
-                "evidence": "Advancing chip design with OpenAI models"
-              },
-              "summary": {
-                "text": "OpenAI modelleri, Jalapeño silikonunda kullanılan devreleri optimize etti ve RISC-V çekirdek tasarımlarını geliştirerek GPT-6 Astra ile yapay zeka destekli çip tasarımındaki ilerlemeyi gösterdi.",
-                "evidence": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-              },
-              "highlights": [
-                {
-                  "text": "OpenAI modelleri, Jalapeño silikonunda kullanılan devreleri optimize etti ve RISC-V çekirdek tasarımlarını geliştirerek GPT-6 Astra ile yapay zeka destekli çip tasarımındaki ilerlemeyi gösterdi.",
-                  "evidence": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-28T22:21:52.326Z"
-        }
-      }
-    },
-    {
-      "id": "auto-openai-cb02cc84ee89c9fbdeed",
-      "company": "openai",
-      "product": "Codex",
-      "kind": "feature",
-      "date": "2026-11-18",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.170.0",
-      "title": {
-        "en": "Codex 0.170.0 Released",
-        "tr": "Codex 0.170.0 Çıktı"
-      },
-      "summary": {
-        "en": "Added WebRTC negotiation for realtime voice calls in the TUI.",
-        "tr": "TUI'de gerçek zamanlı sesli aramalar için WebRTC müzakeresi eklendi."
-      },
-      "highlights": {
-        "en": [
-          "Added WebRTC negotiation for realtime voice calls in the TUI."
-        ],
-        "tr": [
-          "TUI'de gerçek zamanlı sesli aramalar için WebRTC müzakeresi eklendi."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "openai-codex",
-        "sourceId": "openai/codex:449494076",
-        "sourceUrl": "https://github.com/openai/codex/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "32ecf77e9354bdc5b63964e900561dfe2d1c3679e4c29e834884b1e657a7951e",
-          "original": {
-            "title": "Codex: 0.170.0",
-            "summary": "Added WebRTC negotiation for realtime voice calls in the TUI. (#61172)",
-            "highlights": [
-              "Added WebRTC negotiation for realtime voice calls in the TUI. (#61172)"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Codex 0.170.0 Released",
-                "evidence": "Codex: 0.170.0"
-              },
-              "summary": {
-                "text": "Added WebRTC negotiation for realtime voice calls in the TUI.",
-                "evidence": "Added WebRTC negotiation for realtime voice calls in the TUI. (#61172)"
-              },
-              "highlights": [
-                {
-                  "text": "Added WebRTC negotiation for realtime voice calls in the TUI.",
-                  "evidence": "Added WebRTC negotiation for realtime voice calls in the TUI. (#61172)"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Codex 0.170.0 Çıktı",
-                "evidence": "Codex: 0.170.0"
-              },
-              "summary": {
-                "text": "TUI'de gerçek zamanlı sesli aramalar için WebRTC müzakeresi eklendi.",
-                "evidence": "Added WebRTC negotiation for realtime voice calls in the TUI. (#61172)"
-              },
-              "highlights": [
-                {
-                  "text": "TUI'de gerçek zamanlı sesli aramalar için WebRTC müzakeresi eklendi.",
-                  "evidence": "Added WebRTC negotiation for realtime voice calls in the TUI. (#61172)"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-28T22:21:54.104Z"
-        }
-      }
-    },
-    {
-      "id": "auto-openai-e968fb2cb7592540f709",
-      "company": "openai",
-      "product": "OpenAI",
-      "kind": "improvement",
-      "date": "2026-11-18",
-      "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "title": {
-        "en": "Research acceleration: The jagged frontier",
-        "tr": "Araştırma ivmesi: Engebeli sınır"
-      },
-      "summary": {
-        "en": "OpenAI measures how coding agents accelerate AI research, their uneven performance, and implications for recursive self-improvement.",
-        "tr": "OpenAI, kodlama ajanlarının yapay zeka araştırmalarını nasıl hızlandırdığını, performanslarının nerede düzensiz kaldığını ve bunun özyineli kendi kendine iyileştirme hakkında ne sinyaller verdiğini ölçüyor."
-      },
-      "highlights": {
-        "en": [
-          "OpenAI measures how coding agents accelerate AI research, their uneven performance, and implications for recursive self-improvement."
-        ],
-        "tr": [
-          "OpenAI, kodlama ajanlarının yapay zeka araştırmalarını nasıl hızlandırdığını, performanslarının nerede düzensiz kaldığını ve bunun özyineli kendi kendine iyileştirme hakkında ne sinyaller verdiğini ölçüyor."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "general",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "openai-news",
-        "sourceId": "https://openai.com/index/research-acceleration-jagged-frontier",
-        "sourceUrl": "https://openai.com/news/rss.xml",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "1a8b975cc1fce9eddc03d72a9616964b234a07e81eb73e4fc3fd9d5766388b64",
-          "original": {
-            "title": "Research acceleration: The jagged frontier",
-            "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-            "highlights": [
-              "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Research acceleration: The jagged frontier",
-                "evidence": "Research acceleration: The jagged frontier"
-              },
-              "summary": {
-                "text": "OpenAI measures how coding agents accelerate AI research, their uneven performance, and implications for recursive self-improvement.",
-                "evidence": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
-              },
-              "highlights": [
-                {
-                  "text": "OpenAI measures how coding agents accelerate AI research, their uneven performance, and implications for recursive self-improvement.",
-                  "evidence": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Araştırma ivmesi: Engebeli sınır",
-                "evidence": "Research acceleration: The jagged frontier"
-              },
-              "summary": {
-                "text": "OpenAI, kodlama ajanlarının yapay zeka araştırmalarını nasıl hızlandırdığını, performanslarının nerede düzensiz kaldığını ve bunun özyineli kendi kendine iyileştirme hakkında ne sinyaller verdiğini ölçüyor.",
-                "evidence": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
-              },
-              "highlights": [
-                {
-                  "text": "OpenAI, kodlama ajanlarının yapay zeka araştırmalarını nasıl hızlandırdığını, performanslarının nerede düzensiz kaldığını ve bunun özyineli kendi kendine iyileştirme hakkında ne sinyaller verdiğini ölçüyor.",
-                  "evidence": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-28T22:21:57.543Z"
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-18T20:55:50.655Z"
+  "updatedAt": "2026-12-19T00:15:20.270Z"
 }
