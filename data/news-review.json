@@ -2417,6 +2417,16 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
       "publishedAt": "2026-12-18T22:17:00Z",
       "description": "Release 0.180.0-alpha.8"
+    },
+    {
+      "id": "b45ba233903d6f4fba87",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
     }
   ]
 }
