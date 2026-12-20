@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-qwen-a824f51d60ba07b3731a",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-20",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "title": {
+        "en": "Qwen Code: Release v0.30.9",
+        "tr": "Qwen Code: Release v0.30.9"
+      },
+      "summary": {
+        "en": "Adds an opt-in pre-warmed standby worker pool for local-process managed agents, cutting ready handoff to 13.2 ms median versus a 780 ms cold boot. (#21537)",
+        "tr": "Adds an opt-in pre-warmed standby worker pool for local-process managed agents, cutting ready handoff to 13.2 ms median versus a 780 ms cold boot. (#21537)"
+      },
+      "highlights": {
+        "en": [
+          "Adds an opt-in pre-warmed standby worker pool for local-process managed agents, cutting ready handoff to 13.2 ms median versus a 780 ms cold boot. (#21537)"
+        ],
+        "tr": [
+          "Adds an opt-in pre-warmed standby worker pool for local-process managed agents, cutting ready handoff to 13.2 ms median versus a 780 ms cold boot. (#21537)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:490308268",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-qwen-277f2df5e79d07357576",
       "company": "qwen",
       "product": "Qwen Code",
@@ -6028,5 +6076,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-20T01:24:34.534Z"
+  "updatedAt": "2026-12-20T20:57:54.441Z"
 }
