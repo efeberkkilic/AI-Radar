@@ -111,46 +111,6 @@
       "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
     },
     {
-      "id": "d28476bae5a2b14a6034",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "publishedAt": "Thu, 19 Nov 2026 00:00:00 GMT",
-      "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
-    },
-    {
-      "id": "42a0a1d710907e69c4fd",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "publishedAt": "Thu, 19 Nov 2026 00:00:00 GMT",
-      "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring."
-    },
-    {
-      "id": "6a0d74b32b21b1217788",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Explore the Codex Security Plugin",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "publishedAt": "Thu, 19 Nov 2026 00:00:00 GMT",
-      "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
-    },
-    {
-      "id": "a3fe41ed9873db5503e0",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Get started with Daybreak Blue",
-      "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-      "publishedAt": "Thu, 19 Nov 2026 00:00:00 GMT",
-      "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started."
-    },
-    {
       "id": "1c965433b422989d3a87",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -311,26 +271,6 @@
       "description": "Release 0.173.0-alpha.1"
     },
     {
-      "id": "83a6e7cccc3ed107591a",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.172.0-alpha.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2",
-      "publishedAt": "2026-11-19T15:40:25Z",
-      "description": "Release 0.172.0-alpha.2"
-    },
-    {
-      "id": "8560b13ce313540d84d6",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.13.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.1",
-      "publishedAt": "2026-11-19T22:01:34Z",
-      "description": "Release 0.171.0-alpha.13.1"
-    },
-    {
       "id": "b21a233e42d7813dcfaf",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -391,26 +331,6 @@
       "description": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026."
     },
     {
-      "id": "59a019069af4469320ca",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "ICYMI: Transfer your history from other AI apps into Gemini.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/switch-ai-assistants-transfer-history/",
-      "publishedAt": "Thu, 19 Nov 2026 20:30:00 +0000",
-      "description": "Transfer your chat history into Gemini. Import your ZIP files and AI summaries to continue conversations seamlessly. Get the details."
-    },
-    {
-      "id": "42b19094711bc885d5c3",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Let Gemini tackle repetitive chores on your Mac",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
-      "publishedAt": "Thu, 19 Nov 2026 17:00:00 +0000",
-      "description": "The Gemini app for Mac now has computer use to help you with repetitive tasks."
-    },
-    {
       "id": "797261f301d11f995ca6",
       "adapterId": "gemini-cli",
       "company": "gemini",
@@ -440,42 +360,6 @@
       "publishedAt": "2026-11-24",
       "description": "Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380",
       "sourceHash": "a35ee8c1106249e1b2cc5c3228233fe2879825cead08b76310bc827b891da03d",
-      "promptVersion": "bilingual-editor-v3"
-    },
-    {
-      "id": "edit-auto-gemini-10a7d31af78b9d425973",
-      "adapterId": "gemini-cli",
-      "company": "gemini",
-      "reason": "editor-needs-review",
-      "title": "Gemini CLI: Release v0.70.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0",
-      "publishedAt": "2026-11-19",
-      "description": "Changelog for v0.69.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30222",
-      "sourceHash": "db5abd99c0cbc1c511252a79f61a29982cd41912f70dff1992659e7831f3e9a8",
-      "promptVersion": "bilingual-editor-v3"
-    },
-    {
-      "id": "edit-auto-gemini-47ce186a20ae941384ff",
-      "adapterId": "gemini-cli",
-      "company": "gemini",
-      "reason": "editor-needs-review",
-      "title": "Gemini CLI: Release v0.69.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0",
-      "publishedAt": "2026-11-19",
-      "description": "fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136",
-      "sourceHash": "457b4da15180bde02ffe3621885f6840b9752496031f3f0b72600076460d5b1e",
-      "promptVersion": "bilingual-editor-v3"
-    },
-    {
-      "id": "edit-auto-gemini-0cae92a0e2bd74da9f9f",
-      "adapterId": "gemini-cli",
-      "company": "gemini",
-      "reason": "editor-needs-review",
-      "title": "Gemini CLI: Release v0.71.0-preview.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-preview.0",
-      "publishedAt": "2026-11-19",
-      "description": "Changelog for v0.70.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30361",
-      "sourceHash": "b3d4c46fff35ca6be9662741cad1a109e0206d194a6a0ad51b907a639d58f8af",
       "promptVersion": "bilingual-editor-v3"
     },
     {
