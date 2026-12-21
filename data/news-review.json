@@ -91,26 +91,6 @@
       "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
     },
     {
-      "id": "9d5d4e497c91da7026fd",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Combatting adversarial distillation",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "publishedAt": "Fri, 20 Nov 2026 10:00:00 GMT",
-      "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
-    },
-    {
-      "id": "690a5219a518a70c60ff",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "publishedAt": "Fri, 20 Nov 2026 00:00:00 GMT",
-      "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
-    },
-    {
       "id": "1c965433b422989d3a87",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -241,36 +221,6 @@
       "description": "Release 0.173.0-alpha.4"
     },
     {
-      "id": "0bff95b6f8b345212963",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.173.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.3",
-      "publishedAt": "2026-11-20T22:23:53Z",
-      "description": "Release 0.173.0-alpha.3"
-    },
-    {
-      "id": "2374080185b89cf4d5ae",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.173.0-alpha.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.2",
-      "publishedAt": "2026-11-20T20:44:46Z",
-      "description": "Release 0.173.0-alpha.2"
-    },
-    {
-      "id": "54247160dde2d955c7d4",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.173.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.1",
-      "publishedAt": "2026-11-20T02:50:37Z",
-      "description": "Release 0.173.0-alpha.1"
-    },
-    {
       "id": "b21a233e42d7813dcfaf",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -319,16 +269,6 @@
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
       "publishedAt": "Mon, 23 Nov 2026 17:00:00 +0000",
       "description": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
-    },
-    {
-      "id": "1486306b9237aadeb919",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Get your year-end tasks done with new Connected Apps.",
-      "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
-      "publishedAt": "Fri, 20 Nov 2026 18:00:00 +0000",
-      "description": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026."
     },
     {
       "id": "797261f301d11f995ca6",
@@ -2311,6 +2251,16 @@
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "publishedAt": "Fri, 18 Dec 2026 00:00:00 GMT",
       "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    },
+    {
+      "id": "eeb11e9051a13e9264e4",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+      "publishedAt": "2026-12-20T22:30:07Z",
+      "description": "Release 0.180.0-alpha.12"
     }
   ]
 }
