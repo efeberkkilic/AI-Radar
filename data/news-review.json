@@ -2281,6 +2281,56 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
       "publishedAt": "2026-12-21T00:37:03Z",
       "description": "Release 0.180.0-alpha.13"
+    },
+    {
+      "id": "3dcc37bebe118ec16114",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "publishedAt": "Mon, 21 Dec 2026 14:00:00 GMT",
+      "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
+    },
+    {
+      "id": "3e09c120d440f5791530",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "publishedAt": "Mon, 21 Dec 2026 06:00:00 GMT",
+      "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+    },
+    {
+      "id": "b5cf31708bfcb6b90741",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "publishedAt": "Mon, 21 Dec 2026 05:44:00 GMT",
+      "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
+    },
+    {
+      "id": "3b38daa0f0f4a6f4f183",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.16",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16",
+      "publishedAt": "2026-12-21T10:23:41Z",
+      "description": "Release 0.180.0-alpha.16"
+    },
+    {
+      "id": "0039d3d8353b0cc651e8",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.15",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
+      "publishedAt": "2026-12-21T06:34:25Z",
+      "description": "Release 0.180.0-alpha.15"
     }
   ]
 }
