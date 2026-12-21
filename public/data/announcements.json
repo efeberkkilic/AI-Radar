@@ -2,6 +2,102 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-anthropic-efe98930dce3db0957da",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "feature",
+      "date": "2026-12-21",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "title": {
+        "en": "Claude Code: v2.1.354",
+        "tr": "Claude Code: v2.1.354"
+      },
+      "summary": {
+        "en": "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok",
+        "tr": "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok"
+      },
+      "highlights": {
+        "en": [
+          "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok"
+        ],
+        "tr": [
+          "Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:491613170",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-openai-901db84ffab65ccc2d85",
+      "company": "openai",
+      "product": "OpenAI",
+      "kind": "model",
+      "date": "2026-12-21",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": {
+        "en": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "tr": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+      },
+      "summary": {
+        "en": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "tr": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+      },
+      "highlights": {
+        "en": [
+          "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+        ],
+        "tr": [
+          "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-news",
+        "sourceId": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-qwen-a824f51d60ba07b3731a",
       "company": "qwen",
       "product": "Qwen Code",
@@ -5656,5 +5752,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-21T00:20:23.356Z"
+  "updatedAt": "2026-12-21T22:30:20.867Z"
 }

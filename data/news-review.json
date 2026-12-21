@@ -2331,6 +2331,46 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15",
       "publishedAt": "2026-12-21T06:34:25Z",
       "description": "Release 0.180.0-alpha.15"
+    },
+    {
+      "id": "dac1707727057f6a6dff",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Firmware Vulnerability Research With Codex",
+      "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "description": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test."
+    },
+    {
+      "id": "f590b34717a322a0103a",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.19",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19",
+      "publishedAt": "2026-12-21T20:57:22Z",
+      "description": "Release 0.180.0-alpha.19"
+    },
+    {
+      "id": "21737c87df8f30f8ef88",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.18",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18",
+      "publishedAt": "2026-12-21T18:02:07Z",
+      "description": "Release 0.180.0-alpha.18"
+    },
+    {
+      "id": "48e2c90456ed22b50c01",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "publishedAt": "Mon, 21 Dec 2026 16:00:00 +0000",
+      "description": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more."
     }
   ]
 }
