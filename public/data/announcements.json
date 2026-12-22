@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-openai-9e1d47d5833057fa4450",
+      "company": "openai",
+      "product": "OpenAI",
+      "kind": "improvement",
+      "date": "2026-12-22",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": {
+        "en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        "tr": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
+      },
+      "summary": {
+        "en": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "tr": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+      },
+      "highlights": {
+        "en": [
+          "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+        ],
+        "tr": [
+          "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "general",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-news",
+        "sourceId": "https://openai.com/index/chatgpt-financial-services-updates",
+        "sourceUrl": "https://openai.com/news/rss.xml",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-qwen-242e8e3db26245707ca4",
       "company": "qwen",
       "product": "Qwen Code",
@@ -5580,5 +5628,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T10:44:02.010Z"
+  "updatedAt": "2026-12-22T22:31:42.096Z"
 }

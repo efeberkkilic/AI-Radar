@@ -2491,6 +2491,76 @@
       "url": "https://mistral.ai/news/mistral-discovery/",
       "publishedAt": "Tue, 22 Dec 2026 12:00:42 GMT",
       "description": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics."
+    },
+    {
+      "id": "632d837d0b2d0deccc74",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "description": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+    },
+    {
+      "id": "dae101fab344e7555dc2",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.2",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
+      "publishedAt": "2026-12-22T22:29:22Z",
+      "description": "Release 0.181.0-alpha.2"
+    },
+    {
+      "id": "a06afd88936a69f1862a",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
+      "publishedAt": "2026-12-22T20:43:58Z",
+      "description": "Release 0.181.0-alpha.1"
+    },
+    {
+      "id": "112e6fe3f23e1137fab1",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.5.1",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5.1",
+      "publishedAt": "2026-12-22T21:21:01Z",
+      "description": "Release 0.180.0-alpha.5.1"
+    },
+    {
+      "id": "3aad7bc1cb6863c35662",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.180.0-alpha.29",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29",
+      "publishedAt": "2026-12-22T19:18:46Z",
+      "description": "Release 0.180.0-alpha.29"
+    },
+    {
+      "id": "d71e31afabd21aff4f9c",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "How we got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "publishedAt": "Tue, 22 Dec 2026 19:20:00 +0000",
+      "description": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers."
+    },
+    {
+      "id": "02806d4e422c7b187e48",
+      "adapterId": "claude-code",
+      "company": "anthropic",
+      "reason": "insufficient-source-description",
+      "title": "Claude Code: v2.1.356",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "publishedAt": "2026-12-22T18:45:18Z",
+      "description": "Bug fixes and reliability improvements"
     }
   ]
 }
