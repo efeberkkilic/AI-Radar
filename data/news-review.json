@@ -2601,6 +2601,46 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
       "publishedAt": "2026-12-23T03:05:04Z",
       "description": "Bug fixes and reliability improvements"
+    },
+    {
+      "id": "3b8da98d850db1e5a29c",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.9",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9",
+      "publishedAt": "2026-12-23T13:02:14Z",
+      "description": "Release 0.181.0-alpha.9"
+    },
+    {
+      "id": "de156284af603ee76302",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.8",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8",
+      "publishedAt": "2026-12-23T11:08:25Z",
+      "description": "Release 0.181.0-alpha.8"
+    },
+    {
+      "id": "2bcdded08b57e1f647ed",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.10",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.10",
+      "publishedAt": "2026-12-23T16:11:26Z",
+      "description": "Release 0.181.0-alpha.10"
+    },
+    {
+      "id": "435574bcee0ce10dbac1",
+      "adapterId": "kimi-product-features",
+      "company": "kimi",
+      "reason": "insufficient-source-description",
+      "title": "Kimi Code Desktop v1.8.0: Choose candidate models and rules for subagents, Install plugins from Git repositories or subdirectories, Turn on Tool approval review in Lab",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#v1-8-0-december-23-2026",
+      "publishedAt": "2026-12-23",
+      "description": ""
     }
   ]
 }

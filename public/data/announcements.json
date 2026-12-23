@@ -2,6 +2,56 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-kimi-037efddec554de339053",
+      "company": "kimi",
+      "product": "Kimi Code CLI",
+      "kind": "feature",
+      "date": "2026-12-23",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#v2-11-0-december-23-2026",
+      "title": {
+        "en": "Kimi Code CLI v2.11.0: Read non-interactive prompts from stdin or a file, Install plugins from Git repositories and monorepo subdirectories",
+        "tr": "Kimi Code CLI v2.11.0: Read non-interactive prompts from stdin or a file, Install plugins from Git repositories and monorepo subdirectories"
+      },
+      "summary": {
+        "en": "kimi -p adds --stdin and --file flags to read a prompt from piped input or a UTF-8 file, making it easy to chain longer prompts in scripts and CI. /plugins install now accepts Git repository URLs, GitLab repository or subdirectory URLs, and GitHub tree subdirectory links, checking out only the target plugin's subdirectory.",
+        "tr": "kimi -p adds --stdin and --file flags to read a prompt from piped input or a UTF-8 file, making it easy to chain longer prompts in scripts and CI. /plugins install now accepts Git repository URLs, GitLab repository or subdirectory URLs, and GitHub tree subdirectory links, checking out only the target plugin's subdirectory."
+      },
+      "highlights": {
+        "en": [
+          "kimi -p adds --stdin and --file flags to read a prompt from piped input or a UTF-8 file, making it easy to chain longer prompts in scripts and CI.",
+          "/plugins install now accepts Git repository URLs, GitLab repository or subdirectory URLs, and GitHub tree subdirectory links, checking out only the target plugin's subdirectory."
+        ],
+        "tr": [
+          "kimi -p adds --stdin and --file flags to read a prompt from piped input or a UTF-8 file, making it easy to chain longer prompts in scripts and CI.",
+          "/plugins install now accepts Git repository URLs, GitLab repository or subdirectory URLs, and GitHub tree subdirectory links, checking out only the target plugin's subdirectory."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "both",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "kimi-product-features",
+        "sourceId": "kimi-features:v2-11-0-december-23-2026",
+        "sourceUrl": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-openai-c19acc01876188e079d1",
       "company": "openai",
       "product": "Codex",
@@ -5571,5 +5621,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T02:54:07.579Z"
+  "updatedAt": "2026-12-23T16:54:32.430Z"
 }
