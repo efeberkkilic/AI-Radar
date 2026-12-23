@@ -81,16 +81,6 @@
       "description": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
     },
     {
-      "id": "7818d22fcd3d5ae94b4e",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Perplexity and Intelligence",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "publishedAt": "Sun, 22 Nov 2026 00:00:00 GMT",
-      "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
-    },
-    {
       "id": "1c965433b422989d3a87",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -268,16 +258,6 @@
       "title": "Gemini CLI: Release v0.71.0-nightly.20261123.geecccfcd5",
       "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5",
       "publishedAt": "2026-11-23T01:21:53Z",
-      "description": ""
-    },
-    {
-      "id": "efbe8e4d3d973feea61e",
-      "adapterId": "gemini-cli",
-      "company": "gemini",
-      "reason": "insufficient-source-description",
-      "title": "Gemini CLI: Release v0.71.0-nightly.20261122.geecccfcd5",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261122.geecccfcd5",
-      "publishedAt": "2026-11-22T01:20:22Z",
       "description": ""
     },
     {
@@ -2561,6 +2541,16 @@
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
       "publishedAt": "2026-12-22T18:45:18Z",
       "description": "Bug fixes and reliability improvements"
+    },
+    {
+      "id": "f469ed892cb3142cfaad",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
+      "publishedAt": "2026-12-23T00:04:02Z",
+      "description": "Release 0.181.0-alpha.3"
     }
   ]
 }

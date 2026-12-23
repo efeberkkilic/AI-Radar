@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-openai-c19acc01876188e079d1",
+      "company": "openai",
+      "product": "Codex",
+      "kind": "feature",
+      "date": "2026-12-23",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "title": {
+        "en": "Codex: 0.180.0",
+        "tr": "Codex: 0.180.0"
+      },
+      "summary": {
+        "en": "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378)",
+        "tr": "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378)"
+      },
+      "highlights": {
+        "en": [
+          "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378)"
+        ],
+        "tr": [
+          "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-summary. (#68370, #68374, #68378)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "openai-codex",
+        "sourceId": "openai/codex:493867928",
+        "sourceUrl": "https://github.com/openai/codex/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-openai-9e1d47d5833057fa4450",
       "company": "openai",
       "product": "OpenAI",
@@ -5521,112 +5569,7 @@
           "editedAt": "2026-11-28T22:19:00.196Z"
         }
       }
-    },
-    {
-      "id": "auto-qwen-5656b1c58565b57b1349",
-      "company": "qwen",
-      "product": "Qwen Code",
-      "kind": "feature",
-      "date": "2026-11-22",
-      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.28.4",
-      "title": {
-        "en": "Qwen Code v0.28.4 Released",
-        "tr": "Qwen Code v0.28.4 Çıktı"
-      },
-      "summary": {
-        "en": "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates.",
-        "tr": "Web Shell yerel arka plan programı modu, aşamalı tarama ve akış güncellemelerine sahip bir çalışma alanı yapay nesne kitaplığı sayfası ekler."
-      },
-      "highlights": {
-        "en": [
-          "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates."
-        ],
-        "tr": [
-          "Web Shell yerel arka plan programı modu, aşamalı tarama ve akış güncellemelerine sahip bir çalışma alanı yapay nesne kitaplığı sayfası ekler."
-        ]
-      },
-      "impact": {
-        "en": "See the official announcement for details.",
-        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
-      },
-      "availability": {
-        "en": "Check the official source for access conditions.",
-        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
-      },
-      "releaseTiming": {
-        "en": "The source text does not specify a confirmed availability date. See the official announcement.",
-        "tr": "Kaynak metinde kesin kullanıma açılma zamanı belirtilmiyor. Resmî duyuruyu inceleyin."
-      },
-      "audience": "developer",
-      "preview": false,
-      "provenance": {
-        "mode": "automatic",
-        "verification": "official-source",
-        "adapterId": "qwen-code",
-        "sourceId": "QwenLM/qwen-code:454418745",
-        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
-        "translation": "ai-edited",
-        "originalLanguage": "und",
-        "excerpt": "extractive",
-        "editing": {
-          "provider": "gemini",
-          "model": "gemini-3.5-flash-lite",
-          "promptVersion": "bilingual-editor-v3",
-          "sourceHash": "a2d9eff1c1398d50f11e159728e228c65d88d8e5ddafabc87115a1633b9b08db",
-          "original": {
-            "title": "Qwen Code: Release v0.28.4",
-            "summary": "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates. (#18071)",
-            "highlights": [
-              "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates. (#18071)"
-            ]
-          },
-          "evidence": {
-            "needsReview": false,
-            "en": {
-              "title": {
-                "text": "Qwen Code v0.28.4 Released",
-                "evidence": "Qwen Code: Release v0.28.4"
-              },
-              "summary": {
-                "text": "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates.",
-                "evidence": "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates. (#18071)"
-              },
-              "highlights": [
-                {
-                  "text": "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates.",
-                  "evidence": "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates. (#18071)"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            },
-            "tr": {
-              "title": {
-                "text": "Qwen Code v0.28.4 Çıktı",
-                "evidence": "Qwen Code: Release v0.28.4"
-              },
-              "summary": {
-                "text": "Web Shell yerel arka plan programı modu, aşamalı tarama ve akış güncellemelerine sahip bir çalışma alanı yapay nesne kitaplığı sayfası ekler.",
-                "evidence": "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates. (#18071)"
-              },
-              "highlights": [
-                {
-                  "text": "Web Shell yerel arka plan programı modu, aşamalı tarama ve akış güncellemelerine sahip bir çalışma alanı yapay nesne kitaplığı sayfası ekler.",
-                  "evidence": "Web Shell local daemon mode adds a workspace artifact library page with progressive scanning and streaming updates. (#18071)"
-                }
-              ],
-              "releaseTiming": {
-                "text": "",
-                "evidence": ""
-              }
-            }
-          },
-          "editedAt": "2026-11-28T22:19:03.354Z"
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-22T22:31:42.096Z"
+  "updatedAt": "2026-12-23T02:54:07.579Z"
 }
