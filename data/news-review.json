@@ -2641,6 +2641,36 @@
       "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#v1-8-0-december-23-2026",
       "publishedAt": "2026-12-23",
       "description": ""
+    },
+    {
+      "id": "e5d9f4ca2ef65329a222",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "description": "A deeper preview of how artists can use AI to create and refine fully editable animations."
+    },
+    {
+      "id": "82faab80175c1e583099",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.12",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
+      "publishedAt": "2026-12-23T21:14:24Z",
+      "description": "Release 0.181.0-alpha.12"
+    },
+    {
+      "id": "149a27e77fa54e5d6eda",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.11",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11",
+      "publishedAt": "2026-12-23T19:26:12Z",
+      "description": "Release 0.181.0-alpha.11"
     }
   ]
 }
