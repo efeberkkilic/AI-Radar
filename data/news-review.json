@@ -2551,6 +2551,56 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
       "publishedAt": "2026-12-23T00:04:02Z",
       "description": "Release 0.181.0-alpha.3"
+    },
+    {
+      "id": "d8cf3f0b601849b14b95",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.7",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7",
+      "publishedAt": "2026-12-23T09:14:45Z",
+      "description": "Release 0.181.0-alpha.7"
+    },
+    {
+      "id": "e1ad277d452d8c04438c",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.6",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6",
+      "publishedAt": "2026-12-23T06:26:44Z",
+      "description": "Release 0.181.0-alpha.6"
+    },
+    {
+      "id": "f7fb2a8f8d965be8cd77",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.5",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
+      "publishedAt": "2026-12-23T04:45:28Z",
+      "description": "Release 0.181.0-alpha.5"
+    },
+    {
+      "id": "d92e27e25a64308a6c81",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4",
+      "publishedAt": "2026-12-23T03:08:10Z",
+      "description": "Release 0.181.0-alpha.4"
+    },
+    {
+      "id": "5ba2fe419f92038f4360",
+      "adapterId": "claude-code",
+      "company": "anthropic",
+      "reason": "insufficient-source-description",
+      "title": "Claude Code: v2.1.357",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "publishedAt": "2026-12-23T03:05:04Z",
+      "description": "Bug fixes and reliability improvements"
     }
   ]
 }
