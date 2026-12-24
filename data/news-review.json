@@ -51,36 +51,6 @@
       "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
     },
     {
-      "id": "3bdd536c674f141dadda",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "publishedAt": "Mon, 23 Nov 2026 21:20:00 GMT",
-      "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
-    },
-    {
-      "id": "c78dbdcdfdee124ecece",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Connected intelligence for in-house legal",
-      "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel."
-    },
-    {
-      "id": "6a2294f56e879ec49d70",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "publishedAt": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "description": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
-    },
-    {
       "id": "1c965433b422989d3a87",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -181,26 +151,6 @@
       "description": "Release 0.173.0-alpha.5"
     },
     {
-      "id": "2da5d3779aaf852b14bf",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.172.0-alpha.2.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2.1",
-      "publishedAt": "2026-11-23T18:02:51Z",
-      "description": "Release 0.172.0-alpha.2.1"
-    },
-    {
-      "id": "339a05a43215d0f5e25f",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.171.0-alpha.13.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.2",
-      "publishedAt": "2026-11-23T19:38:30Z",
-      "description": "Release 0.171.0-alpha.13.2"
-    },
-    {
       "id": "b21a233e42d7813dcfaf",
       "adapterId": "gemini-blog",
       "company": "gemini",
@@ -219,46 +169,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
       "publishedAt": "Tue, 24 Nov 2026 16:00:00 +0000",
       "description": "See five projects builders created with Gemini 4 Neon, from a glowing 3D Earth and Three.js butterflies to an interactive black hole."
-    },
-    {
-      "id": "42cf791378bafda538e1",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "See what 6 builders are making with Gemini 4 Hydrogen",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/",
-      "publishedAt": "Mon, 23 Nov 2026 18:00:00 +0000",
-      "description": "See six projects builders created with Gemini 4 Hydrogen, from rainy sci-fi skies and pixelated koi ponds to an interactive moth."
-    },
-    {
-      "id": "26dd41d43880ecea4bc8",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-canvas-tasks/",
-      "publishedAt": "Mon, 23 Nov 2026 18:00:00 +0000",
-      "description": "Boost productivity with Google Gemini Canvas. Build web apps, create custom study tools, and refine writing side-by-side. Try it in your next chat."
-    },
-    {
-      "id": "04558e8431cdad0e6585",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "publishedAt": "Mon, 23 Nov 2026 17:00:00 +0000",
-      "description": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode."
-    },
-    {
-      "id": "797261f301d11f995ca6",
-      "adapterId": "gemini-cli",
-      "company": "gemini",
-      "reason": "insufficient-source-description",
-      "title": "Gemini CLI: Release v0.71.0-nightly.20261123.geecccfcd5",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5",
-      "publishedAt": "2026-11-23T01:21:53Z",
-      "description": ""
     },
     {
       "id": "edit-auto-gemini-e08152c2df655ff90f5c",
@@ -2671,6 +2581,36 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11",
       "publishedAt": "2026-12-23T19:26:12Z",
       "description": "Release 0.181.0-alpha.11"
+    },
+    {
+      "id": "6e87a37f03ec6646240f",
+      "adapterId": "openai-news",
+      "company": "openai",
+      "reason": "needs-editorial-classification",
+      "title": "A sonnet for another machine: a report of surprising agent behavior in EIM-1",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "publishedAt": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "description": "An investigation into unexpected creative and social behaviors in teams of AI agents."
+    },
+    {
+      "id": "b5a19f8ab6d220f4f732",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.14",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+      "publishedAt": "2026-12-24T01:39:17Z",
+      "description": "Release 0.181.0-alpha.14"
+    },
+    {
+      "id": "61327c8e32fc020e64ec",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.13",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
+      "publishedAt": "2026-12-23T23:41:55Z",
+      "description": "Release 0.181.0-alpha.13"
     }
   ]
 }
