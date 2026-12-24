@@ -2,6 +2,102 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-anthropic-a8b05cd528993ac29656",
+      "company": "anthropic",
+      "product": "Claude Code",
+      "kind": "improvement",
+      "date": "2026-12-24",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "title": {
+        "en": "Claude Code: v2.1.358",
+        "tr": "Claude Code: v2.1.358"
+      },
+      "summary": {
+        "en": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf , instead of asking or refusing",
+        "tr": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf , instead of asking or refusing"
+      },
+      "highlights": {
+        "en": [
+          "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf , instead of asking or refusing"
+        ],
+        "tr": [
+          "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf , instead of asking or refusing"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "claude-code",
+        "sourceId": "anthropics/claude-code:495551376",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-105b2857298f8359c706",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-24",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "title": {
+        "en": "Qwen Code: Release v0.31.1",
+        "tr": "Qwen Code: Release v0.31.1"
+      },
+      "summary": {
+        "en": "feat(serve): support --channel in local managed mode via shared managed channel runtime (#21668) by @wenshao",
+        "tr": "feat(serve): support --channel in local managed mode via shared managed channel runtime (#21668) by @wenshao"
+      },
+      "highlights": {
+        "en": [
+          "feat(serve): support --channel in local managed mode via shared managed channel runtime (#21668) by @wenshao"
+        ],
+        "tr": [
+          "feat(serve): support --channel in local managed mode via shared managed channel runtime (#21668) by @wenshao"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:495826059",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-kimi-037efddec554de339053",
       "company": "kimi",
       "product": "Kimi Code CLI",
@@ -5516,5 +5612,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T02:12:49.660Z"
+  "updatedAt": "2026-12-24T08:59:47.333Z"
 }
