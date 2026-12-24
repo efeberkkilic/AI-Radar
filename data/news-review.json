@@ -2621,6 +2621,16 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
       "publishedAt": "2026-12-24T03:31:42Z",
       "description": "Release 0.181.0-alpha.15"
+    },
+    {
+      "id": "21cfbca4080744fe3e0f",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.16",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16",
+      "publishedAt": "2026-12-24T14:46:33Z",
+      "description": "Release 0.181.0-alpha.16"
     }
   ]
 }
