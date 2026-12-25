@@ -1,56 +1,6 @@
 {
   "items": [
     {
-      "id": "ff8452e90c7737fa94ac",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "publishedAt": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
-    },
-    {
-      "id": "0018d092a0743f491877",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "publishedAt": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
-    },
-    {
-      "id": "7bfd5075b52c1eb4e7b1",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
-    },
-    {
-      "id": "f33513e6da6545a23c47",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "description": ""
-    },
-    {
-      "id": "0bd619466b1c82b1de8f",
-      "adapterId": "openai-news",
-      "company": "openai",
-      "reason": "needs-editorial-classification",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "publishedAt": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
-    },
-    {
       "id": "1c965433b422989d3a87",
       "adapterId": "openai-codex",
       "company": "openai",
@@ -99,88 +49,6 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5",
       "publishedAt": "2026-11-25T01:11:35Z",
       "description": "Release 0.174.0-alpha.5"
-    },
-    {
-      "id": "a8d89666a3ce4dde4cd1",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.174.0-alpha.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.4",
-      "publishedAt": "2026-11-24T23:01:51Z",
-      "description": "Release 0.174.0-alpha.4"
-    },
-    {
-      "id": "898ee1a12867dfa24524",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.174.0-alpha.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.3",
-      "publishedAt": "2026-11-24T20:14:27Z",
-      "description": "Release 0.174.0-alpha.3"
-    },
-    {
-      "id": "91054eaf62ca162a7523",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.174.0-alpha.2",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.2",
-      "publishedAt": "2026-11-24T16:14:14Z",
-      "description": "Release 0.174.0-alpha.2"
-    },
-    {
-      "id": "9d59abc5e0c8ac16fac8",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.174.0-alpha.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.1",
-      "publishedAt": "2026-11-24T01:46:17Z",
-      "description": "Release 0.174.0-alpha.1"
-    },
-    {
-      "id": "3c085161ae18f73e6aff",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.173.0-alpha.5",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.5",
-      "publishedAt": "2026-11-24T06:44:18Z",
-      "description": "Release 0.173.0-alpha.5"
-    },
-    {
-      "id": "b21a233e42d7813dcfaf",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "publishedAt": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "description": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news."
-    },
-    {
-      "id": "fa495d4515e5aadf20ec",
-      "adapterId": "gemini-blog",
-      "company": "gemini",
-      "reason": "needs-editorial-classification",
-      "title": "See what 5 builders are making with Gemini 4 Neon",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
-      "publishedAt": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "description": "See five projects builders created with Gemini 4 Neon, from a glowing 3D Earth and Three.js butterflies to an interactive black hole."
-    },
-    {
-      "id": "edit-auto-gemini-e08152c2df655ff90f5c",
-      "adapterId": "gemini-cli",
-      "company": "gemini",
-      "reason": "editor-changed-number",
-      "title": "Gemini CLI: Release v0.72.0-preview.0",
-      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.0",
-      "publishedAt": "2026-11-24",
-      "description": "Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380",
-      "sourceHash": "a35ee8c1106249e1b2cc5c3228233fe2879825cead08b76310bc827b891da03d",
-      "promptVersion": "bilingual-editor-v3"
     },
     {
       "id": "bfe5ff517401672291f4",
@@ -2651,6 +2519,26 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
       "publishedAt": "2026-12-24T16:28:08Z",
       "description": "Release 0.181.0-alpha.17"
+    },
+    {
+      "id": "dece4ecff694439d3941",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.20",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+      "publishedAt": "2026-12-24T23:52:51Z",
+      "description": "Release 0.181.0-alpha.20"
+    },
+    {
+      "id": "cd391bd3a13b06b00ecf",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.19",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+      "publishedAt": "2026-12-24T22:18:05Z",
+      "description": "Release 0.181.0-alpha.19"
     }
   ]
 }
