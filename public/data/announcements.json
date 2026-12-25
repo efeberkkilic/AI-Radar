@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-deepseek-bf1bef36f2e671ac4422",
+      "company": "deepseek",
+      "product": "DeepSeek",
+      "kind": "api_update",
+      "date": "2026-12-25",
+      "url": "https://api-docs.deepseek.com/updates#date-2026-12-25",
+      "title": {
+        "en": "Search API now supports image search",
+        "tr": "Search API now supports image search"
+      },
+      "summary": {
+        "en": "Search API now supports image search​ The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search.",
+        "tr": "Search API now supports image search​ The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search."
+      },
+      "highlights": {
+        "en": [
+          "Search API now supports image search​ The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search."
+        ],
+        "tr": [
+          "Search API now supports image search​ The Search API now supports image search, powered by DeepSeek's in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and a region of the image to search."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "deepseek-changelog",
+        "sourceId": "deepseek-date-2026-12-25",
+        "sourceUrl": "https://api-docs.deepseek.com/updates/",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-anthropic-a8b05cd528993ac29656",
       "company": "anthropic",
       "product": "Claude Code",
@@ -5144,5 +5192,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-25T01:36:20.618Z"
+  "updatedAt": "2026-12-25T15:43:55.285Z"
 }
