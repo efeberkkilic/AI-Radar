@@ -13,15 +13,15 @@
         "tr": "Qwen Code: Release v0.32.0"
       },
       "summary": {
-        "en": "feat(inbox): add isolated native restricted thread creation and cold restore by @wenshao in https://github.com/QwenLM/qwen-code/pull/21960",
-        "tr": "feat(inbox): add isolated native restricted thread creation and cold restore by @wenshao in https://github.com/QwenLM/qwen-code/pull/21960"
+        "en": "Adds isolated native restricted thread creation and cold restore to the inbox, keeping restricted threads separate from normal ones. (#21960) by @wenshao",
+        "tr": "Adds isolated native restricted thread creation and cold restore to the inbox, keeping restricted threads separate from normal ones. (#21960) by @wenshao"
       },
       "highlights": {
         "en": [
-          "feat(inbox): add isolated native restricted thread creation and cold restore by @wenshao in https://github.com/QwenLM/qwen-code/pull/21960"
+          "Adds isolated native restricted thread creation and cold restore to the inbox, keeping restricted threads separate from normal ones. (#21960) by @wenshao"
         ],
         "tr": [
-          "feat(inbox): add isolated native restricted thread creation and cold restore by @wenshao in https://github.com/QwenLM/qwen-code/pull/21960"
+          "Adds isolated native restricted thread creation and cold restore to the inbox, keeping restricted threads separate from normal ones. (#21960) by @wenshao"
         ]
       },
       "impact": {
@@ -4892,5 +4892,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-26T07:13:35.663Z"
+  "updatedAt": "2026-12-26T14:18:06.519Z"
 }
