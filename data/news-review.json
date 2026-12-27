@@ -11,26 +11,6 @@
       "description": "Release 0.174.0-alpha.9"
     },
     {
-      "id": "25857dba50478b8a7c61",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.174.0-alpha.8",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.8",
-      "publishedAt": "2026-11-26T21:56:07Z",
-      "description": "Release 0.174.0-alpha.8"
-    },
-    {
-      "id": "de7936446bbd93a9ec70",
-      "adapterId": "openai-codex",
-      "company": "openai",
-      "reason": "insufficient-source-description",
-      "title": "Codex: 0.174.0-alpha.7",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.7",
-      "publishedAt": "2026-11-26T04:36:47Z",
-      "description": "Release 0.174.0-alpha.7"
-    },
-    {
       "id": "bfe5ff517401672291f4",
       "adapterId": "openai-news",
       "company": "openai",
@@ -2549,6 +2529,16 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
       "publishedAt": "2026-12-26T11:25:31Z",
       "description": "Release 0.181.0-alpha.23"
+    },
+    {
+      "id": "3fbb75514d1a40207159",
+      "adapterId": "openai-codex",
+      "company": "openai",
+      "reason": "insufficient-source-description",
+      "title": "Codex: 0.181.0-alpha.24",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+      "publishedAt": "2026-12-27T01:07:08Z",
+      "description": "Release 0.181.0-alpha.24"
     }
   ]
 }
