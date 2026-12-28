@@ -2,6 +2,54 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-qwen-9f984a1f162adf76e514",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-28",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "title": {
+        "en": "Qwen Code: Release v0.33.1",
+        "tr": "Qwen Code: Release v0.33.1"
+      },
+      "summary": {
+        "en": "Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and model routing mapped to 0.28 models. (#22464) by @sorrycc",
+        "tr": "Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and model routing mapped to 0.28 models. (#22464) by @sorrycc"
+      },
+      "highlights": {
+        "en": [
+          "Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and model routing mapped to 0.28 models. (#22464) by @sorrycc"
+        ],
+        "tr": [
+          "Provider sign-in, add, edit, and delete now write to the 0.28 settings keys, with API keys stored in env and referenced by envKey, and model routing mapped to 0.28 models. (#22464) by @sorrycc"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:500301948",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-qwen-2893b4a5cccdd64f6751",
       "company": "qwen",
       "product": "Qwen Code",
@@ -4642,5 +4690,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-27T01:59:28.139Z"
+  "updatedAt": "2026-12-28T06:04:24.122Z"
 }
