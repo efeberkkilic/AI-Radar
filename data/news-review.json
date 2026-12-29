@@ -2629,6 +2629,26 @@
       "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
       "publishedAt": "2026-12-28T17:39:14Z",
       "description": "Release 0.181.0-alpha.34"
+    },
+    {
+      "id": "79e5d6da98a55aeada4e",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "description": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+    },
+    {
+      "id": "55c225ddf4d752207670",
+      "adapterId": "gemini-blog",
+      "company": "gemini",
+      "reason": "needs-editorial-classification",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
+      "description": "Here are Google’s latest AI updates from December 2026"
     }
   ]
 }
