@@ -2,6 +2,110 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-kimi-946067a81ad6209ad94b",
+      "company": "kimi",
+      "product": "Kimi Code Desktop",
+      "kind": "feature",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#v1-9-0-december-30-2026",
+      "title": {
+        "en": "Kimi Code Desktop v1.9.0: Manage plugins, Skills, and MCP on one Extensions page, Review and comment on code inline in Changes, Prompt prediction on by default",
+        "tr": "Kimi Code Desktop v1.9.0: Manage plugins, Skills, and MCP on one Extensions page, Review and comment on code inline in Changes, Prompt prediction on by default"
+      },
+      "summary": {
+        "en": "The new Extensions page in the left sidebar lets you browse and install plugins from the Marketplace and manage Plugins, Skills, and MCP under Installed, with global or per-project controls to enable, disable, authorize, and delete custom items.",
+        "tr": "The new Extensions page in the left sidebar lets you browse and install plugins from the Marketplace and manage Plugins, Skills, and MCP under Installed, with global or per-project controls to enable, disable, authorize, and delete custom items."
+      },
+      "highlights": {
+        "en": [
+          "The new Extensions page in the left sidebar lets you browse and install plugins from the Marketplace and manage Plugins, Skills, and MCP under Installed, with global or per-project controls to enable, disable, authorize, and delete custom items.",
+          "The Changes panel is now a read-only inline review view with diffs across files and scope switching by turn, staging state, single commit, or branch. Select lines and write a comment to attach them with their code to the Composer.",
+          "Prompt prediction suggests the next prompt after each turn. Press Tab or the Right Arrow key to insert it before sending; turn it off under Settings"
+        ],
+        "tr": [
+          "The new Extensions page in the left sidebar lets you browse and install plugins from the Marketplace and manage Plugins, Skills, and MCP under Installed, with global or per-project controls to enable, disable, authorize, and delete custom items.",
+          "The Changes panel is now a read-only inline review view with diffs across files and scope switching by turn, staging state, single commit, or branch. Select lines and write a comment to attach them with their code to the Composer.",
+          "Prompt prediction suggests the next prompt after each turn. Press Tab or the Right Arrow key to insert it before sending; turn it off under Settings"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "both",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "kimi-product-features",
+        "sourceId": "kimi-features:v1-9-0-december-30-2026",
+        "sourceUrl": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-kimi-c286dc24a9606d47806b",
+      "company": "kimi",
+      "product": "Kimi Code CLI",
+      "kind": "feature",
+      "date": "2026-12-30",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html#v2-12-0-december-30-2026",
+      "title": {
+        "en": "Kimi Code CLI v2.12.0: Chinese interface for the terminal UI, Prompt prediction enabled by default, Read images and videos directly with Read",
+        "tr": "Kimi Code CLI v2.12.0: Chinese interface for the terminal UI, Prompt prediction enabled by default, Read images and videos directly with Read"
+      },
+      "summary": {
+        "en": "The terminal UI now supports Simplified Chinese.",
+        "tr": "The terminal UI now supports Simplified Chinese."
+      },
+      "highlights": {
+        "en": [
+          "The terminal UI now supports Simplified Chinese. Pick 简体中文 under Language in /settings, or set language = \"zh\" in tui.toml.",
+          "Prompt prediction is on by default in the terminal UI and suggests the next prompt in an empty Composer after a turn completes. Press Tab or Right Arrow to insert it without submitting; set enabled = false under [prompt_prediction] in config.toml to turn it off.",
+          "In new sessions the Agent uses Read for text, images, and videos instead of a separate ReadMediaFile tool. Update custom permission rules and hook matchers that target ReadMediaFile to target Read."
+        ],
+        "tr": [
+          "The terminal UI now supports Simplified Chinese. Pick 简体中文 under Language in /settings, or set language = \"zh\" in tui.toml.",
+          "Prompt prediction is on by default in the terminal UI and suggests the next prompt in an empty Composer after a turn completes. Press Tab or Right Arrow to insert it without submitting; set enabled = false under [prompt_prediction] in config.toml to turn it off.",
+          "In new sessions the Agent uses Read for text, images, and videos instead of a separate ReadMediaFile tool. Update custom permission rules and hook matchers that target ReadMediaFile to target Read."
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "both",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "kimi-product-features",
+        "sourceId": "kimi-features:v2-12-0-december-30-2026",
+        "sourceUrl": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-qwen-271f823888ef99afc263",
       "company": "qwen",
       "product": "Qwen Code",
@@ -4576,5 +4680,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T09:59:34.014Z"
+  "updatedAt": "2026-12-30T17:38:01.357Z"
 }
