@@ -2,6 +2,102 @@
   "verifiedAt": "2026-10-18",
   "items": [
     {
+      "id": "auto-gemini-5529fa784a1bf67c1950",
+      "company": "gemini",
+      "product": "Gemini CLI",
+      "kind": "improvement",
+      "date": "2026-12-31",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb",
+      "title": {
+        "en": "Gemini CLI: Release v0.76.0-nightly.20261230.g4b0312ccb",
+        "tr": "Gemini CLI: Release v0.76.0-nightly.20261230.g4b0312ccb"
+      },
+      "summary": {
+        "en": "fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890",
+        "tr": "fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890"
+      },
+      "highlights": {
+        "en": [
+          "fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890"
+        ],
+        "tr": [
+          "fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": true,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "gemini-cli",
+        "sourceId": "google-gemini/gemini-cli:504694712",
+        "sourceUrl": "https://github.com/google-gemini/gemini-cli/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
+      "id": "auto-qwen-cf1fa5f40be72c0eb9da",
+      "company": "qwen",
+      "product": "Qwen Code",
+      "kind": "feature",
+      "date": "2026-12-31",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "title": {
+        "en": "Qwen Code: Release v0.35.1",
+        "tr": "Qwen Code: Release v0.35.1"
+      },
+      "summary": {
+        "en": "Session Overview adds a Running tasks tab for trusted local Daemon workspaces, showing task details with search, filters, refresh, session opening, and confirmed stop. (#22994)",
+        "tr": "Session Overview adds a Running tasks tab for trusted local Daemon workspaces, showing task details with search, filters, refresh, session opening, and confirmed stop. (#22994)"
+      },
+      "highlights": {
+        "en": [
+          "Session Overview adds a Running tasks tab for trusted local Daemon workspaces, showing task details with search, filters, refresh, session opening, and confirmed stop. (#22994)"
+        ],
+        "tr": [
+          "Session Overview adds a Running tasks tab for trusted local Daemon workspaces, showing task details with search, filters, refresh, session opening, and confirmed stop. (#22994)"
+        ]
+      },
+      "impact": {
+        "en": "See the official announcement for details.",
+        "tr": "Ayrıntılar için resmî duyuruyu inceleyin."
+      },
+      "availability": {
+        "en": "Check the official source for access conditions.",
+        "tr": "Erişim koşulları için resmî kaynağı inceleyin."
+      },
+      "releaseTiming": {
+        "en": "The publication date is not a confirmed availability date. See the official source.",
+        "tr": "Yayın tarihi, kesin kullanıma açılma tarihi değildir. Resmî kaynağı inceleyin."
+      },
+      "audience": "developer",
+      "preview": false,
+      "provenance": {
+        "mode": "automatic",
+        "verification": "official-source",
+        "adapterId": "qwen-code",
+        "sourceId": "QwenLM/qwen-code:504767785",
+        "sourceUrl": "https://github.com/QwenLM/qwen-code/releases",
+        "translation": "source-original",
+        "originalLanguage": "und",
+        "excerpt": "extractive"
+      }
+    },
+    {
       "id": "auto-kimi-946067a81ad6209ad94b",
       "company": "kimi",
       "product": "Kimi Code Desktop",
@@ -4680,5 +4776,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-30T17:38:01.357Z"
+  "updatedAt": "2026-12-31T03:38:24.134Z"
 }
