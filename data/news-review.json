@@ -2589,6 +2589,16 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "publishedAt": "Tue, 29 Dec 2026 15:00:00 +0000",
       "description": "Here are Google’s latest AI updates from December 2026"
+    },
+    {
+      "id": "9a356fad2791684ac9b8",
+      "adapterId": "gemini-cli",
+      "company": "gemini",
+      "reason": "insufficient-source-description",
+      "title": "Gemini CLI: Release v0.76.0-nightly.20270101.g4b0312ccb",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb",
+      "publishedAt": "2027-01-01T01:59:53Z",
+      "description": ""
     }
   ]
 }
